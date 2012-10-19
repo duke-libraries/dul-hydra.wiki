@@ -1,0 +1,1 @@
+This project is part of Fedora pilot project at Duke University Libraries to develop a preservation repository for digital collections.
