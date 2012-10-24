@@ -12,13 +12,11 @@ Item model:
 
 Example:
 
-`
-> c = Component.create
- => #<Component:-3317198817906593687 @pid="changeme:7" > 
-> i = Item.create
- => #<Item:-4257014214250004127 @pid="changeme:8" > 
-> i.components << c
- => [#<Component:-3317198817906593687 @pid="changeme:7" >] 
-> c.item
- => #<Item:-3138316514265547563 @pid="changeme:8" > 
-`
+    > c = Component.create
+     => #<Component:-3317198817906593687 @pid="changeme:7" > 
+     > i = Item.create
+      => #<Item:-4257014214250004127 @pid="changeme:8" > 
+     > i.components << c
+      => [#<Component:-3317198817906593687 @pid="changeme:7" >] 
+     > c.item
+      => #<Item:-3138316514265547563 @pid="changeme:8" > 
