@@ -10,13 +10,13 @@ Item model:
 
 `has_many :components, :property => :is_part_of, :inbound => true, :class_name => 'Component'`
 
-Example:
+Example (irb):
 
     > c = Component.create
      => #<Component:-3317198817906593687 @pid="changeme:7" > 
-     > i = Item.create
-      => #<Item:-4257014214250004127 @pid="changeme:8" > 
-     > i.components << c
-      => [#<Component:-3317198817906593687 @pid="changeme:7" >] 
-     > c.item
-      => #<Item:-3138316514265547563 @pid="changeme:8" > 
+    > i = Item.create
+     => #<Item:-4257014214250004127 @pid="changeme:8" > 
+    > i.components << c
+     => [#<Component:-3317198817906593687 @pid="changeme:7" >] 
+    > c.item
+     => #<Item:-3138316514265547563 @pid="changeme:8" > 
