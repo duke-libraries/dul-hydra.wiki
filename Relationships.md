@@ -4,11 +4,15 @@ A **one-directional isPartOf relationship** from Component -> Item such that a C
 
 **Component model:**
 
-`belongs_to :item, :property => :is_part_of, :class_name => 'Item'`
+    class Component < ActiveFedora::Base
+      belongs_to :item, :property => :is_part_of, :class_name => 'Item'
+    end
 
 **Item model:**
 
-`has_many :components, :property => :is_part_of, :inbound => true, :class_name => 'Component'`
+    class Item < ActiveFedora::Base
+      has_many :components, :property => :is_part_of, :inbound => true, :class_name => 'Component'
+    end
 
 ### Examples from Rails console
 
