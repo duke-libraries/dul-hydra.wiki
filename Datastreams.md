@@ -7,6 +7,7 @@ Collection
 - tripodMETS
 - digitizationGuide
 - fmpExport
+- rightsMetadata
 
 Item
 - DC
@@ -16,6 +17,7 @@ Item
 - marcXML
 - tripodMETS
 - contentMetadata
+- rightsMetadata
 
 Component
 - DC
@@ -25,3 +27,4 @@ Component
 - digitizationGuide
 - content
 - descMetadata
+- rightsMetadata
