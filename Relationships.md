@@ -1,3 +1,5 @@
+## Component belongs_to Item / Item has_many Components
+
 A one-directional isPartOf relationship from Component -> Item such that a Component belongs to one and only one Item, and an Item has many (0 or more) component parts.
 
 Component model:
