@@ -1,18 +1,18 @@
 ## Component belongs_to Item / Item has_many Components
 
-A **one-directional isPartOf relationship** from Component -> Item such that a Component belongs to one and only one Item, and an Item has many (0 or more) component parts.
+A **one-directional isPartOf relationship** from `Component` -> `Item` such that a `Component` belongs to one and only one `Item`, and an `Item` has many (0 or more) component parts.
 
-Component model:
+**Component model:**
 
 `belongs_to :item, :property => :is_part_of, :class_name => 'Item'`
 
-Item model:
+**Item model:**
 
 `has_many :components, :property => :is_part_of, :inbound => true, :class_name => 'Component'`
 
 ### Examples from Rails console
 
-Add relationship from Item side: append Component to i.components (don't have to save Item to persist in Fedora)
+Add relationship from `Item` side: append `Component` to `i.components` (don't have to save `Item` to persist relationship in Fedora)
 
     >> c = Component.create
      => #<Component:-3317198817906593687 @pid="changeme:7" > 
@@ -23,7 +23,7 @@ Add relationship from Item side: append Component to i.components (don't have to
     >> c.item
      => #<Item:-3138316514265547563 @pid="changeme:8" > 
 
-Add relationship from Component side: set c.item to Item and save c
+Add relationship from `Component` side: set `c.item` to `Item` and save `c`
 
     >> c = Component.create
      => #<Component:-2077553887768847654 @pid="changeme:9" > 
