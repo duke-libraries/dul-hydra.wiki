@@ -10,7 +10,7 @@ Item model:
 
 `has_many :components, :property => :is_part_of, :inbound => true, :class_name => 'Component'`
 
-Example (irb):
+Example from Rails console:
 
     > c = Component.create
      => #<Component:-3317198817906593687 @pid="changeme:7" > 
