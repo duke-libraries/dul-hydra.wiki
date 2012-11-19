@@ -13,3 +13,4 @@ From [https://github.com/projecthydra/hydra-access-controls/blob/master/lib/hydr
 
 From [https://github.com/projecthydra/hydra-access-controls/blob/master/lib/hydra/access_controls_enforcement.rb](https://github.com/projecthydra/hydra-access-controls/blob/master/lib/hydra/access_controls_enforcement.rb)
 * "Discover" permission is granted if the user has "edit", "discover", or "read" permission level.
+* Objects with content model "info:fedora/afmodel:FileAsset" are, by default, excluded from search results ("exclude_unwanted_models" method).
