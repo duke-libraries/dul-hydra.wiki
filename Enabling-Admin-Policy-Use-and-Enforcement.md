@@ -18,3 +18,4 @@ and the second provides for read access restricted to members of the repositoryR
         inheritable_depositor_t,
         inheritable_embargo_release_date_dt
 [Note: This step has to be done individually by each developer since the Hydra Jetty instance used by our project is not maintained in git.]
+* I think the following point applies to any use of rightsMetadata.  When constructing a rightsMetadata element outside of Hydra/ActiveFedora (e.g., by hand), be sure to use the correct XML format.  To determine the correct XML format, see the xml_template function in the RightsMetadata datastream class.  As of this writing, I believe [https://github.com/duke-libraries/dul-hydra/wiki/Default-Rights-Metadata-Datastream](https://github.com/duke-libraries/dul-hydra/wiki/Default-Rights-Metadata-Datastream) provides an example of the correct format.
