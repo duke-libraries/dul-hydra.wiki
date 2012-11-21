@@ -1,33 +1,32 @@
     <?xml version="1.0" encoding="UTF-8"?>
-    <rightsMetadata>
+    <rightsMetadata  xmlns="http://hydra-collab.stanford.edu/schemas/rightsMetadata/v1" version="0.1">
         <copyright>
-            <human/>
-            <machine/>
+            <human type="title">Copyright</human>
+            <human type="description">
+                Copyright statement.
+            </human>
+            <machine type="uri"></machine>
         </copyright>
         <access type="discover">
-            <human/>
+            <human>Anyone can discover this object.</human>
             <machine>
-                <group>projectTeam</group>
+                <group>public</group>
             </machine>
         </access>
         <access type="read">
-            <human/>
+            <human>Anyone can view this object.</human>
             <machine>
-                <group>projectTeam</group>
+                <group>public</group>
             </machine>
         </access>
         <access type="edit">
-            <human/>
+            <human>Only repository editors can edit this object.</human>
             <machine>
-                <group>projectTeam</group>
+                <group>repositoryEditor</group>
             </machine>
         </access>
-        <use>
-            <human/>
-            <machine/>
-        </use>
         <embargo>
-            <human/>
-            <machine/>
+            <human></human>
+            <machine></machine>
         </embargo>
     </rightsMetadata>
