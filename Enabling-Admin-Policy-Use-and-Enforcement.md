@@ -10,4 +10,10 @@ and the second provides for read access restricted to members of the repositoryR
       :owner => "inheritable_depositor_t",
       :embargo_release_date => "inheritable_embargo_release_date_dt"
     }
-
+* The solrconfig.xml file in the conf folder of both the development-core and the test-core of the Hydra Jetty Solr was edited to add the following fields to the "permissions" request handler:
+        inheritable_discover_access_group_t, inheritable_discover_access_person_t,
+        inheritable_read_access_group_t, inheritable_read_access_person_t,
+        inheritable_edit_access_group_t, inheritable_edit_access_person_t,
+        inheritable_depositor_t,
+        inheritable_embargo_release_date_dt
+[Note: This step has to be done individually by each developer since the Hydra Jetty instance used by our project is not maintained in git.]
