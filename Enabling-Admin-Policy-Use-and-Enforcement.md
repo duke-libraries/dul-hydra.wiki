@@ -21,5 +21,5 @@
         inheritable_embargo_release_date_dt
 
 ## General Information about Enabling Access Control
-* By default, Hydra access controls rely on the presence of a role_map_<environment>.yml file in the application config directory to map users to roles.  Cf. role_map_<environment>.yml.sample for an example.
+* By default, Hydra access controls rely on the presence of a role_map_&lt;environment&gt;.yml file in the application config directory to map users to roles.  Cf. role_map_&lt;environment&gt;.yml.sample for an example.
 * I think the following point applies to any use of rightsMetadata.  When constructing a rightsMetadata element outside of Hydra/ActiveFedora (e.g., by hand), be sure to use the correct XML format.  To determine the correct XML format, see the xml_template function in the RightsMetadata datastream class (cf. [https://github.com/projecthydra/hydra-head/blob/master/hydra-access-controls/lib/hydra/datastream/rights_metadata.rb](https://github.com/projecthydra/hydra-head/blob/master/hydra-access-controls/lib/hydra/datastream/rights_metadata.rb).  As of this writing, I believe [https://github.com/duke-libraries/dul-hydra/wiki/Default-Rights-Metadata-Datastream](https://github.com/duke-libraries/dul-hydra/wiki/Default-Rights-Metadata-Datastream) provides an example of the correct format.
