@@ -2,6 +2,7 @@
 * Objects that want to make use of an admin policy object must include an "isGovernedBy" relationhip to the admin policy object.  In our setup, this is accomplished by including the Governable model (lib/dul_hydra/models/governable.rb).  By default, all our objects include the Governable model.  The admin policy relationship can be added to an object by calling `object.admin_policy=` .
 * Admin policy objects can be loaded into Fedora using `rake repo:load foxml=<path to foxml file>/<filename>.xml`.
 * The Hydra config initializer (config/initializers/hydra_config.rb) was edited to include the following within the main Hydra.configure do block:
+```ruby
      config[:permissions][:inheritable] = {
       :catchall => "inheritable_access_t",
       :discover => {:group =>"inheritable_discover_access_group_t", :individual=>"inheritable_discover_access_person_t"},
@@ -10,6 +11,7 @@
       :owner => "inheritable_depositor_t",
       :embargo_release_date => "inheritable_embargo_release_date_dt"
     }
+```
 * The solrconfig.xml file in the conf folder of both the development-core and the test-core of the Hydra Jetty Solr was edited to add the following fields to the "permissions" request handler:
         inheritable_discover_access_group_t, inheritable_discover_access_person_t,
         inheritable_read_access_group_t, inheritable_read_access_person_t,
