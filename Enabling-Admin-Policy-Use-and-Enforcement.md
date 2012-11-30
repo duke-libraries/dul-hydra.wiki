@@ -13,10 +13,12 @@
     }
 ```
 * The solrconfig.xml file in the conf folder of both the development-core and the test-core of the Hydra Jetty Solr was edited to add the following fields to the "permissions" request handler:
+
         inheritable_discover_access_group_t, inheritable_discover_access_person_t,
         inheritable_read_access_group_t, inheritable_read_access_person_t,
         inheritable_edit_access_group_t, inheritable_edit_access_person_t,
         inheritable_depositor_t,
         inheritable_embargo_release_date_dt
+
 [Note: This step has to be done individually by each developer since the Hydra Jetty instance used by our project is not maintained in git.]
 * I think the following point applies to any use of rightsMetadata.  When constructing a rightsMetadata element outside of Hydra/ActiveFedora (e.g., by hand), be sure to use the correct XML format.  To determine the correct XML format, see the xml_template function in the RightsMetadata datastream class (cf. [https://github.com/projecthydra/hydra-head/blob/master/hydra-access-controls/lib/hydra/datastream/rights_metadata.rb](https://github.com/projecthydra/hydra-head/blob/master/hydra-access-controls/lib/hydra/datastream/rights_metadata.rb).  As of this writing, I believe [https://github.com/duke-libraries/dul-hydra/wiki/Default-Rights-Metadata-Datastream](https://github.com/duke-libraries/dul-hydra/wiki/Default-Rights-Metadata-Datastream) provides an example of the correct format.
