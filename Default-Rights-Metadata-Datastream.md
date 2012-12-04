@@ -1,3 +1,5 @@
+This example is for reference.
+
     <?xml version="1.0" encoding="UTF-8"?>
     <rightsMetadata  xmlns="http://hydra-collab.stanford.edu/schemas/rightsMetadata/v1" version="0.1">
         <copyright>
