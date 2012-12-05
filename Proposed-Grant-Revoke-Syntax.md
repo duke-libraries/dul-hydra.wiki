@@ -21,7 +21,7 @@ object.revoke :edit, :from => :group, :name => 'former_editors'
 # equivalent to
 edit_groups = object.edit_groups
 edit_groups.delete('former_editors')
-object_edit_groups = edit_groups
+object.edit_groups = edit_groups
 
 object.revoke :all, :from => :user, :name => 'user@example.com'
 # equivalent to
