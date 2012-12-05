@@ -19,12 +19,14 @@ object.grant :edit, :to => :registered
 # revoke is harder with the current API
 object.revoke :edit, :from => :group, :name => 'former_editors'
 # equivalent to
+# (not very elegant)
 edit_groups = object.edit_groups
 edit_groups.delete('former_editors')
 object.edit_groups = edit_groups
 
 object.revoke :all, :from => :user, :name => 'user@example.com'
 # equivalent to
+# (have to do all this?)
 object.revoke :discover, :from => :user, :name => 'user@example.com'
 object.revoke :read, :from => :user, :name => 'user@example.com'
 object.revoke :edit, :from => :user, :name => 'user@example.com'
