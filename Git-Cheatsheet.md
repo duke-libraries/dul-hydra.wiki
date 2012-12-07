@@ -1,7 +1,6 @@
 Create new branch
 
     git checkout -b newbranch (local only)
-    git checkout -b newbranch origin/newbranch (local and track in remote)
 
 Delete a branch
 
