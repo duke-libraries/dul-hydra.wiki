@@ -29,10 +29,8 @@ object.edit_groups = edit_groups
 
 object.permissions.revoke :all, :from => :user, :name => 'user@example.com'
 # or (have to do all this?)
-object.permissions.revoke :discover, :from => :user, :name => 'user@example.com'
-object.permissions.revoke :read, :from => :user, :name => 'user@example.com'
-object.permissions.revoke :edit, :from => :user, :name => 'user@example.com'
-# current API (?)
+[:discover, :read, :edit].each { |p| object.permissions.revoke p, :from => :user, :name => 'user@example.com' }
+# current API (?) 
 edit_users = object.edit_users
 edit_users.delete('user@example.com')
 object.edit_users = edit_users
