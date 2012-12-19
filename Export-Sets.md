@@ -20,6 +20,7 @@ Paperclip::Attachment.default_options.update({
 
 Replace `"SOME_RANDOM_SECRET"` with hash generated from Rails console
 
-```> SecureRandom.urlsafe_base64(64)
+```
+> SecureRandom.urlsafe_base64(64)
  => "iyIfvTY0Qt5qCTcSiNVMfLVFebqCrlRBNvm4hgBKeHMkHipYozKcmlOx2DIweSqtGLT362Wa_IDRHzcLE3G6_A" 
 ```
