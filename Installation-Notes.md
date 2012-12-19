@@ -1,1 +1,0 @@
-Zip/Ruby on Ubuntu 12.04/64-bit required zlib1g-dev
