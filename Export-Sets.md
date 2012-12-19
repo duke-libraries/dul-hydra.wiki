@@ -1,8 +1,8 @@
 ## Dependencies
 
-mime-types
-paperclip
-rubyzip
+* mime-types
+* paperclip
+* rubyzip
 
 ## Initialization
 
