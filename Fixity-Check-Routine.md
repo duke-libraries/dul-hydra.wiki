@@ -11,3 +11,19 @@
   <premis:eventDateTime>2013-01-01T09:08:46-05:00</premis:eventDateTime>
 </premis:event>
 ```
+
+```
+<fixity>
+  <check>
+    <dateTime>2013-01-01T09:08:46-05:00</dateTime>
+    <outcome>pass</outcome>
+    <outcomeDetail>
+      <datastream>
+        <id>DC</id>
+        <asOfDateTime>2013-01-01T09:08:46-05:00</asOfDateTime>
+        <validated>true</validated>
+      </datastream>
+    </outcomeDetail>
+  </check>
+</fixity>
+```
