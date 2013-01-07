@@ -6,7 +6,8 @@
   </premis:eventIdentifier>
   <premis:eventType>fixity check</premis:eventType>
   <premis:eventOutcomeInformation>
-    <premis:eventOutcome>1</premis:eventOutcome>
+    <premis:eventOutcome>[pass/fail]</premis:eventOutcome>
   </premis:eventOutcomeInformation>
+  <premis:eventDateTime>2013-01-01T09:08:46-05:00</premis:eventDateTime>
 </premis:event>
 ```
