@@ -1,4 +1,4 @@
-```
+```xml
 <premis:event>
   <premis:eventIdentifier>
     <premis:eventIdentifierType>UUID</premis:eventIdentifierType>
