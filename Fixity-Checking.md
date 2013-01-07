@@ -1,6 +1,7 @@
 ## Datastream
 
 Name: fixityCheck
+
 Type: DulHydra::Datastreams::FixityCheckDatastream
 
 ## Content
