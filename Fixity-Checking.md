@@ -17,3 +17,13 @@ Type: DulHydra::Datastreams::FixityCheckDatastream
   </outcomeDetail>
 </fixityCheck>
 ```
+
+## Indexing
+```
+<doc> 
+  <!-- fragment -->
+  <date name="fixity_check_date_dt">2013-01-08T20:46:42Z</date>
+  <arr name="fixity_check_outcome_s">
+    <str>PASSED</str>
+  </arr>
+</doc>
