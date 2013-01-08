@@ -10,9 +10,8 @@ Type: DulHydra::Datastreams::FixityCheckDatastream
   <dateTime>2013-01-01T09:08:46-05:00</dateTime> <!-- PREMIS event/eventDateTime -->
   <outcome>PASSED</outcome> <!-- PREMIS event/eventOutcomeInformation/eventOutcome -->
   <outcomeDetail>  <!-- PREMIS event/eventOutcomeInformation/eventOutcomeDetail -->                       
-    PASSED: DC, RELS-EXT, descMetadata, content
-    FAILED: 
-    DISABLED:
+    DC datastream: Checksum VALID
+    RELS-EXT datastream: Checksum VALID
   </outcomeDetail>
 </fixityCheck>
 ```
