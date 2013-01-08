@@ -27,3 +27,4 @@ Type: DulHydra::Datastreams::FixityCheckDatastream
     <str>PASSED</str>
   </arr>
 </doc>
+```
