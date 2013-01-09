@@ -33,7 +33,7 @@ Type: DulHydra::Datastreams::PreservationMetadataDatastream
     <eventOutcomeInformation>
       <eventOutcome>PASSED</eventOutcome>
       <eventOutcomeDetail>
-        <eventOutcomeDetailNote>
+        <eventOutcomeDetailNote> <!-- JSON -->
 [{"datastream_id":"DC","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
  {"datastream_id":"RELS-EXT","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
  {"datastream_id":"descMetadata","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
