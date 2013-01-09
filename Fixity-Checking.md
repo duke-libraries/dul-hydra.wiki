@@ -27,3 +27,22 @@ Type: DulHydra::Datastreams::FixityCheckDatastream
   </arr>
 </doc>
 ```
+
+## PREMIS
+```
+<premis:event xmlns:premis="info:lc/xmlns/premis-v2"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="info:lc/xmlns/premis-v2 http://www.loc.gov/standards/premis/v2/premis.xsd"
+    version="2.2">
+    <premis:eventType>fixity check</premis:eventType>
+    <premis:eventDateTime></premis:eventDateTime>
+    <premis:eventOutcomeInformation>
+        <premis:eventOutcome>PASSED</premis:eventOutcome>
+        <premis:eventOutcomeDetail>
+            <premis:eventOutcomeDetailNote>
+            
+            </premis:eventOutcomeDetailNote>
+        </premis:eventOutcomeDetail>
+    </premis:eventOutcomeInformation>
+</premis:event>
+```
