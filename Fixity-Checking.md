@@ -26,19 +26,19 @@ Type: DulHydra::Datastreams::FixityCheckDatastream
       <eventIdentifierType>UUID</eventIdentifierType>
       <eventIdentifierValue>2d931510-d99f-494a-8c67-87feb05e1594</eventIdentifierValue>
     </eventIdentifier>
-    <premis:eventType>fixity check</premis:eventType>
-    <premis:eventDateTime>2013-01-08T20:46:42Z</premis:eventDateTime>
-    <premis:eventOutcomeInformation>
-      <premis:eventOutcome>PASSED</premis:eventOutcome>
-      <premis:eventOutcomeDetail>
-        <premis:eventOutcomeDetailNote>
+    <eventType>fixity check</eventType>
+    <eventDateTime>2013-01-08T20:46:42Z</eventDateTime>
+    <eventOutcomeInformation>
+      <eventOutcome>PASSED</eventOutcome>
+      <eventOutcomeDetail>
+        <eventOutcomeDetailNote>
 [{"datastream_id":"DC","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
  {"datastream_id":"RELS-EXT","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
  {"datastream_id":"descMetadata","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
  {"datastream_id":"fixityCheck","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"}]            
-        </premis:eventOutcomeDetailNote>
-      </premis:eventOutcomeDetail>
-    </premis:eventOutcomeInformation>
-  </premis:event>
-</premis:premis>
+        </eventOutcomeDetailNote>
+      </eventOutcomeDetail>
+    </eventOutcomeInformation>
+  </event>
+</premis>
 ```
