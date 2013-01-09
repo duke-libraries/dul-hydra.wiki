@@ -1,8 +1,10 @@
+Initially, the preservationMetadata datastream will be used to record fixity checks as PREMIS events.
+
 ## Datastream
 
-Name: fixityCheck
+Name: preservationMetadata
 
-Type: DulHydra::Datastreams::FixityCheckDatastream
+Type: DulHydra::Datastreams::PreservationMetadataDatastream
 
 ## Indexing
 ```
