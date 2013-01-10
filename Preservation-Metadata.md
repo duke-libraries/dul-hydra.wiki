@@ -37,7 +37,7 @@ Type: DulHydra::Datastreams::PreservationMetadataDatastream
 [{"datastream_id":"DC","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
  {"datastream_id":"RELS-EXT","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
  {"datastream_id":"descMetadata","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
- {"datastream_id":"fixityCheck","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"}]            
+ {"datastream_id":"preservationMetadata","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"}]            
         </eventOutcomeDetailNote>
       </eventOutcomeDetail>
     </eventOutcomeInformation>
