@@ -19,7 +19,7 @@ Type: DulHydra::Datastreams::PreservationMetadataDatastream
 
 ## PREMIS
 ```
-<premis xmlns:premis="info:lc/xmlns/premis-v2"
+<premis xmlns="info:lc/xmlns/premis-v2"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="info:lc/xmlns/premis-v2 http://www.loc.gov/standards/premis/v2/premis.xsd"
     version="2.2">
