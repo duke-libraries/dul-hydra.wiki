@@ -6,15 +6,6 @@ Name: preservationMetadata
 
 Type: DulHydra::Datastreams::PreservationMetadataDatastream
 
-## Indexing
-```
-<doc> 
-  <!-- ... -->
-  <!-- value of eventDateTime for last event -->
-  <date name="fixity_check_date_dt">2013-01-08T20:46:42Z</date>
-</doc>
-```
-
 ## PREMIS
 ```
 <premis xmlns="info:lc/xmlns/premis-v2"
@@ -23,8 +14,7 @@ Type: DulHydra::Datastreams::PreservationMetadataDatastream
     version="2.2">
   <event>
     <linkingObjectIdentifier>
-      <!-- linkingObjectIdentifierType is a Datastream ID -->
-      <linkingObjectIdentifierType>RELS-EXT</linkingObjectIdentifierType>
+      <linkingObjectIdentifierType>datastreams/RELS-EXT</linkingObjectIdentifierType>
       <!-- linkingObjectIdentifierValue is the CreateDate of the datastream version
            (each datastream, even if unversionable, has at least one version). 
            Use this value for the asOfDateTime parameter of Fedora getDatastream API call
@@ -44,4 +34,13 @@ Type: DulHydra::Datastreams::PreservationMetadataDatastream
     </eventOutcomeInformation>
   </event>
 </premis>
+```
+
+## Indexing
+```
+<doc> 
+  <!-- ... -->
+  <!-- value of eventDateTime for last event -->
+  <date name="fixity_check_date_dt">2013-01-08T20:46:42Z</date>
+</doc>
 ```
