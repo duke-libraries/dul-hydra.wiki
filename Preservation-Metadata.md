@@ -24,22 +24,23 @@ Type: DulHydra::Datastreams::PreservationMetadataDatastream
     xsi:schemaLocation="info:lc/xmlns/premis-v2 http://www.loc.gov/standards/premis/v2/premis.xsd"
     version="2.2">
   <event>
+    <linkingObjectIdentifier>
+      <!-- linkingObjectIdentifierType is a Datastream ID -->
+      <linkingObjectIdentifierType>RELS-EXT</linkingObjectIdentifierType>
+      <!-- linkingObjectIdentifierValue is the CreateDate of the datastream version
+           (each datastream, even if unversionable, has at least one version) -->
+      <linkingObjectIdentifierValue>2013-01-15T15:07:31.533Z</linkingObjectIdentifierValue>
+    </linkingObjectIdentifier>
+    <eventType>fixity check</eventType> <!-- PREMIS-defined value -->
+    <eventDetail>Datastream version checksum validation</eventDetail>
     <eventIdentifier>
       <eventIdentifierType>UUID</eventIdentifierType>
-      <eventIdentifierValue>2d931510-d99f-494a-8c67-87feb05e1594</eventIdentifierValue>
+      <!-- UUID generated with SecureRandom#uuid -->
+      <eventIdentifierValue>464c46dc-6522-4fa6-9f16-f166fabe196f</eventIdentifierValue>
     </eventIdentifier>
-    <eventType>fixity check</eventType>
-    <eventDateTime>2013-01-08T20:46:42Z</eventDateTime>
+    <eventDateTime>2013-01-15T15:07:32.040Z</eventDateTime>
     <eventOutcomeInformation>
-      <eventOutcome>PASSED</eventOutcome>
-      <eventOutcomeDetail>
-        <eventOutcomeDetailNote> <!-- JSON -->
-[{"datastream_id":"DC","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
- {"datastream_id":"RELS-EXT","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
- {"datastream_id":"descMetadata","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"},
- {"datastream_id":"preservationMetadata","datetime":"2013-01-08T20:46:42Z","checksum":"VALID"}]            
-        </eventOutcomeDetailNote>
-      </eventOutcomeDetail>
+      <eventOutcome>PASSED</eventOutcome> <!-- "PASSED" or "FAILED" -->
     </eventOutcomeInformation>
   </event>
 </premis>
