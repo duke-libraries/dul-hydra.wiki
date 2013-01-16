@@ -10,15 +10,13 @@ Delete a branch
 
 Revert to a previous commit (http://stackoverflow.com/a/1895095)
 
-```
-# reset the index to the desired tree
-git reset 56e05fced
+    # reset the index to the desired tree
+    git reset 56e05fced
 
-# move the branch pointer back to the previous HEAD
-git reset --soft HEAD@{1}
+    # move the branch pointer back to the previous HEAD
+    git reset --soft HEAD@{1}
 
-git commit -m "Revert to 56e05fced"
+    git commit -m "Revert to 56e05fced"
 
-# Update working copy to reflect the new commit
-git reset --hard
-```
+    # Update working copy to reflect the new commit
+    git reset --hard
