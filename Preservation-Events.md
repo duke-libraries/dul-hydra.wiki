@@ -1,13 +1,14 @@
 ## Datastream
 
-Class: `DulHydra::Datastreams::PremisEventDatastream`
+Class: DulHydra::Datastreams::PremisEventDatastream
 
 Implements the PREMIS Event entity as XML.
 
 ## Model
 
-Name: `PreservationEvent`
-Datastream: `eventMetadata` (`DulHydra::Datastreams::PremisEventDatastream`)
+Name: PreservationEvent
+
+Datastream: eventMetadata (DulHydra::Datastreams::PremisEventDatastream)
 
 Records a preservation event according to the PREMIS Event metadata recommendation.
 
