@@ -30,7 +30,7 @@ The intention is for the relationship in Fedora to be generic, and to use the ev
 
 DulHydra::Models::HasPreservationEvents
 
-Adds a has_many inbound relationship (through isPreservationEventFor) via preservation_events accessor to PreservationEvent array.
+Adds a has_many inbound relationship (through isPreservationEventFor) via preservation_events accessor to related PreservationEvent objects.
 
 ## Indexing
 
