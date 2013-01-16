@@ -22,7 +22,7 @@ A fixity check in this context is a Fedora object datastream checksum validation
     version="2.2">
   <linkingObjectIdentifier>
     <linkingObjectIdentifierType>datastream</linkingObjectIdentifierType>
-    <linkingObjectIdentifierValue>info:fedora/changeme:123/datastreams/RELS-EXT?asOfDateTime=2013-01-15T15:07:31.533Z</linkingObjectIdentifierValue>
+    <linkingObjectIdentifierValue>info:fedora/changeme:123/datastreams/content?asOfDateTime=2013-01-15T15:07:31.533Z</linkingObjectIdentifierValue>
   </linkingObjectIdentifier>
   <eventType>fixity check</eventType> <!-- PREMIS-defined value -->
   <eventDetail>Datastream checksum validation</eventDetail> <!-- Standard local description -->
