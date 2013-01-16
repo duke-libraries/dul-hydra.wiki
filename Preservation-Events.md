@@ -12,7 +12,7 @@ Datastream: eventMetadata (DulHydra::Datastreams::PremisEventDatastream)
 
 Records a preservation event according to the PREMIS Event metadata recommendation.
 
-Has a belongs_to relationship via for_object (through isPreservationEventFor) to object on which the event was performed.
+Has a belongs_to relationship via for_object (through isPreservationEventFor) to the object on which the event was performed.
 
 ## Vocabulary
 
