@@ -12,6 +12,28 @@ Datastream: eventMetadata (DulHydra::Datastreams::PremisEventDatastream)
 
 Records a preservation event according to the PREMIS Event metadata recommendation.
 
+Creates a belongs_to relationship via is_preservation_event_for
+
+## Relationships
+
+URI: http://id.loc.gov/vocabulary/preservationEvents
+
+The intention is for the relationship to be generic, and to use the eventType attribute to distinguish different types of events.  This attribute should be indexed for maximum performance.
+
+`isPreservationEventFor` - This is the primary relation from the PreservationEvent to the object on which the preservation event was performed.
+
+`hasPreservationEvent` - Relation from the object on which the preservation event was performed to the PreservationEvent object.
+
+## Model Mixin
+
+DulHydra::Models::HasPreservationEvents
+
+Adds a has_many inbound relationship (through isPreservationEventFor) via preservation_events accessor to PreservationEvent array.
+
+## Indexing
+
+TODO
+
 ## Fixity Check Example
 
 A fixity check in this context is a Fedora object datastream checksum validation.
