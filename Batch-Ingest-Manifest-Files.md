@@ -22,8 +22,8 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 
 `autoparentidlength`: if the objects being ingested have a parent object and the key identifier of that parent object can be determined algorithmically based on the first _n_ characters of the (child) object's key identifier, the value of _n_ (e.g., `7`) 
 
-`split`: a list designating composite (multiple objects in one file) that need to be split into individual files (one object per file) 
-- `type`:
+`split`: a list designating composite files (multiple objects in one file) that need to be split into individual files (one object per file).  Each list entry can contain the elements below:
+- `type`: 
 - `source`:
 - `xpath`:
 - `idelement`:
