@@ -54,10 +54,10 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 
 `metadata`: [see Manifest-Level Elements above]
 
-`digitizationguide`: 
+`digitizationguide`: location of Digitization Guide data for object if not standard (e.g., `DigitizationGuide.xls`)
 
-`fmpexport`:
+`fmpexport`: location of FileMaker Pro data for object if not standard (e.g., `fmpExport.xls`)
 
-`marcxml`:
+`marcxml`: location of MarcXML data for object if not standard (e.g., `0823589.xml`)
 
-`tripodmets`:
+`tripodmets`: location of Tripod METS data object if not standard (e.g., `/nas/CIFS5/mets/ExampleColl/`)
