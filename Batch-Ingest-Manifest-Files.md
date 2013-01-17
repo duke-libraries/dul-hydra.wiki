@@ -30,13 +30,13 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 
 `metadata`: list of metadata types to be added as datastreams to object; possible values are `contentdm`, `digitizationguide`, `dpcmetadata`, `fmpexport`, `jhove`, `marcxml`, and `tripodmets` [can be overridden at the object level]
 
-`content`:
-- `extension`:
-- `location`:
+`content`: presence of this element indicates that digital content file is available for ingest into 'content' datastream of object  [can be overridden at the object level]
+- `extension`: file name extension (including '.') of digital content file (e.g., `.tif`)
+- `location`: directory containing digital content file (e.g., `/nas/CIFS2/Archived/na_EXM/`)
 
-`checksum`:
-- `location`:
-- `source`:
+`checksum`: presence of this element indicates that external checksum data exists for the digital content file associated with the ingested object
+- `location`: name of the file containing the external checksum data, assumed to be relative to the 'checksum' directory of the `basepath` (e.g., `sha_256_checksums.xml`)
+- `source`: string indicating the source of the external checksum data; current value is `dpc`
 
 `contentstructure`:
 - `type`:
