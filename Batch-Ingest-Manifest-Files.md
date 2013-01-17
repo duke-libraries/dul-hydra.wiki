@@ -23,10 +23,10 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 `autoparentidlength`: if the objects being ingested have a parent object and the key identifier of that parent object can be determined algorithmically based on the first _n_ characters of the (child) object's key identifier, the value of _n_ (e.g., `7`) 
 
 `split`: a list designating composite files (multiple objects in one file) that need to be split into individual files (one object per file).  Each list entry can contain the elements below:
-- `type`: 
-- `source`:
-- `xpath`:
-- `idelement`:
+- `type`: indicates the type of metadata file that is being split (e.g., `contentdm`); given the way in which this value is used in the ingest process, it should match the name of one of the subdirectories of the `basepath` (e.g, `contentdm`, `digitizationguide`, `marcxml`)
+- `source`: the composite file to be split, either the absolute path to the file (including file name) or just the file name, in which case it is interpreted as being relative to a directory named with the `type` value underneath the `basepath` (e.g., `export.xml`)
+- `xpath`: xpath expression indicating how to locate the data for an individual object in the composite file (e.g., `/metadata/record`)
+- `idelement`: name of the element within the individual object data that can be used as the basis for the file name of the individual file being created (e.g., `localid`)
 
 `metadata`:
 
