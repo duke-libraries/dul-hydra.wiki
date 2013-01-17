@@ -43,18 +43,18 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 - `sequencestart`: the index position in the content identifier that marks the start of a numeric string that can be used to sequence the content (e.g., `7`)
 - `sequencelength`: the length of the numeric string in the content identifier that can be used to sequence the content (e.g., `3`)
 
-`objects`: list of the objects to be ingested
+`objects`: list of the objects to be ingested; elements that can be specified for each object are noted below
 
 # Object-Level Elements
-`identifier`:
+`identifier`: list of identifiers associated with the object (e.g., `test1`); the first identifier in the list is considered to be the "key identifier" for the object and is used by the ingest process whenever a single or canonical identifier is needed for the object
 
-`label`:
+`label`: [see Manifest-Level Elements above]
 
-`qdcsource`:
+`qdcsource`: [see Manifest-Level Elements above]
 
-`metadata`:
+`metadata`: [see Manifest-Level Elements above]
 
-`digitizationguide`:
+`digitizationguide`: 
 
 `fmpexport`:
 
