@@ -1,7 +1,11 @@
 The Hydra-based batch ingest process uses YAML-format "manifest" files to enumerate the objects to be ingested as well as to provide various other pieces of information needed for the ingest process.  In a typical, relatively simple case (e.g., the Vica collection), there might be three manifest files -- one for the collection, one for the items, and one for the components (e.g., images).
 
-Some of the elements noted below can occur either at the "manifest" (i.e., top) level or at the individual object level.  Typically, object-level elements override those at the manifest level.
-
 For convenience, we use the following directive at the top of each manifest file so that we can refer to the "keys" using either strings or symbols.  Without it, strings are needed.
 `--- !map:HashWithIndifferentAccess`
 
+The batch ingest process assumes, for the most part, a standard directory structure that both contains files used in the process and is used by the process to store files created by the process.  It is possible to specify alternate locations and/or file names for certain categories of files.  When this is done, paths that begin with a slash ('/') are considered to be absolute and those that do not are considered to be relative to the path from which the ingest process is run (typically, the root of the Rails application).
+
+Some of the elements noted below can occur either at the "manifest" (i.e., top) level or at the individual object level.  Typically, object-level elements override those at the manifest level.
+
+# Manifest-Level Elements
+`basepath`: path to the top of the directory structure pertinent to the ingest (e.g., /srv/fedora-working/ingest/VIC/collection/)
