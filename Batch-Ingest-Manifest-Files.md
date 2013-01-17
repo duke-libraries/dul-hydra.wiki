@@ -8,4 +8,10 @@ The batch ingest process assumes, for the most part, a standard directory struct
 Some of the elements noted below can occur either at the "manifest" (i.e., top) level or at the individual object level.  Typically, object-level elements override those at the manifest level.
 
 # Manifest-Level Elements
-`basepath`: path to the top of the directory structure pertinent to the ingest (e.g., /srv/fedora-working/ingest/VIC/collection/)
+`basepath`: path to the top of the directory structure pertinent to the ingest (e.g., `/srv/fedora-working/ingest/ABC/collection/`)
+
+`model`: pid of the Active Fedora model pertinent to the objects being ingested (e.g., `afmodel:Collection`) [can be overridden at the object level]
+
+`adminpolicy`: pid of the Administrative Policy Object pertinent to the objects being ingested (e.g., `duke-apo:abcd`) [can be overridden at the object level]
+
+`label`: label to be used for the object upon ingest (e.g., `Example Collection`)  [can be overridden at the object level]
