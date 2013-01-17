@@ -27,10 +27,18 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 `metadata`:
 
 `content`:
+- `extension`:
+- `location`:
 
 `checksum`:
+- `location`:
+- `source`:
 
 `contentstructure`:
+- `type`:
+- `sequencestart`:
+- `sequencelength`:
+
 
 `objects`:
 
