@@ -20,3 +20,10 @@ Revert to a previous commit (http://stackoverflow.com/a/1895095)
 
     # Update working copy to reflect the new commit
     git reset --hard
+
+Add an exception to a .gitignore rule
+
+   # Ignore these
+   /config/*.yml
+   # ... but not this one
+   !/config/predicate_mappings.yml
