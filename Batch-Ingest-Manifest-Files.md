@@ -18,3 +18,18 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 
 `qdcsource`: source metadata to be used for generating Qualified Dublin Core metadata for the descMetadata datastream if the batch ingest process needs to generate this metadata; possible values are `contentdm`, `digitizationguide`, and `marcxml` [can be overridden at the object level]
 
+`parentid`:
+
+`autoparentidlength`:
+
+`split`:
+
+`metadata`:
+
+`content`:
+
+`checksum`:
+
+`contentstructure`:
+
+`objects`:
