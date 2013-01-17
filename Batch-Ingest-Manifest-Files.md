@@ -23,6 +23,10 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 `autoparentidlength`:
 
 `split`:
+- `type`:
+- `source`:
+- `xpath`:
+- `idelement`:
 
 `metadata`:
 
