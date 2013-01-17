@@ -18,9 +18,9 @@ http://id.loc.gov/vocabulary/preservationEvents
 
 ## Relationships
 
-The intention is for the relationship in Fedora to be generic, and to use the eventType attribute of the PERMIS event metadata to distinguish different types of events.  This attribute should be indexed for maximum performance.
+The intention is for the relationship in Fedora to be generic, and to use the `eventType` value of the PREMIS event metadata to distinguish different types of events.  This attribute should be indexed for maximum performance.
 
-`isPreservationEventFor` - This is the primary relation from the PreservationEvent to the object on which the preservation event was performed.
+`isPreservationEventFor` - The primary relation from the PreservationEvent to the object on which the preservation event was performed.
 
 `hasPreservationEvent` - Relation from the object on which the preservation event was performed to the PreservationEvent object.
 
