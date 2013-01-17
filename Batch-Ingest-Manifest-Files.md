@@ -43,7 +43,7 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 - `sequencestart`: the index position in the content identifier that marks the start of a numeric string that can be used to sequence the content (e.g., `7`)
 - `sequencelength`: the length of the numeric string in the content identifier that can be used to sequence the content (e.g., `3`)
 
-`objects`:
+`objects`: list of the objects to be ingested
 
 # Object-Level Elements
 `identifier`:
