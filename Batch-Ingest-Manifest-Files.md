@@ -18,9 +18,9 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 
 `qdcsource`: source metadata to be used for generating Qualified Dublin Core metadata for the descMetadata datastream if the batch ingest process needs to generate this metadata; possible values are `contentdm`, `digitizationguide`, and `marcxml` [can be overridden at the object level]
 
-`parentid`:
+`parentid`: if the objects being ingested have a parent object, the key identifier (not pid) of the parent object (e.g., `examplecoll`) [can be overridden at the object level] [Note: partial coding has been done to support use of pid rather than key identifier for this element but is not complete] [Note: if both `parentid` and `autoparentidlength` are specified, the explicit `parentid` takes precedence]
 
-`autoparentidlength`:
+`autoparentidlength`: if the objects being ingested have a parent object and the key identifier of that parent object can be determined algorithmically based on the first _n_ characters of the (child) object's key identifier, the value of _n_ (e.g., `7`) 
 
 `split`:
 - `type`:
