@@ -33,3 +33,20 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 `contentstructure`:
 
 `objects`:
+
+# Object-Level Elements
+`identifier`:
+
+`label`:
+
+`qdcsource`:
+
+`metadata`:
+
+`digitizationguide`:
+
+`fmpexport`:
+
+`marcxml`:
+
+`tripodmets`:
