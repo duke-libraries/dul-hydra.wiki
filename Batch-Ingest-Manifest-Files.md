@@ -15,3 +15,6 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 `adminpolicy`: pid of the Administrative Policy Object pertinent to the objects being ingested (e.g., `duke-apo:abcd`) [can be overridden at the object level]
 
 `label`: label to be used for the object upon ingest (e.g., `Example Collection`)  [can be overridden at the object level]
+
+`qdcsource`: source metadata to be used for generating Qualified Dublin Core metadata for the descMetadata datastream if the batch ingest process needs to generate this metadata; possible values are `contentdm`, `digitizationguide`, and `marcxml` [can be overridden at the object level]
+
