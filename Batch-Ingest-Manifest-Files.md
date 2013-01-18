@@ -10,7 +10,7 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 # Manifest-Level Elements
 `basepath`: path to the top of the directory structure pertinent to the ingest (e.g., `/srv/fedora-working/ingest/ABC/collection/`)
 
-`model`: pid of the Active Fedora model pertinent to the objects being ingested (e.g., `afmodel:Collection`) [can be overridden at the object level]
+`class`: model class name pertinent to the objects being ingested (e.g., `Collection`) [can be overridden at the object level]
 
 `adminpolicy`: pid of the Administrative Policy Object pertinent to the objects being ingested (e.g., `duke-apo:abcd`) [can be overridden at the object level]
 
