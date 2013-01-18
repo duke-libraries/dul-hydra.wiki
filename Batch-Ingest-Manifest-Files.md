@@ -28,7 +28,7 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 - `xpath`: xpath expression indicating how to locate the data for an individual object in the composite file (e.g., `/metadata/record`)
 - `idelement`: name of the element within the individual object data that can be used as the basis for the file name of the individual file being created (e.g., `localid`)
 
-`metadata`: list of metadata types to be added as datastreams to object; possible values are `contentdm`, `digitizationguide`, `dpcmetadata`, `fmpexport`, `jhove`, `marcxml`, and `tripodmets` [can be overridden at the object level]
+`metadata`: list of metadata types to be added as datastreams to object; possible values are `contentdm`, `digitizationguide`, `dpcmetadata`, `fmpexport`, `jhove`, `marcxml`, and `tripodmets` [can be added to at the object level]
 
 `content`: presence of this element indicates that digital content file is available for ingest into 'content' datastream of object  [can be overridden at the object level]
 - `extension`: file name extension (including '.') of digital content file (e.g., `.tif`)
