@@ -24,6 +24,14 @@ The intention is for the relationship in Fedora to be generic, and to use the `e
 
 `hasPreservationEvent` - Relation from the object on which the preservation event was performed to the PreservationEvent object.
 
+Predicate Mappings:
+
+```
+http://id.loc.gov/vocabulary/preservationEvents#:
+    :is_preservation_event_for: isPreservationEventFor
+    :has_preservation_event: hasPreservationEvent
+```
+
 ## Model Mixin
 
 DulHydra::Models::HasPreservationEvents
