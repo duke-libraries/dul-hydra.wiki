@@ -9,4 +9,5 @@ The batch ingest validation process verifies the following for all objects in a 
 
 Possible additional validations to add:
 * that all object datastreams with stored checksums pass Fedora's internal checksum validation test
+* that the object passes Fedora's own internal validation check
 * that, if an object has a parent-child relationship with another object, that relationship is correctly represented in Fedora
