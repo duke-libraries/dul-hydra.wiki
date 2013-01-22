@@ -7,3 +7,6 @@ The batch ingest validation process verifies the following for all objects in a 
 * that the object retrieved from Fedora contains all the datastreams referenced for it in the manifest file and each of those datastreams contains content of some form
 * that, if an external checksum exists for the content datastream (of a Component), the checksum of the datastream in Fedora matches the external checksum
 
+Possible additional validations to add:
+* that all object datastreams with stored checksums pass Fedora's internal checksum validation test
+* that, if an object has a parent-child relationship with another object, that relationship is correctly represented in Fedora
