@@ -2,6 +2,11 @@ Create new branch
 
     git checkout -b newbranch (local only)
 
+Checkout and track a remote branch
+
+    git fetch # to discover remote branch
+    git checkout -b branch origin/branch
+
 Delete a branch
 
     git branch -d branchname (fully merged or in HEAD)
