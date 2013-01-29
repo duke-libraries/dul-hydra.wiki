@@ -7,11 +7,14 @@ Checkout and track a remote branch
     git fetch # to discover remote branch
     git checkout -b branch origin/branch
 
-Delete a branch
+Delete a local branch
 
     git branch -d branchname (fully merged or in HEAD)
     git branch -D branchname (force)
-    git push origin --delete branchname (delete local and remote)
+
+Delete a remote branch
+
+    git push origin --delete branchname
 
 Revert to a previous commit (http://stackoverflow.com/a/1895095)
 
