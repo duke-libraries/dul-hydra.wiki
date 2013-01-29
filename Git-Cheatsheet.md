@@ -37,3 +37,8 @@ http://stackoverflow.com/a/1895095
     /config/*.yml
     # ... but not this one
     !/config/predicate_mappings.yml
+
+### Getting a submodule
+
+    git submodule init
+    git submodule update
