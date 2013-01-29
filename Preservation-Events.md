@@ -1,14 +1,14 @@
 ## Datastream
 
-Class: DulHydra::Datastreams::PremisEventDatastream
+Class: `DulHydra::Datastreams::PremisEventDatastream`
 
-Records a preservation event according to the PREMIS Event metadata recommendation.
+Records a preservation event according to the [PREMIS](http://www.loc.gov/standards/premis/) v2.2 Event entity metadata recommendation.
 
 ## Model
 
 Name: PreservationEvent
 
-Datastream: eventMetadata (DulHydra::Datastreams::PremisEventDatastream)
+Datastream: eventMetadata (`DulHydra::Datastreams::PremisEventDatastream`)
 
 Has a `belongs_to` relationship via `for_object` (through `isPreservationEventFor`) to the object on which the event was performed.
 
@@ -34,7 +34,7 @@ http://id.loc.gov/vocabulary/preservationEvents#:
 
 ## Model Mixin
 
-DulHydra::Models::HasPreservationEvents
+Module: `DulHydra::Models::HasPreservationEvents`
 
 Adds a `has_many` inbound relationship (through `isPreservationEventFor`) via `preservation_events` accessor to related PreservationEvent objects.
 
