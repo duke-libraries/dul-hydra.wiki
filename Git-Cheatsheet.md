@@ -1,22 +1,24 @@
-Create new branch
+### Create new branch
 
     git checkout -b newbranch (local only)
 
-Checkout and track a remote branch
+### Checkout and track a remote branch
 
     git fetch # to discover remote branch
     git checkout -b branch origin/branch
 
-Delete a local branch
+### Delete a local branch
 
     git branch -d branchname (fully merged or in HEAD)
     git branch -D branchname (force)
 
-Delete a remote branch
+### Delete a remote branch
 
     git push origin --delete branchname
 
-Revert to a previous commit (http://stackoverflow.com/a/1895095)
+### Revert to a previous commit
+
+http://stackoverflow.com/a/1895095
 
     # reset the index to the desired tree
     git reset 56e05fced
@@ -29,7 +31,7 @@ Revert to a previous commit (http://stackoverflow.com/a/1895095)
     # Update working copy to reflect the new commit
     git reset --hard
 
-Add an exception to a .gitignore rule
+### Add an exception to a .gitignore rule
 
     # Ignore these
     /config/*.yml
