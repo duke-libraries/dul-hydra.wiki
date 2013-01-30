@@ -38,7 +38,14 @@ http://stackoverflow.com/a/1895095
     # ... but not this one
     !/config/predicate_mappings.yml
 
-### Getting a submodule
+### Get a submodule
 
     git submodule init
     git submodule update
+
+### Create a tag
+
+    # Tag version 0.2.0
+    git tag -a v0.2.0 -m 'DulHydra 0.2.0'
+    # Push tag v0.2.0 to github
+    git push origin v0.2.0
