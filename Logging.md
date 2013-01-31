@@ -4,7 +4,7 @@ At the current time, Rails' logging (using log4r) is set to mimic the default Ra
 
 Rails' logging can be used by calling logger methods (e.g., debug, info, warn, error) on the `logger` object which Rails makes available.  For example, adding `logger.info("my log message")` to an application model, controller, etc., will result in a log entry in either the development or test log for that day, depending on the environment in which the code is run.
 
-
+In addition to the "standard" environment-oriented loggers available via the Rails' `logger` object, it is possible to create and use additional loggers as desired.  For example, the batch ingest process is being modified to log to separate log files, which are configured in config/log4r_batch_ingest.yml.
 
 At the same time (though unrelated to the switch to log4r), I also turned off the "colorizing" of logging to get rid of the color escape codes being written to the log files with certain messages.  This was done by adding the `config.colorize_logging = false` line in config/application.rb.
 
