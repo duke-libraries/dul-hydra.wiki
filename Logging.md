@@ -1,0 +1,6 @@
+In the Dul-Hydra project, the default Ruby/Rails logging framework has been replaced with Log4r.  This involved installation of the log4r gem, construction of a log4r yaml configuration file (config/log4r.yml), and editing of the config/application.rb file to assign log4r's logger as the Rails' logger.
+
+At the current time, Rails' logging (using log4r) is set to mimic the default Rails' logging, which is to log to a file in the log/ directory using a filename based on the environment (e.g., 'development' or 'test').  One difference from the default Rails' logging configuration is that these log files are now date-stamped so that a new one is created each day.
+
+At the same time, I also turned off the "colorizing" of logging to get rid of the color escape codes being written to the log files with certain messages.  This was done by adding the `config.colorize_logging = false` line in config/application.rb.
+
