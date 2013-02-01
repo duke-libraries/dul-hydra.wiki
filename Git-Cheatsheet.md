@@ -15,8 +15,10 @@
 
 ### Delete a local branch
 
-    git branch -d branchname (fully merged or in HEAD)
-    git branch -D branchname (force)
+    # fully merged or in HEAD
+    git branch -d branchname 
+    # force delete
+    git branch -D branchname
 
 ### Delete a remote branch
 
