@@ -7,6 +7,10 @@
     git fetch # to discover remote branch
     git checkout -b branch origin/branch
 
+### Push a local branch to github (creates new remote branch)
+
+    git push origin branchname
+
 ### Delete a local branch
 
     git branch -d branchname (fully merged or in HEAD)
