@@ -1,10 +1,12 @@
-### Create new branch
+### Create new local branch
 
-    git checkout -b newbranch (local only)
+    git checkout -b newbranch
 
-### Checkout and track a remote branch
+### Checkout and track an existing remote branch
 
-    git fetch # to discover remote branch
+    # to discover remote branches, if necessary:
+    git fetch 
+    # ... then:
     git checkout -b branch origin/branch
 
 ### Push a local branch to github (creates new remote branch)
