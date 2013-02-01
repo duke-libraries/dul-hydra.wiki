@@ -4,9 +4,10 @@
 
 ### Checkout and track an existing remote branch
 
-    # to discover remote branches, if necessary:
+    # to discover remote branches, if necessary
     git fetch 
-    # ... then:
+
+    # then checkout
     git checkout -b branch origin/branch
 
 ### Push a local branch to github (creates new remote branch)
@@ -17,6 +18,7 @@
 
     # fully merged or in HEAD
     git branch -d branchname 
+
     # force delete
     git branch -D branchname
 
