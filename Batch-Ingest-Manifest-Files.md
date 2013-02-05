@@ -8,8 +8,6 @@ The batch ingest process assumes, for the most part, a standard directory struct
 Some of the elements noted below can occur either at the "manifest" (i.e., top) level or at the individual object level.  Typically, object-level elements override those at the manifest level.
 
 # Manifest-Level Elements
-`logtag`: character string to pre-pend to the beginning of log file names
-
 `basepath`: path to the top of the directory structure pertinent to the ingest (e.g., `/srv/fedora-working/ingest/ABC/collection/`)
 
 `model`: model class name pertinent to the objects being ingested (e.g., `Collection`) [can be overridden at the object level]
