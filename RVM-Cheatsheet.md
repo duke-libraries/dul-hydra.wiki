@@ -11,4 +11,5 @@ Switch gemset - same Ruby
     $ rvm gemset use gemsetname
 
 Create new gemset - same Ruby
+
 `$ rvm gemset create newgemset`
