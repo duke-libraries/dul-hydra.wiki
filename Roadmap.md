@@ -1,6 +1,6 @@
 ## v0.3.0
 
-### v0.2.1
+### v0.2.1 d2a10af8f1a7e52afeb55aa236ac5bde20fbd8e1
 
 hydra-head 5.4.0
 
