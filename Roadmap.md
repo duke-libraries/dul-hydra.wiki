@@ -15,6 +15,7 @@
 * Determine what type of reports are needed
 * User stories supported
   * ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections.
+  * Stakeholders receive a copy of the validation logs produced by the ingest process.
   * Authorized library staff can log into the repository.
   * Authorized library staff can browse the objects in the repository.
   * Authorized library staff can search the repository by title and identifier.
