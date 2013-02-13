@@ -11,6 +11,12 @@
 * Descriptive metadata mapping to Qualified Dublin Core approved
 * Preservation event metadata practice approved
 * Authentication and authorization needs specified
+* User stories supported
+** ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections.
+** Authorized library staff can log into the repository.
+** Authorized library staff can browse the objects in the repository.
+** Authorized library staff can search the repository by title and identifier.
+** Authorized library staff can retrieve one or more images for delivery to third parties.
 
 
 ## v0.3.0
