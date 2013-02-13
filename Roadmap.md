@@ -9,6 +9,9 @@
 * Vica and Kwilecki ingested
 * Characterization data decisions (use and storage) made and implemented
 * Descriptive metadata mapping to Qualified Dublin Core approved
+* Preservation event metadata practice approved
+* Authentication and authorization needs specified
+
 
 ## v0.3.0
 
