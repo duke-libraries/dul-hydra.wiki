@@ -1,5 +1,15 @@
 ## v1.0.0
-* Implemented on production server
+* Criteria for initial production release
+  * Implemented on production server
+  * Vica and Kwilecki collections ingested
+  * Following user stories supported:
+    * ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections.
+    * Designated stakeholders receive copies of the validation logs produced by the batch ingest process.
+    * A small group of library staff can log into the repository and perform the following actions:
+      * Browse the objects in the repository
+      * Search for objects in the repository by identifier and title
+      * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives)
+      * Retrieve one or more images for delivery to a third party
 * View object audit trails
 * View preservation events
 * Fixity check regime implemented
@@ -14,13 +24,6 @@
 * Authentication and authorization needs specified
 * Preservation events get an admin policy
 * Determine what type of reports are needed
-* User stories supported
-  * ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections.
-  * Stakeholders receive a copy of the validation logs produced by the ingest process.
-  * Authorized library staff can log into the repository.
-  * Authorized library staff can browse the objects in the repository, including all the datastreams and related objects (parent, children, preservation events, targets, and derivatives).
-  * Authorized library staff can search the repository by title and identifier.
-  * Authorized library staff can retrieve one or more images for delivery to third parties.
 
 
 ## v0.3.0
