@@ -3,7 +3,8 @@
 * View object audit trails
 * View preservation events
 * Fixity check regime implemented
-* Implement Target and Derivative models
+* Implement Target model
+* Define and implement Derivative model
 * Implement image delivery service for use by staff
 * Complete administrative interface [need to define "complete"]
 * Vica and Kwilecki ingested
