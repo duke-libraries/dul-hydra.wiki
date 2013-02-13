@@ -5,8 +5,10 @@
 * Fixity check regime implemented
 * Implement Target and Derivative models
 * Implement image delivery service for use by staff
-* Complete administrative interface
-
+* Complete administrative interface [need to define "complete"]
+* Vica and Kwilecki ingested
+* Characterization data decisions (use and storage) made and implemented
+* Descriptive metadata mapping to Qualified Dublin Core approved
 
 ## v0.3.0
 
