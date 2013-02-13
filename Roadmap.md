@@ -1,3 +1,13 @@
+## v1.0.0
+* Implemented on production server
+* View object audit trails
+* View preservation events
+* Fixity check regime implemented
+* Implement Target and Derivative models
+* Implement image delivery service for use by staff
+* Complete administrative interface
+
+
 ## v0.3.0
 
 ### v0.2.1 
