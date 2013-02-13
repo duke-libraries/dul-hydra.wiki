@@ -11,6 +11,11 @@
           * Search for objects in the repository by identifier and title
           * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives)
           * Retrieve one or more images for delivery to a third party
+* Issues remaining to be resolved
+  * Descriptive metadata mapping to Qualified Dublin Core, at least for Vica and Kwilecki collections
+  * Uses made of file characterization data for digital content files and whether such data is stored in the repository
+  * Preservation event metadata practices
+  * Reporting needs
 * Remaining software development tasks
   * View object audit trails
   * View object preservation events
@@ -20,12 +25,6 @@
   * Implement image delivery service for use by staff
   * Complete administrative interface
   * Preservation events get assigned an admin policy
-* Characterization data decisions (use and storage) made and implemented
-* Descriptive metadata mapping to Qualified Dublin Core approved
-* Preservation event metadata practice approved
-* Authentication and authorization needs specified
-* Determine what type of reports are needed
-
 
 ## v0.3.0
 
