@@ -7,10 +7,10 @@
       * Designated stakeholders receive copies of the validation logs produced by the batch ingest process.
       * Fixity checks are run against ingested digital content periodically
       * A small group of library staff can log into the repository and perform the following actions:
-      * Browse the objects in the repository
-      * Search for objects in the repository by identifier and title
-      * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives)
-      * Retrieve one or more images for delivery to a third party
+          * Browse the objects in the repository
+          * Search for objects in the repository by identifier and title
+          * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives)
+          * Retrieve one or more images for delivery to a third party
 * Remaining software development tasks
   * View object audit trails
   * View object preservation events
