@@ -12,6 +12,7 @@
 * Preservation event metadata practice approved
 * Authentication and authorization needs specified
 * Preservation events get an admin policy
+* Determine what type of reports are needed
 * User stories supported
   * ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections.
   * Authorized library staff can log into the repository.
