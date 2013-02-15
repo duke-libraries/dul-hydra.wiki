@@ -6,9 +6,12 @@
 
     # to discover remote branches, if necessary
     git fetch 
-
     # then checkout
     git checkout -b branch origin/branch
+
+    # OR
+    git checkout -b branch
+    git branch --set-upstream branch origin/branch
 
 ### Push a local branch to github (creates new remote branch)
 
