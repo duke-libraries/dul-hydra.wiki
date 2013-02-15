@@ -1,48 +1,12 @@
-## Component belongs_to Item / Item has_many Components
+See also https://github.com/projecthydra/active_fedora/wiki/Relationships.
 
-A **one-directional isPartOf relationship** from Component -> Item such that a Component belongs to one and only one Item, and an Item has many (0 or more) Component parts (but does _not_ have a hasPart relationship in Fedora to the parts).
+## Parent/Child methods and indexing
 
-**Component model:**
+All "child" objects (child belongs_to parent) should have aliases:
 
-    class Component < ActiveFedora::Base
-      belongs_to :item, :property => :is_part_of, :class_name => 'Item'
-    end
+    #parent
+    #parent=
 
-**Item model:**
+All "parent" objects (parent has_many children) should have alias:
 
-    class Item < ActiveFedora::Base
-      has_many :components, :property => :is_part_of, :inbound => true, :class_name => 'Component'
-    end
-
-### Examples from Rails console
-
-Add relationship from Item side: append Component to `i.components` (don't have to save Item to persist relationship in Fedora)
-
-    >> c = Component.create
-     => #<Component:-3317198817906593687 @pid="changeme:7" > 
-    >> i = Item.create
-     => #<Item:-4257014214250004127 @pid="changeme:8" > 
-    >> i.components << c
-     => [#<Component:-3317198817906593687 @pid="changeme:7" >] 
-    >> c.item
-     => #<Item:-3138316514265547563 @pid="changeme:8" > 
-
-Add relationship from Component side: set `c.item` to Item and save `c` to persist relationship in Fedora:
-
-    >> c = Component.create
-     => #<Component:-2077553887768847654 @pid="changeme:9" > 
-    >> i = Item.create
-     => #<Item:-2107299566372493906 @pid="changeme:10" > 
-    >> c.item = i
-     => #<Item:-2107299566372493906 @pid="changeme:10" > 
-    >> c.item # NOT YET PERSISTED TO FEDORA!
-     => #<Item:-2107299566372493906 @pid="changeme:10" > 
-    >> c.save # PERSISTED TO FEDORA
-     => true 
-    >> c2 = Component.find(c.pid)
-     => #<Component:4140166978314351982 @pid="changeme:9" > 
-    >> c2.item
-     => #<Item:-4009734262823123442 @pid="changeme:10" > 
-    >> i.components
-     => [#<Component:-1494282201889201822 @pid="changeme:9" >] 
-
+    #children
