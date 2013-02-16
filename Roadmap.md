@@ -28,6 +28,11 @@
 
 ## v0.3.0
 
+* Implemented catalog-based views for listing Collections, Items, and Components; index controller actions and view templates removed for those models.
+* Customized catalog show view; Collection, Item, and Component show actions and view template removed.
+* Datastream views added.
+* #new, #create, #edit, #update, #destroy actions removed from model controllers.
+
 ### v0.2.1 
 
 SHA: d2a10af8f1a7e52afeb55aa236ac5bde20fbd8e1
