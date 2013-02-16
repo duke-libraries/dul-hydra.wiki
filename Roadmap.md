@@ -35,13 +35,15 @@
 
 ### v0.2.1 
 
-SHA: d2a10af8f1a7e52afeb55aa236ac5bde20fbd8e1
-
 hydra-head 5.4.0
+
+SHA: d2a10af8f1a7e52afeb55aa236ac5bde20fbd8e1
 
 ## v0.2.0
 
-hydra-head 5.2.0, blacklight 4.0.1, rails 3.2.11
+* hydra-head 5.2.0
+* blacklight 4.0.1
+* rails 3.2.11
 
 ## v0.1.0
 
