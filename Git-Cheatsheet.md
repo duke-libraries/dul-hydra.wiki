@@ -62,3 +62,7 @@ http://stackoverflow.com/a/1895095
     git tag -a v0.2.0 -m 'DulHydra 0.2.0'
     # Push tag v0.2.0 to github
     git push origin v0.2.0
+
+### Pull in upstream changes
+
+    git fetch upstream
