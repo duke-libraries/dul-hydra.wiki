@@ -15,4 +15,4 @@ All modules are in DulHydra::Models namespace
 
 ### HasPreservationEvents
   * Provides a `has_many` relationship to PreservationEvent objects
-  * See [Preservation-Events] for more information.
+  * See [Preservation Events](Preservation-Events) for more information.
