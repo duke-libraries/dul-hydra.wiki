@@ -7,9 +7,9 @@ One of the goals for the repository project set forth in the pilot was to bring 
 * Tripod2 (Vica collection and item records, Kwilecki collection and item records)
 
 For the pilot, we downloaded the metadata from each source and stored it "as is" in a separate datastream in the appropriate collection or item object:
-* Aleph data extracted as MarcXML and stored in a "marcXML" datastream
-* CONTENTdm data extracted using custom XML export (basically the custom export format used for Tripod2) and stored in a "contentdm" datastream
-* Tripod2 METS data copied from .../static/xml/mets/... on TUCASI_CIFS5 and stored in a "tripodMets" datastream
+* Aleph data was extracted as MarcXML and stored in a "marcXML" datastream
+* CONTENTdm data was extracted using custom XML export (basically the custom export format used for Tripod2) and stored in a "contentdm" datastream
+* Tripod2 METS data was copied from .../static/xml/mets/... on TUCASI_CIFS5 and stored in a "tripodMets" datastream
 
 (**Note:** For the pilot, we explicitly decided not to deal with any descriptive metadata that might be found in finding aids.  We recognized, however, that finding aids might be a source of descriptive metadata for certain objects.)
 
