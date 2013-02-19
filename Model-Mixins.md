@@ -9,6 +9,7 @@ All modules are in DulHydra::Models namespace
 
 ### Governable
   * Provides a `belongs_to` relationship to AdminPolicy objects
+  * See [Enabling Admin Policy Use and Enforcement](Enabling-Admin-Policy-Use-and-Enforcement)
 
 ### HasContent
   * Provides a `content` datastream
