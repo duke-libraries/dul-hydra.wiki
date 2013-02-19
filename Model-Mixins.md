@@ -1,0 +1,15 @@
+## Summary
+
+All modules are in DulHydra::Models namespace
+
+* Describable 
+  * Provides a descriptive metadata datastream
+  * Provides `title` and `identifier` accessors
+* AccessControllable
+  * Provides Hydra-compliant rights metadata datastream
+* Governable
+  * Provides a `belongs_to` relationship to AdminPolicy objects
+* HasContent
+  * Provides a `content` datastream
+* HasPreservationEvents
+  * Provides a `has_many` relationship to PreservationEvent objects
