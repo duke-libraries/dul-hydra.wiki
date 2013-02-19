@@ -16,6 +16,8 @@
   * Uses made of file characterization data for digital content files and whether such data is stored in the repository
   * Preservation event metadata practices
   * Reporting needs
+  * Admin policy naming convention
+  * Default permissions policies
 * Remaining software development tasks
   * View object audit trails
   * View object preservation events
