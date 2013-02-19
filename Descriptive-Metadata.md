@@ -11,3 +11,8 @@ For the pilot, we downloaded the metadata from each source and stored it "as is"
 * CONTENTdm data extracted using custom XML export (basically the custom export format used for Tripod2) and stored in a "contentdm" datastream
 * Tripod2 METS data copied from .../static/xml/mets/... on TUCASI_CIFS5 and stored in a "tripodMets" datastream
 
+# Normalization of descriptive metadata into Hydra "descMetadata" datastream
+In addition to the simple storage of descriptive metadata described above, for the pilot, we also normalized the descriptive metadata into a common schema with which we could leverage the opinionated metadata functionality provided as part of the Hydra Project.  ("Opinionated metadata" is a mechanism for defining a terminology that provides a translation between Ruby objects and XML data.)  We stored the normalized metadata in a "descMetadata" datastream in each object.
+
+For the pilot, we used Qualified Dublin Core (QDC) as the common schema for the "normalized" descriptive metadata.  (Many Hydra sites use MODS as the common schema for descriptive metadata and, in the pilot, we initially experimented with MODS, but ultimately opted for QDC as a closer fit to current metadata practices, at least for the digital collections involved in the pilot.)
+
