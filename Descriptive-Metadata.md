@@ -5,6 +5,7 @@ One of the goals for the repository project set forth in the pilot was to bring 
 * Aleph (Vica collection and item records, Kwilecki collection record)
 * CONTENTdm (Kwilecki collection and item records)
 * Tripod2 (Vica collection and item records, Kwilecki collection and item records)
+
 For the pilot, we downloaded the metadata from each source and stored it "as is" in a separate datastream in the appropriate collection or item object:
 * Aleph data extracted as MarcXML and stored in a "marcXML" datastream
 * CONTENTdm data extracted using custom XML export (basically the custom export format used for Tripod2) and stored in a "contentdm" datastream
