@@ -16,3 +16,6 @@
 ffi
 * libQtCore4-devel
 
+sqlite3
+* libsqlite3
+* libsqlite3-devel
