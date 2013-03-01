@@ -1,6 +1,6 @@
-[Credit: http://www.tiplite.com/how-to-install-rvm-on-windows-using-cygwin/]
+## RVM requirements
 
-RVM requirements
+[Credit: http://www.tiplite.com/how-to-install-rvm-on-windows-using-cygwin/]
 
 * curl (for downloading RVM installer script)
 * git (for downloading RVM files)
@@ -11,6 +11,6 @@ RVM requirements
 * libreadline7 + source (for readline support in irb)
 * zlib-devel (required for installing gems)
 
-ffi requirement
+## ffi requirement
 
 libQtCore4-devel
