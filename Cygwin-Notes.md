@@ -15,5 +15,6 @@
 
 ffi
 * libQtCore4-devel
+
 libv8
 * gcc4-g++
