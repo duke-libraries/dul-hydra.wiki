@@ -11,6 +11,9 @@
 * libreadline7 + source (for readline support in irb)
 * zlib-devel (required for installing gems)
 
-## ffi requirement
+## Requirement for specific gems
 
-libQtCore4-devel
+ffi
+* libQtCore4-devel
+libv8
+* gcc4-g++
