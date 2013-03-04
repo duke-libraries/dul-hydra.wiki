@@ -18,4 +18,12 @@ Jim C's comments ...
 and this for the first page of the comic book per se
 `<order>3</order> <orderlabel>1</orderlabel> <label>Page 1</label>`
 (We may not actually need the "orderlabel" element all that much but it seems good to me to at least make provision for it.)
-* I personally would make the outer elements "structures" and "structure" rather than "orderings" and "ordering" but I don't feel strongly about that.
+* I kind of like structures/structure/Structurable better than orderings/ordering/Orderable but I don't feel real strongly about it.
+```
+<structures use="Master Image">
+  <structure type="physical">
+    <order>1</order>
+    <label>Page 1</label>
+  </structure>
+</structures>
+```
