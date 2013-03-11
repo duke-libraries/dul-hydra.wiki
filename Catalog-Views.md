@@ -13,3 +13,6 @@ Collection duke:1
          Title: Vica
     Identifier: vicca01
 ```
+
+## Show
+
