@@ -19,9 +19,11 @@ Run `rake db:migrate` and `rake db:test:prepare`
 * I am a staff member and I want to rename a zip archive.
 * I am a staff member and I want to see a list of all zip archives in the repository.
 * I am a staff member and need a manifest created containing metadata about each file in the zip archive.
+  * Please list specific example of metadata to include
 * I am a staff member and want to modify an image from the repository before it is zipped into an archive with other requested images.
+  * Please list examples of specific modifications
 * I am a staff member and want to replace a mistakenly selected file in the zipped archive.
-* I am a staff member and want to save the zipped archive to the preferred storage mechanism of the requester ( CD, DVD, FTP, Flash Drive, Hard Drive).
+* I am a staff member and want to save the zipped archive to the preferred storage mechanism of the requester (CD, DVD, FTP, Flash Drive, Hard Drive).
 
 ## Scenarios
 
