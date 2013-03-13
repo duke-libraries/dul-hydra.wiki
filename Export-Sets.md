@@ -21,7 +21,7 @@ Run `rake db:migrate` and `rake db:test:prepare`
 * I am a staff member and need a manifest created containing metadata about each file in the zip archive.
 * I am a staff member and want to modify an image from the repository before it is zipped into an archive with other requested images.
 * I am a staff member and want to replace a mistakenly selected file in the zipped archive.
-
+* I am a staff member and want to save the zipped archive to the preferred storage mechanism of the requester ( CD, DVD, FTP, Flash Drive, Hard Drive).
 
 ## Scenarios
 
@@ -32,3 +32,6 @@ THEN the exported file name matches the source file name.
 GIVEN a content-bearing object not having a source file name,
 WHEN I include the object in an export set,
 THEN the exported file name is generated from the PID, the datastream ID and the MIME type of the content.
+
+GIVEN Patron requests incur a charge which needs to be collected before the images can be delivered,
+WHEN a request has been completed the DPC contacts RL to inform them that the request has been completed THEN Rubenstein Library staff handle communication with the patron.
