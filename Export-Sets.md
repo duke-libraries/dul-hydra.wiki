@@ -15,6 +15,13 @@ Run `rake db:migrate` and `rake db:test:prepare`
 * I am a staff member and I want to delete the zip file, but retain the export set for possible future re-generation.
 * I am a staff member and I want to re-generate the zip archive for an export set.
 * I am a repository administrator and I want to remove old zip archives but retain the export sets.
+* I am a staff member and I want to name the zip archive with the specific requesters' name.
+* I am a staff member and I want to rename a zip archive.
+* I am a staff member and I want to see a list of all zip archives in the repository.
+* I am a staff member and need a manifest created containing metadata about each file in the zip archive.
+* I am a staff member and want to modify an image from the repository before it is zipped into an archive with other requested images.
+* I am a staff member and want to replace a mistakenly selected file in the zipped archive.
+
 
 ## Scenarios
 
