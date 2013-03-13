@@ -34,4 +34,4 @@ WHEN I include the object in an export set,
 THEN the exported file name is generated from the PID, the datastream ID and the MIME type of the content.
 
 GIVEN Patron requests incur a charge which needs to be collected before the images can be delivered,
-WHEN a request has been completed the DPC contacts RL to inform them that the request has been completed THEN Rubenstein Library staff handle communication with the patron.
+WHEN a request has been completed the DPC contacts RL to inform them that the request has been completed, THEN Rubenstein Library staff handle communication with the patron.
