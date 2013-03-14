@@ -2,6 +2,9 @@ Fixity checks will be implemented only on "content" datastreams, and only for th
 
 Each fixity check will be recorded in a new [PreservationEvent](Preservation-Events) object (eventType = 'fixity check') and associating it with the object having the content datastream validated via an isPreservationEventFor relationship.
 
+Each content datastream will be validated every 60 days.  Report of successful completion of fixity check or error report will be delivered to repository manager and collection owner.  Both success and error reports should include date of task, and comma-separated list for import into Excel of PID, other id, title, stored checksum, and generated checksum for each content datastream tested, and results of the test (PASS, FAIL). 
+
+
 ### Task
 
 dul_hydra:check_fixity objects=N
