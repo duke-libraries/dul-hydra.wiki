@@ -18,7 +18,7 @@ Run `rake db:migrate` and `rake db:test:prepare`
 * I am a staff member and I want to name the export set with the specific requesters' name. (Issue #137)
 * I am a staff member and I want to rename an export set. (Issue #149)
 * I am a staff member and I want to see a list of all export sets. 
-* I am a staff member and need a manifest (README.txt) created containing metadata about each file in the export set.
+* I am a staff member and need a manifest (README.txt) created containing metadata about each file in the export set. (Issue #150)
   * File name
   * Component title, if available
   * Item title
