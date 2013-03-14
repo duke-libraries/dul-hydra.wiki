@@ -37,4 +37,4 @@ THEN the exported file name is generated from the PID, the datastream ID and the
 
 GIVEN Patron requests incur a charge which needs to be collected before the images can be delivered,
 WHEN a request has been completed the DPC contacts RL to inform them that the request has been completed, 
-THEN Rubenstein Library staff handle communication with the patron.
+THEN Rubenstein Library staff handle communication with the patron and deliver the images.
