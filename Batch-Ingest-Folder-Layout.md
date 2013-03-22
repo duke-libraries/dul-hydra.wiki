@@ -17,7 +17,7 @@ The batch ingest process is expecting a folder layout like that outlined below. 
 
 The `manifests` directory contains the various manifests used for the ingest (e.g., `collection.yml`, `item.yml`, `component.yml`).
 
-The `collection`, `component`, `item`, and `target` directories contain data pertinent to the ingest of that particular type of object.  (Not all ingests will include all types of objects.)  Each of these object type directories will contain at least the following directories:
+The `collection`, `component`, `item`, and `target` directories contain data pertinent to the ingest of that particular type of object.  (Not all ingests will include all types of objects.)  Each of these object type directories will contain at least the following directories:  (Note: In the current version of the batch ingest process, these directories must exist for each object type prior to the start of the ingest process.  Eventually this will be fixed so that the process creates any it needs that are not already there.)
 
 ```
 <object-type>
