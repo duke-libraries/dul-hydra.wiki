@@ -1,15 +1,15 @@
 ## v1.0.0
 * Criteria for initial production release
-  * Implemented on production server
-  * Vica and Kwilecki collections ingested
+  * Implemented on production server [Issues #155 and #156]
+  * Vica and Kwilecki collections ingested [Issues #164 and #165]
   * Following user stories supported:
-      * ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections
-      * Designated stakeholders receive copies of the validation logs produced by the batch ingest process
+      * ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections [DONE]
+      * Designated stakeholders receive copies of the validation logs produced by the batch ingest process [DONE - can be emailed following ingest]
       * Fixity checks are run against ingested digital content periodically
       * A small group of library staff can log into the repository and perform the following actions:
-          * Browse the objects in the repository
-          * Search for objects in the repository by identifier and title
-          * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives)
+          * Browse the objects in the repository [DONE]
+          * Search for objects in the repository by identifier and title [DONE]
+          * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives) [Recommend removing "stored derivatives" from this list -- not needed for Vica or Kwilecki]
           * Retrieve one or more images for delivery to a third party
 * Issues remaining to be resolved
   * Descriptive metadata mapping to Qualified Dublin Core, at least for Vica and Kwilecki collections
