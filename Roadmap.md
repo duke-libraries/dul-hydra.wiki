@@ -19,14 +19,14 @@
   * Admin policy naming convention
   * Default permissions policies
 * Remaining software development tasks
-  * View object audit trails
-  * View object preservation events
+  * View object audit trails [DONE]
+  * View object preservation events [DONE]
   * Fixity check regime implemented
-  * Implement Target model
-  * Define and implement Derivative model
+  * Implement Target model [DONE]
+  * Define and implement Derivative model [Recommend removing from this milestone -- not needed for Vica or Kwilecki]
   * Implement image delivery service for use by staff
-  * Complete administrative interface
-  * Preservation events get assigned an admin policy
+  * Complete administrative interface [Can we identify what remains to be done?]
+  * Preservation events get assigned an admin policy [DONE?]
 
 ## v0.3.0
 
