@@ -15,9 +15,9 @@
   * Descriptive metadata mapping to Qualified Dublin Core, at least for Vica and Kwilecki collections [DONE ... will use TripodMETS descriptive metadata as basis]
   * Uses made of file characterization data for digital content files and whether such data is stored in the repository [DONE ... won't store JHOVE data in object]
   * Preservation event metadata practices [DONE]
-  * Reporting needs [User stories needed]
+  * Reporting needs [Find out if anything in particular is needed for v1.0.0]
   * Admin policy naming convention [DONE]
-  * Default permissions policies [Don't think we need to worry about this for v1.0]
+  * Default permissions policies [Don't think we need to worry about this for v1.0.0]
 * Remaining software development tasks
   * View object audit trails [DONE]
   * View object preservation events [DONE]
