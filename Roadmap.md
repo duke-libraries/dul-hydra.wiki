@@ -12,12 +12,12 @@
           * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives) [Recommend removing "stored derivatives" from this list -- not needed for Vica or Kwilecki]
           * Retrieve one or more images for delivery to a third party
 * Issues remaining to be resolved
-  * Descriptive metadata mapping to Qualified Dublin Core, at least for Vica and Kwilecki collections
-  * Uses made of file characterization data for digital content files and whether such data is stored in the repository
-  * Preservation event metadata practices
-  * Reporting needs
-  * Admin policy naming convention
-  * Default permissions policies
+  * Descriptive metadata mapping to Qualified Dublin Core, at least for Vica and Kwilecki collections [DONE ... will use TripodMETS descriptive metadata as basis]
+  * Uses made of file characterization data for digital content files and whether such data is stored in the repository [DONE ... won't store JHOVE data in object]
+  * Preservation event metadata practices [DONE]
+  * Reporting needs [User stories needed]
+  * Admin policy naming convention [DONE]
+  * Default permissions policies [Don't think we need to worry about this for v1.0]
 * Remaining software development tasks
   * View object audit trails [DONE]
   * View object preservation events [DONE]
