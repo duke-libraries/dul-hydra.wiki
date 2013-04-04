@@ -8,5 +8,5 @@ Each content datastream will be validated every 60 days.  Report of successful c
 
 ### Task
 
-dul_hydra:check_fixity [objects=100] [period=60]
+dul_hydra:fixity:check [objects=100] [period=60]
 
