@@ -5,3 +5,6 @@ This documents the steps I am taking to see if I can set up Fedora and Solr in m
 * Used jetty-distribution-9.0.0.v20130308.tar.gz
 * Installed into /opt directory
 
+# Fedora
+* Need to install two instances of Fedora Commons, one for development environment and one for test environment.
+* See [https://github.com/projecthydra/hydra-jetty/tree/v5.1.0/fedora](https://github.com/projecthydra/hydra-jetty/tree/v5.1.0/fedora) for information on how hydra-jetty updated Fedora 3.6.1 for its use.  Expect to use basically the same approach for updating an installation of Fedora 3.6.2 for use in Hydra development and test environments (independent of hydra-jetty).
