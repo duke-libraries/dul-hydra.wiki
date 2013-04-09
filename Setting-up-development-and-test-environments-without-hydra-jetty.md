@@ -8,3 +8,4 @@ This documents the steps I am taking to see if I can set up Fedora and Solr in m
 # Fedora
 * Need to install two instances of Fedora Commons, one for development environment and one for test environment.
 * See [https://github.com/projecthydra/hydra-jetty/tree/v5.1.0/fedora](https://github.com/projecthydra/hydra-jetty/tree/v5.1.0/fedora) for information on how hydra-jetty updated Fedora 3.6.1 for its use.  Expect to use basically the same approach for updating an installation of Fedora 3.6.2 for use in Hydra development and test environments (independent of hydra-jetty).
+* Installed Fedora into /opt/fedora.  This resulted in the following directories in /opt/fedora/ : client docs install pdp server.  Following the hydra-jetty convention, created a directory named default in /opt/fedora/ and moved docs, install, pdp, and server in there.
