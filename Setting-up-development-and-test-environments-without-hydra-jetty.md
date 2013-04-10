@@ -2,7 +2,7 @@ This documents the steps I am taking to see if I can set up Fedora and Solr in m
 
 # Jetty
 * Installed into /opt directory
-* Ran into problems trying to latest version of Jetty (9), so I switched to Jetty 6.1.26, which matches the version used in the latest tagged version of hydra-jetty (5.1.0).  So far, this seems to work fine.
+* Ran into problems trying to latest version of Jetty (9), so I switched to Jetty 6.1.26 (available for download at [http://dist.codehaus.org/jetty/jetty-6.1.26/](http://dist.codehaus.org/jetty/jetty-6.1.26/)), which matches the version used in the latest tagged version of hydra-jetty (5.1.0).  So far, this seems to work fine.
 
 * Basically used instructions found at [http://pietervogelaar.nl/ubuntu-12-04-install-jetty-9/](http://pietervogelaar.nl/ubuntu-12-04-install-jetty-9/), starting from the "Download latest Jetty distribution", except that I configured Jetty to run at port 8983 instead of 8085 in order to be consistent with the port used in hydra-jetty.
 * Used jetty-distribution-9.0.0.v20130308.tar.gz
