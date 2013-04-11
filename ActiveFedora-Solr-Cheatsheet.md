@@ -2,17 +2,17 @@
 
 How to avoid hard-coding Solr field names.
 
-`ActiveFedora::SolrService.solr_name` covers simple cases
-
 ```ruby
-ActiveFedora::SolrService.solr_name(:identifier, :symbol)
-```
-
-For more complex cases, use `Solrizer.default_field_mapper.solr_name`:
-
-```ruby
-# sortable (single-valued) date field
-Solrizer.default_field_mapper.solr_name(:create_date, :sortable, type: :date)
+> ActiveFedora::SolrService.solr_name(:field, type: :string)
+ => "field_tesim" 
+> ActiveFedora::SolrService.solr_name(:field, type: :text)
+ => "field_tesim" 
+> ActiveFedora::SolrService.solr_name(:field, type: :symbol)
+ => "field_ssim" 
+> ActiveFedora::SolrService.solr_name(:field, type: :date)
+ => "field_dtsim" 
+> ActiveFedora::SolrService.solr_name(:field, :sortable, type: :date)
+ => "field_dti" 
 ```
 
 ## Queries
