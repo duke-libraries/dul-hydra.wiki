@@ -1,3 +1,22 @@
+== Solr Field Names
+
+How to avoid hard-coding Solr field names.
+
+`ActiveFedora::SolrService.solr_name` covers simple cases
+
+```ruby
+ActiveFedora::SolrService.solr_name(:identifier, :symbol)
+```
+
+For more complex cases, use `Solrizer.default_field_mapper.solr_name`:
+
+```ruby
+# sortable (single-valued) date field
+Solrizer.default_field_mapper.solr_name(:create_date, :sortable, type: :date)
+```
+
+== Queries
+
 To find results matching a given query:
 `ActiveFedora::SolrService.query(query, :rows => limit, :sort => SORT)`
 
