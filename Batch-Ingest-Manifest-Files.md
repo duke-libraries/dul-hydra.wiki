@@ -74,6 +74,7 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 * :identifier
 * :label
 * :model
+* BatchObjectDatastreams::DATASTREAMS
 * BatchObjectRelationship::RELATIONSHIPS (:admin_policy, :parent, :collection)
 
 
