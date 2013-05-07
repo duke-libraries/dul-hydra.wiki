@@ -65,12 +65,14 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 # Manifest keys
 * :basepath
 * :batch (:id, :name, :description)
+* :datastreams
 * :label
 * :model
 * :objects
 * BatchObjectRelationship::RELATIONSHIPS (:admin_policy, :parent, :collection)
 
 # Object keys
+* :datastreams
 * :identifier
 * :label
 * :model
