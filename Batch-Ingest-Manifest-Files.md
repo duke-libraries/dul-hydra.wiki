@@ -61,3 +61,19 @@ Some of the elements noted below can occur either at the "manifest" (i.e., top) 
 `marcxml`: location of MarcXML data for object if not standard (e.g., `0823589.xml`)
 
 `tripodmets`: location of Tripod METS data object if not standard (e.g., `/nas/CIFS5/mets/ExampleColl/`)
+
+# Manifest keys
+* :basepath
+* :batch (:id, :name, :description)
+* :label
+* :model
+* :objects
+* BatchObjectRelationship::RELATIONSHIPS (:admin_policy, :parent, :collection)
+
+# Object keys
+* :identifier
+* :label
+* :model
+* BatchObjectRelationship::RELATIONSHIPS (:admin_policy, :parent, :collection)
+
+
