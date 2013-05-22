@@ -1,0 +1,18 @@
+* `name`
+* `description`
+* `batch`
+  * `name`
+  * `description`
+  * `user`
+  * `id`
+* `basepath`
+* `label`
+* `model`
+* `checksum`
+  * `location`
+  * `source`
+  * `type`
+  * `node_xpath`
+  * `identifier_element`
+  * `type_xpath`
+  * `value_xpath`
