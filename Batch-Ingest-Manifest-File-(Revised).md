@@ -17,4 +17,9 @@
   * `type_xpath`
   * `value_xpath`
 * `content`, `contentMetadata`, `contentdm`, `descMetadata`, `digitizationGuide`, `dpcMetadata`, `fmpExport`, `marcXML`, `rightsMetadata`, `tripodMets`
-  
+  * `extension`
+  * `location`
+* `admin_policy`, `collection`, `parent`
+  * `pid`
+  * `id`
+  * `autoidlength`
