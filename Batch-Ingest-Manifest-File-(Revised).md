@@ -16,3 +16,5 @@
   * `identifier_element`
   * `type_xpath`
   * `value_xpath`
+* `content`, `contentMetadata`, `contentdm`, `descMetadata`, `digitizationGuide`, `dpcMetadata`, `fmpExport`, `marcXML`, `rightsMetadata`, `tripodMets`
+  
