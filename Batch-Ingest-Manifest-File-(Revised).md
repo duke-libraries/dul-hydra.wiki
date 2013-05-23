@@ -37,7 +37,6 @@ Information about the contents of a manifest file.
   * `type`
   * `value`
 * `content`, `contentMetadata`, `contentdm`, `descMetadata`, `digitizationGuide`, `dpcMetadata`, `fmpExport`, `marcXML`, `rightsMetadata`, `tripodMets`
-  * `location`
 * `admin_policy`, `collection`, `parent`
   * `pid`
   * `id`
