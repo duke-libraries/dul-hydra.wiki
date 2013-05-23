@@ -10,6 +10,7 @@ Information about the contents of a manifest file.
 * `basepath`
 * `label`
 * `model`
+* `datastreams`
 * `checksum`
   * `location`
   * `source`
@@ -31,6 +32,7 @@ Information about the contents of a manifest file.
 * `identifier`
 * `label`
 * `model`
+* `datastreams`
 * `checksum`
   * `type`
   * `value`
