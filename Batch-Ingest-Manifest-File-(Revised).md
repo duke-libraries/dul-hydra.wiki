@@ -1,5 +1,5 @@
-
 # Manifest Level
+
 * `name`
 * `description`
 * `batch`
