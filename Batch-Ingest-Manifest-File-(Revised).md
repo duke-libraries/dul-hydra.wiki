@@ -1,3 +1,4 @@
+# Manifest Level
 * `name`
 * `description`
 * `batch`
@@ -24,3 +25,17 @@
   * `id`
   * `autoidlength`
 * `objects`
+
+# Object Level
+* `identifier`
+* `label`
+* `model`
+* `checksum`
+  * `type`
+  * `value`
+* `content`, `contentMetadata`, `contentdm`, `descMetadata`, `digitizationGuide`, `dpcMetadata`, `fmpExport`, `marcXML`, `rightsMetadata`, `tripodMets`
+  * `location`
+* `admin_policy`, `collection`, `parent`
+  * `pid`
+  * `id`
+  * `autoidlength`
