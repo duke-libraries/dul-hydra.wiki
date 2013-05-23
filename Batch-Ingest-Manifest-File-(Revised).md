@@ -23,3 +23,4 @@
   * `pid`
   * `id`
   * `autoidlength`
+* `objects`
