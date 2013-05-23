@@ -1,5 +1,5 @@
+Information about the contents of a manifest file. 
 # Manifest Level
-
 * `name`
 * `description`
 * `batch`
