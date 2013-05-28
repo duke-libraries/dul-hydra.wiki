@@ -26,6 +26,7 @@ Information about the contents of a manifest file.
   * `pid`
   * `id`
   * `autoidlength`
+  * `batchid`
 * `objects`
 
 # Object Level
@@ -41,3 +42,4 @@ Information about the contents of a manifest file.
   * `pid`
   * `id`
   * `autoidlength`
+  * `batchid`
