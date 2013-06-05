@@ -1,7 +1,10 @@
+## v1.1
+* Refactored batch ingest process
+
 ## v1.0.0
 * Criteria for initial production release
-  * Implemented on production server [Issues #155 and #156]
-  * Vica and Kwilecki collections ingested [Issues #164 and #165]
+  * Implemented on production server [DONE]
+  * Vica and Kwilecki collections ingested [DONE]
   * Following user stories supported:
       * ITS staff, using data supplied by DPC and other library staff, can ingest batches of existing DPC digital collections [DONE]
       * Designated stakeholders receive copies of the validation logs produced by the batch ingest process [DONE - can be emailed following ingest]
@@ -10,7 +13,7 @@
           * Browse the objects in the repository [DONE]
           * Search for objects in the repository by identifier and title [DONE]
           * View all the datastreams associated with an object and all other objects related to that object (e.g., parent object, child objects, preservation events, image targets, and stored derivatives) [Recommend removing "stored derivatives" from this list -- not needed for Vica or Kwilecki]
-          * Retrieve one or more images for delivery to a third party
+          * Retrieve one or more images for delivery to a third party [DONE]
 * Issues remaining to be resolved
   * Descriptive metadata mapping to Qualified Dublin Core, at least for Vica and Kwilecki collections [DONE ... will use TripodMETS descriptive metadata as basis]
   * Uses made of file characterization data for digital content files and whether such data is stored in the repository [DONE ... won't store JHOVE data in object]
@@ -24,9 +27,9 @@
   * Fixity check regime implemented
   * Implement Target model [DONE]
   * Define and implement Derivative model [Recommend removing from this milestone -- not needed for Vica or Kwilecki]
-  * Implement image delivery service for use by staff
-  * Complete administrative interface [Can we identify what remains to be done?]
-  * Preservation events get assigned an admin policy [DONE?]
+  * Implement image delivery service for use by staff [DONE]
+  * Complete administrative interface [DONE]
+  * Preservation events get assigned an admin policy [DONE]
 
 ## v0.3.0
 
