@@ -35,3 +35,17 @@ Result of SolrService.query is an array.  Iterate through this and create a Solr
 To retrieve the ActiveFedora object for the object represented by the Solr document:
 `ActiveFedora::Base.find(doc.id, :cast => true)`
 (Not sure if need :cast parameter)
+
+## Finding and Fixing a descMetadata Field Value
+
+The following commands were used to find and fix a situation where the 'creator' attribute was not set on a group of Components as they were ingested:
+
+```ruby
+tbf = ActiveFedora::SolrService.query("-creator_tesim:['' TO *] AND active_fedora_model_ssi:Component", :rows=>999)
+tbf.each do |r|
+  doc = SolrDocument.new(r)
+  c = ActiveFedora::Base.find(doc.id, :cast => true)
+  c.creator = 'DPC'
+  c.save
+end
+```
