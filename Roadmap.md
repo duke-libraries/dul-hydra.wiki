@@ -1,4 +1,5 @@
 ## v1.1
+* Target date for release: September 30, 2013
 * Refactored batch ingest process
 
 ## v1.0.0
