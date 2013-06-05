@@ -1,6 +1,7 @@
 ## v1.1
 * Target date for release: September 30, 2013
 * Refactored batch ingest process
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=11)
 
 ## v1.0.0
 * Criteria for initial production release
