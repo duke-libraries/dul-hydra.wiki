@@ -5,3 +5,7 @@ Duke University Libraries has a number of digitized collections (primarily, stil
 Version 1.0 of the batch ingest process accomplished the intended goal but with code that was not well-designed.
 
 # Re-Design (v1.1)
+A major re-factoring of the process is underway for v1.1.  At the time of this writing, the refactoring work in progress can be found in the batch-ingest branch.  
+
+A key aspect of the new design is the introduction of an IngestBatchObject ActiveRecord model just prior to the actual ingest action.  (IngestBatchObject extends a BatchObject model, with an eye toward possible later development of an UpdateBatchObject model.)  Each IngestBatchObject object represents a single object that is to be ingested into the repository.  It is intended to contain all the information needed to properly create the corresponding ActiveFedora object, including attributes for (ActiveFedora) model and object label, as well as related BatchObjectDatastream and BatchObjectRelationship objects containing information about the datastreams and relationships to be created during the ingest.
+
