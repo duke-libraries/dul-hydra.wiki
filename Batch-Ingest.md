@@ -16,3 +16,10 @@ A key aspect of the new design is the introduction of an **IngestBatchObject** A
 **BatchObjectRelationship** objects contain information about relationships (other than hasModel) that should be created during the ingest.  Attributes include the name of the relationship (e.g., "parent", "child", "admin_policy") and a designation of the object of the relationship (i.e., its PID, in our current implementation).
 
 **IngestBatchObject** objects are grouped into a **Batch**, which is processed by running **BatchProcessor**.  BatchProcessor validates the IngestBatchObject's in the Batch and then ingests each one in turn by creating the appropriate ActiveFedora model object, setting its properties, and adding the appropriate datastreams and relationships.  The BatchProcessor also performs a number of verification steps on the ingested object, including comparing the Fedora-generated checksum with the externally calculated checksum if one is provided.  Running the BatchProcessor produces a **BatchRun** object, which summarizes statistics related to the ingest and its outcome (success / failure).
+
+## Ingest Manifests
+The normalized "ingest batch objects" described in the section above can be created in any number of ways.  This section describes the approach we are taking with our legacy digitized collections.  There is a certain degree of commonality among these collections in terms of where the digital content files are stored, how they are named, where the descriptive and technical metadata resides, and what format the metadata uses ... but there are certain differences between various collections and even within any given collection, due to evolving practices over a number of years, outsourcing, etc.
+
+We decided to use the concept of a "manifest" to describe a group of related legacy content and its metadata.  A **manifest** is a YAML file.  It has two primary sections ... a "manifest-level" section that applies to all the objects covered by the manifest and an "objects" section that enumerates the objects covered by the manifest and provides the ability to override any or all of the manifest-level settings for that particular object.
+
+
