@@ -66,3 +66,18 @@ http://stackoverflow.com/a/1895095
 ### Pull in upstream changes
 
     git fetch upstream
+    git merge upstream/master # merges upstream into local master branch
+
+### Squash commits
+
+I want to squash last three commits on feature-branch into one commit:
+
+    git checkout master
+    git pull --rebase origin
+    git checkout feature-branch
+    git rebase master
+    git rebase --interactive HEAD~3
+    # After rebasing
+    get push -f origin feature-branch
+
+See http://ndlib.github.io/practices/one-commit-per-pull-request/ for more detail.
