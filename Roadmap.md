@@ -8,7 +8,7 @@
 ## v1.1
 * Target date for release: September 30, 2013
 * Refactored batch ingest process
-* Persist batch fixity check records in database [postponed to 1.2]
+* ~~Persist batch fixity check records in database~~ [postponed to 1.2]
 * Enhanced search options (e.g., by PID)
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=11)
 
