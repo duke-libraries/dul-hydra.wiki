@@ -17,7 +17,7 @@ object.permissions.grant :read, :to => :group, :name => 'public'
 # current API
 object.permissions = [{:type => 'group', :name => 'public', :access => 'read'}]
 
-# grant registered read
+# grant registered edit
 object.permissions.grant :edit, :to => :registered
 
 # revoke is harder with the current API
