@@ -1,7 +1,10 @@
-## v1.2
+## v1.3
 * Target date for release: December 31, 2013
-* Integrate with Shibboleth for user authentication
 * Web interface for single object submission
+
+## v1.2
+* Target date for release: October 31, 2013
+* Integrate with Shibboleth for user authentication
 * Improved user experience for batch ingest
 * Persist batch fixity check records in database [postponed from 1.1]
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=12)
