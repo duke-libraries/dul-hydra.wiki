@@ -1,6 +1,6 @@
 ## v1.3
 * Target date for release: December 31, 2013
-* Web interface for single object submission
+* Web interface for single object submission [postponed from 1.2]
 * Ability to edit descriptive metadata
 * Ability to upload content
 * Web interface to ingest a batch of content files and an associated spreadsheet of Qualified Dublin Core descriptive metadata
