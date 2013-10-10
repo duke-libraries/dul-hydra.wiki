@@ -4,6 +4,7 @@
 * Ability to edit descriptive metadata
 * Ability to upload content
 * Web interface to ingest a batch of content files and an associated spreadsheet of Qualified Dublin Core descriptive metadata
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=13)
 
 ## v1.2
 * Target date for release: October 31, 2013
