@@ -4,10 +4,11 @@
 * Run `rake db:migrate`
 * Run `rake assets:clean assets:precompile`
 * Reindex AdminPolicy objects at console: `AdminPolicy.find_each { |apo| apo.update_index }`
-* Delete all non-AdminPolicy objects (except, of course, for the Fedora system objects): `RAILS_ENV=production rake repo:delete_range namespace='duke' start=1 stop=nnnn`, where `nnnn` is the highest numbered `duke:*` object
-* Reset Fedora PID starting point
-  * Delete (only) row in fedora3.pidGen table in MySQL database: `delete from pidGen`
-  * Restart Fedora
-* Ingest Kwilecki and Vica collections 
+* PreservationEvents are handled differently in v1.2 than they are in v1.1. They were ActiveFedora objects in v1.1 and are ActiveRecord objects in v1.2.  We have not created a mechanism for converting v1.1 PreservationEvents into v1.2 PreservationEvents.  Our strategy instead is to be delete the v1.1 objects and re-ingest them under v.1.2.
+ * Delete all non-AdminPolicy objects (except, of course, for the Fedora system objects): `RAILS_ENV=production rake repo:delete_range namespace='ns' start=mmmm stop=nnnn`
+ * Reset Fedora PID starting point if desired
+   * Delete the only row in the Fedora database pidGen table: `delete from pidGen`
+   * Restart Fedora
+ * (Re-)Ingest objects
 
 ### 1.3
