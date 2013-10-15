@@ -12,3 +12,5 @@
  * (Re-)Ingest objects
 
 ### 1.3
+
+* Must have copy of `grouper.yml` in config directory. 
