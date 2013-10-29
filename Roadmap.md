@@ -8,7 +8,7 @@
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=13)
 
 ## v1.2
-* Target date for release: October 31, 2013
+* Released: October 29, 2013
 * Integrate with Shibboleth for user authentication
 * Improved user experience for batch ingest
 * Persist batch fixity check records in database [postponed from 1.1]
