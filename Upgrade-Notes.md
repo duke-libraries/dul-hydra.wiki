@@ -16,3 +16,5 @@
 * Must have copy of `grouper.yml` in config directory. 
 * Must have copy of `groups.yml` in config directory. 
 * Must have copy of `folder_ingest.yml` in config directory.
+* Run `rake db:migrate`
+* Run `rake assets:clean assets:precompile`
