@@ -14,3 +14,4 @@
 ### 1.3
 
 * Must have copy of `grouper.yml` in config directory. 
+* Must have copy of `folder_ingest.yml` in config directory.
