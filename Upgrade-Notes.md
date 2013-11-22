@@ -1,3 +1,11 @@
+### 1.3
+
+* Must have copy of `grouper.yml` in config directory. 
+* Must have copy of `ability_group_map.yml` in config directory. 
+* Must have copy of `folder_ingest.yml` in config directory.
+* Run `rake db:migrate`
+* Run `rake assets:clean assets:precompile`
+
 ### 1.2
 
 * Destroy users before running db migrations: `User.destroy_all`
@@ -10,11 +18,3 @@
    * Delete the only row in the Fedora database pidGen table: `delete from pidGen`
    * Restart Fedora
  * (Re-)Ingest objects
-
-### 1.3
-
-* Must have copy of `grouper.yml` in config directory. 
-* Must have copy of `groups.yml` in config directory. 
-* Must have copy of `folder_ingest.yml` in config directory.
-* Run `rake db:migrate`
-* Run `rake assets:clean assets:precompile`
