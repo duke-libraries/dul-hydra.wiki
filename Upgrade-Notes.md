@@ -3,8 +3,8 @@
 * Must have copy of `grouper.yml` in config directory. 
 * Must have copy of `ability_group_map.yml` in config directory. 
 * Must have copy of `folder_ingest.yml` in config directory.
-* Run `rake db:migrate`
-* Run `rake assets:clean assets:precompile`
+* Run `RAILS_ENV=production rake db:migrate`
+* Run `rake assets:precompile`
 
 ### 1.2
 
