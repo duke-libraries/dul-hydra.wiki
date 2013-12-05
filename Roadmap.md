@@ -1,10 +1,18 @@
+## v1.4
+* Target date for release: March 31, 2014
+* Web interface for single object submission [postponed from 1.3]
+* Ability to upload content [postponed from 1.3]
+* Web interface to ingest a spreadsheet of Qualified Dublin Core descriptive metadata [postponed from 1.3]
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=14)
+
 ## v1.3
 * Target date for release: December 31, 2013
-* Web interface for single object submission
-* Ability to edit descriptive metadata
-* Ability to upload content
-* Web interface to ingest a batch of content files and an associated spreadsheet of Qualified Dublin Core descriptive metadata
-* Integration of Grouper groups for access controls.
+* ~~Web interface for single object submission~~ [postponed to 1.4]
+* Ability to edit descriptive metadata [DONE]
+* ~~Ability to upload content~~ [postponed to 1.4]
+* Web interface to ingest a batch of content files [DONE]
+* ~~Web interface to ingest a spreadsheet of Qualified Dublin Core descriptive metadata~~ [postponed to 1.4]
+* Integration of Grouper groups for access controls. [DONE]
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=13)
 
 ## v1.2
