@@ -5,6 +5,4 @@ Replace pattern in multiple files
 - Press `Q` for "Query-Replace in Files...": you will be prompted for query/substitution regexps.
 - `C-x s !` to save all files
 
-Newline and indent
-
-`C-j`
+Newline and indent - `C-j`
