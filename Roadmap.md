@@ -6,7 +6,7 @@
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=14)
 
 ## v1.3
-* Target date for release: December 31, 2013
+* Released: December 19, 2013
 * ~~Web interface for single object submission~~ [postponed to 1.4]
 * Ability to edit descriptive metadata [DONE]
 * ~~Ability to upload content~~ [postponed to 1.4]
