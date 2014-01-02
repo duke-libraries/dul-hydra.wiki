@@ -6,6 +6,6 @@ Cf. [Upgrading Rails 3.2 to 4.0](http://edgeguides.rubyonrails.org/upgrading_rub
   * development - false
   * test - false
   * production - true
-
+* Remove `config.active_record.auto_explain_threshold_in_seconds` from any environments that use it (e.g., config/environments/development.rb)
 
  
