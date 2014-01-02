@@ -1,2 +1,5 @@
+Cf. [Upgrading Rails 3.2 to 4.0](http://edgeguides.rubyonrails.org/upgrading_ruby_on_rails.html#upgrading-from-rails-3-2-to-rails-4-0)
+
+* Remove `config.action_dispatch.best_standards_support` from any environments that have it (e.g., config/environments/development.rb)
 * Remove `config.whiny_nils` from config/environments/development.rb
  
