@@ -2,5 +2,10 @@ Cf. [Upgrading Rails 3.2 to 4.0](http://edgeguides.rubyonrails.org/upgrading_rub
 
 * Remove `config.action_dispatch.best_standards_support` from any environments that have it (e.g., config/environments/development.rb)
 * Remove `config.whiny_nils` from any environments that have it (e.g., config/environments/development.rb and config/environments/test.rb)
+* Set `config.eager_load` as follows in respective config/environments/*.rb:
+* * development - false
+* * test - false
+* * production - true
+
 
  
