@@ -1,3 +1,3 @@
-## AdminPolicy Objects
+### AdminPolicy Objects
 
 "Admin Policy for [collection name]"
