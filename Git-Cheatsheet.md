@@ -84,6 +84,8 @@ See http://ndlib.github.io/practices/one-commit-per-pull-request/ for more detai
 
 ### Hot fixes (git flow procedure)
 
+See http://nvie.com/posts/a-successful-git-branching-model/.
+
 Example for create hotfix version 1.2.1
 
 Branch from master
