@@ -81,3 +81,33 @@ I want to squash last three commits on feature-branch into one commit:
     get push -f origin feature-branch
 
 See http://ndlib.github.io/practices/one-commit-per-pull-request/ for more detail.
+
+### Hot fixes (git flow procedure)
+
+Example for create hotfix version 1.2.1
+
+Branch from master
+
+    $ git checkout master
+    $ git pull
+    $ git checkout -b hotfix-1.2.1
+    [Fix stuff and commit to hotfix-1.2.1]
+
+Merge into master
+
+    $ git checkout master
+    $ git pull
+    $ git merge --no-ff hotfix-1.2.1
+    $ git push origin master
+
+Tag
+
+    $ git tag -a v1.2.1 -m "DulHydra 1.2.1"
+    $ git push origin v1.2.1
+
+Merge into develop
+
+    $ git checkout develop
+    $ git pull
+    $ git merge --no-ff hotfix-1.2.1
+    $ git push origin develop
