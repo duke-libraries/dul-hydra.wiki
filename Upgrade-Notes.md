@@ -4,6 +4,7 @@
 * Make sure there is a copy of any relevant metadata file profile files (e.g,. `contentdm_export.yml`) in config/metadata_file_profiles directory.  See `config/metadata_file_profiles/metadata_file_profile.yml.sample` for a sample file.
 * Run `RAILS_ENV=production rake db:migrate`
 * Run `rake assets:precompile`
+* Add `SUPERUSER_GROUP:` with the appropriate value to `config/local_env.yml`
 
 ### 1.3
 
