@@ -8,3 +8,9 @@ I'd like to see the following:
 * Well-formedness (also only available for some formats)
 * File locked (permissions set in format restricting access)
 
+**Matthew**
+I second everything on Jim's list. Also:
+* MACtimes
+* Filesize 
+
+If we're running a tools such as FITS on ingest, how feasible is it to save that output as an additional datastream? I don't necessarily want everything FITS spits out to be indexed, but would like the ability to access that information at some later date.
