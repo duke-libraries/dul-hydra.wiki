@@ -10,6 +10,7 @@ I'd like to see the following:
 
 **Matthew**
 I second everything on Jim's list. Also:
+* Filetype/MIMEtype for collection profiling)
 * MACtimes
 * Filesize 
 
