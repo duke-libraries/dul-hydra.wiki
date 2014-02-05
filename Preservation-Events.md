@@ -1,3 +1,5 @@
+*** THIS PAGE IS SUPERSEDED ***
+
 ## Datastream
 
 Class: `DulHydra::Datastreams::PremisEventDatastream`
