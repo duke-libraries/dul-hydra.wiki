@@ -1,6 +1,6 @@
 ### New Form
 
-Select Collection (required)
+Select Collection (required - preset if launched from "Add Item" link on collection page)
 
 Select one or more files to upload (required)
 
