@@ -18,6 +18,7 @@ SUBMIT
 - Set the item's admin policy to the collection's admin policy, if present
 - Copy the permissions on the collection to the item
 - Grant the edit permission to the user creating the item
+- Create a "creation" PreservationEvent for the item
 - For each file:
   - Create a new Component
   - Set the file to the component's content
@@ -27,6 +28,7 @@ SUBMIT
   - Set the component's admin policy to the collection's admin policy, if present
   - Copy the permissions on the collection to the component
   - Grant the edit permission to the user creating the component
+  - Create an "ingestion" PreservationEvent for the Component
 - Copy the thumbnail from the first Component that has one to the Item thumbnail
 - Copy the Item thumbnail, if it has one to the Collection, unless it already has one
 
