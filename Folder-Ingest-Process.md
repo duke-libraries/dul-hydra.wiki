@@ -1,6 +1,6 @@
 ### Preparation
 
-- Targets must be in a `targets` subfolder of the top level folder.  Component files my be in the top level folder or any subfolder.
+- Targets must be in a `targets` subfolder of the top level folder.  Component files may be in the top level folder or any subfolder.
 - If using the "identifier" file naming convention to identify items, then all files must have the same identifier length.  If this is not the case, then "you have to something different".
 
 ### Process
