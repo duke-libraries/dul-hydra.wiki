@@ -1,4 +1,4 @@
-See #290
+https://github.com/duke-libraries/dul-hydra/issues/290
 
 ### New Form
 
