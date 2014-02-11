@@ -15,9 +15,7 @@ SUBMIT
 - Create a new Item
 - Set the descriptive metadata
 - Add the item to the collection
-- Set the item's admin policy to the collection's admin policy, if present
-- Copy the permissions on the collection to the item
-- Grant the edit permission to the user creating the item
+- Set the initial permissions of the Item -- see [Initial Permissions for New Objects](https://github.com/duke-libraries/dul-hydra/wiki/Permissions-Issues#wiki-initial-permissions-for-new-objects)
 - Create a "creation" PreservationEvent for the item
 - For each file:
   - Create a new Component
@@ -25,9 +23,7 @@ SUBMIT
   - Add the component to the item
   - Generate a thumbnail for the component (if appropriate for the file type)
   - Set the source term (dc:source) to the original file name
-  - Set the component's admin policy to the collection's admin policy, if present
-  - Copy the permissions on the collection to the component
-  - Grant the edit permission to the user creating the component
+  - Set the initial permissions of the Component -- see [Initial Permissions for New Objects](https://github.com/duke-libraries/dul-hydra/wiki/Permissions-Issues#wiki-initial-permissions-for-new-objects)
   - Create an "ingestion" PreservationEvent for the Component
 - Copy the thumbnail from the first Component that has one to the Item thumbnail
 - Copy the Item thumbnail, if it has one to the Collection, unless it already has one
