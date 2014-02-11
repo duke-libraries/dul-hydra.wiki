@@ -2,7 +2,7 @@
 
 #### Single object creation:
 
-  - If the new object has a "parent" (Item-Collection, Component-Item, Attachment-AttachedTo), then:
+  - If the new object has a "parent" (Item-Collection, Component-Item, Attachment-AttachedTo, Target-IsExternalTargetFor), then:
     - Apply the admin policy of the "parent", if it has one
     - If the "parent" does not have an admin policy, copy its  explicit permissions (rightsMetadata)
   - Grant explicit "edit" permission to the user creating the object
