@@ -1,6 +1,7 @@
 ### 1.4
 
 * Rails has been upgraded to version 4 -- see [Upgrading-to-Rails-4](Upgrading-to-Rails-4).
+* Install the dependencies for hydra-derivatives -- https://github.com/projecthydra/hydra-derivatives#dependencies
 * Make sure there is a copy of any relevant metadata file profile files (e.g,. `contentdm_export.yml`) in config/metadata_file_profiles directory.  See `config/metadata_file_profiles/metadata_file_profile.yml.sample` for a sample file.
 * Run `RAILS_ENV=production rake db:migrate`
 * Run `rake assets:precompile`
