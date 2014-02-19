@@ -15,3 +15,6 @@ I second everything on Jim's list. Also:
 * Filesize 
 
 If we're running a tools such as FITS on ingest, how feasible is it to save that output as an additional datastream? I don't necessarily want everything FITS spits out to be indexed, but would like the ability to access that information at some later date.
+
+**Winston**
+* If Format (above) doesn't include Operating System, I think that could be useful. 
