@@ -5,7 +5,8 @@
   * Install FITS in /srv/fits-[version] and soft link /srv/fits.
   * Add /srv/fits to PATH
 * Make sure there is a copy of any relevant metadata file profile files (e.g,. `contentdm_export.yml`) in config/metadata_file_profiles directory.  See `config/metadata_file_profiles/metadata_file_profile.yml.sample` for a sample file.
-* Run `RAILS_ENV=production rake db:migrate`
+* Run `rake db:migrate`
+* Run `rake dul_hydra:upgrade:export_sets`
 * Run `rake assets:precompile`
 * Add `SUPERUSER_GROUP` with the appropriate value to `config/local_env.yml`
 
