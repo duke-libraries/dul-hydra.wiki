@@ -1,6 +1,7 @@
 ## v1.5
 * Target date for release: June 30, 2014
 * File characterization
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=15)
 
 ## v1.4
 * Target date for release: March 31, 2014
