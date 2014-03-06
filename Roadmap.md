@@ -1,3 +1,7 @@
+## v1.5
+* Target date for release: June 30, 2014
+* File characterization
+
 ## v1.4
 * Target date for release: March 31, 2014
 * Web interface for single object submission [postponed from 1.3]
