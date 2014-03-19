@@ -10,6 +10,9 @@
 * Run `rake dul_hydra:upgrade:original_file_names`
 * Run `rake assets:precompile`
 * Add `SUPERUSER_GROUP` with the appropriate value to `config/local_env.yml`
+* Update the production environment config (`config/environments/production.rb`):
+  * REMOVE `ActionMailer::Base.default`.
+  * ADD `config.action_mailer.default_options`, setting `:from` and `:reply_to` appropriately.
 
 ### 1.3
 
