@@ -1,6 +1,9 @@
 ## v1.5
 * Target date for release: June 30, 2014
 * File characterization
+* Upgrade to hydra-head 7.0
+* Composite object creation (item + component(s) in one step)?
+* Implement [projecthydra/browse-everything](https://github.com/projecthydra/browse-everything) (integration with DropBox and other cloud storage services, etc.)
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=15)
 
 ## v1.4
