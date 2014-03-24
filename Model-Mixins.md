@@ -1,5 +1,7 @@
 All modules are in DulHydra::Models namespace
 
+*** INCOMPLETE -- SEE app/model/concerns/dul_hydra IN SOURCE CODE ***
+
 ### Describable
   * Provides a descriptive metadata datastream
   * Provides `title` and `identifier` accessors
