@@ -5,7 +5,7 @@ All modules are in DulHydra::Models namespace
   * Provides `title` and `identifier` accessors
 
 ### AccessControllable
-  * Provides a Hydra-compliant rights metadata datastream
+  * Provides a Hydra-compliant rightsMetadata datastream
 
 ### Governable
   * Provides a `belongs_to` relationship to AdminPolicy objects
