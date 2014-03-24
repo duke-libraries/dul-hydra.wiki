@@ -3,6 +3,10 @@
 * File characterization
 * Upgrade to hydra-head 7.0
 * Composite object creation (item + component(s) in one step)?
+* Migrate admin policies to collections:
+  * Implement Hydra::AdminPolicy on Collection
+  * Migrate is_governed_by relationships from APOs to Collections
+  * Remove AdminPolicy model and objects
 * Implement [projecthydra/browse-everything](https://github.com/projecthydra/browse-everything) (integration with DropBox and other cloud storage services, etc.)
 * Implement [projecthydra/hydra-batch-edit](https://github.com/projecthydra/hydra-batch-edit)?
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=15)
