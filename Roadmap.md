@@ -1,4 +1,4 @@
-## v1.5
+## v2.0
 * Target date for release: June 30, 2014
 * File characterization
 * Upgrade to hydra-head 7.0
