@@ -8,7 +8,7 @@
 * A list of the user's recently bookmarked objects (if any, with a link to all)
 * Pending events
 * News items
-* Basic information about the repository
+* Basic information about the repository, such as:
 ** who it serves (RL, DC, Course Assets, etc.)
 ** what type of content we preserve
 ** what we mean by preservation repository
