@@ -12,7 +12,7 @@
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=15)
 
 ## v1.4
-* Target date for release: March 31, 2014
+* Released: March 31, 2014
 * Web interface for single object submission [postponed from 1.3]
 * Ability to upload content [postponed from 1.3]
 * Web interface to ingest a spreadsheet of Qualified Dublin Core descriptive metadata [postponed from 1.3]
