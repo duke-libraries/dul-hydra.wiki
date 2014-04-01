@@ -1,5 +1,7 @@
 ### 2.0
-* Install redis.  `sudo yum install redis` 
+* Redis
+  * Install redis.  `sudo yum install redis` 
+  * Configure redis service to start at server start-up. `sudo chkconfig --level 2345 redis on`
 
 ### 1.4
 
