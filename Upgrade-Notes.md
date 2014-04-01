@@ -1,3 +1,6 @@
+### 2.0
+* Install redis.  `sudo yum install redis` 
+
 ### 1.4
 
 * Rails has been upgraded to version 4 -- see [Upgrading-to-Rails-4](Upgrading-to-Rails-4).
