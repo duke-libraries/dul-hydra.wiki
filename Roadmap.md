@@ -2,6 +2,7 @@
 * Target date for release: June 30, 2014
 * File characterization
 * Upgrade to hydra-head 7.0 **DONE**
+* Accommodate Duke Core in descriptive metadata
 * Composite object creation (item + component(s) in one step)?
 * Migrate admin policies to collections:
   * Implement Hydra::AdminPolicy on Collection
