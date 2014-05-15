@@ -1,7 +1,11 @@
 ### 2.0
+
 * Redis
   * Install redis.  `sudo yum install redis` 
   * Configure redis service to start at server start-up. `sudo chkconfig --level 2345 redis on`
+* Roles
+  * Run `rake db:migrate`
+  * Create roles at /roles
 
 ### 1.4
 
