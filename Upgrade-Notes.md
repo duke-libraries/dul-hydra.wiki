@@ -6,6 +6,8 @@
 * Roles
   * Run `rake db:migrate`
   * Create roles based on the legacy ability group map at config/ability_group_map.yml.
+* Assets
+  * Run `rake assets:clean assets:precompile`
 
 ### 1.4
 
