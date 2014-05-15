@@ -5,7 +5,7 @@
   * Configure redis service to start at server start-up. `sudo chkconfig --level 2345 redis on`
 * Roles
   * Run `rake db:migrate`
-  * Create roles at /roles
+  * Create roles based on the legacy ability group map at config/ability_group_map.yml.
 
 ### 1.4
 
