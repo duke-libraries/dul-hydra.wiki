@@ -9,7 +9,7 @@ cp freshclam.conf.sample freshclam.conf
 Edit freshclam.conf
 
 - Comment out `# Example`
-- Uncomment `DatabaseMirror db.XY.clamav.net` and change XY to us
+- Uncomment `DatabaseMirror db.XY.clamav.net` and change `XY` to `us`
 - Save
 
 Run `freshclam -v`
