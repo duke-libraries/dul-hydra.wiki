@@ -7,7 +7,7 @@
 ## v2.0
 * Target date for release: June 30, 2014
 * Upgrade to hydra-head 7.0 **DONE**
-* Accommodate Duke Core in descriptive metadata
+* Accommodate Duke Core in descriptive metadata  **DONE**
 * Composite object creation (item + component(s) in one step)?
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=15)
 
