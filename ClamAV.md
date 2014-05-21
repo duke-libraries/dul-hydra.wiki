@@ -1,4 +1,4 @@
-To install on Mac, with homebrew
+## To install on Mac, with homebrew
 
 ```sh
 brew install clamav
@@ -14,3 +14,26 @@ Edit freshclam.conf
 
 Run `freshclam -v`
 
+## Ruby
+
+Install `clamav` gem
+
+Scan file:
+
+```ruby
+ClamAV.instance.scanfile(path)
+```
+
+Returns virusname (String), if found, or exit code (Fixnum, 0 is success)
+
+Info:
+
+```ruby
+# ClamAV version
+ClamAV.instance.version
+```
+
+```sh
+# ClamAV version/DB version
+sigtool --version
+```
