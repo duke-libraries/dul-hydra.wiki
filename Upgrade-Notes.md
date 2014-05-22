@@ -6,6 +6,12 @@
 * Roles
   * Run `rake db:migrate`
   * Create roles based on the legacy ability group map at config/ability_group_map.yml.  The legacy config file may then be deleted.
+* Antivirus
+  * Add to `config/environments/production.rb`:
+  ```ruby
+DulHydra::Services::Antivirus.load!
+  ```
+
 * Assets
   * Run `rake assets:clean assets:precompile`
 
