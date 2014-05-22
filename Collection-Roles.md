@@ -1,23 +1,22 @@
 ## Owner
 
 Abilities
-- CAN edit the admin policy governing the collection
-- CAN edit collection
-- CAN modify collection permissions
 - CAN manage collection roles (grant/revoke Curator, Contributor)
 
 ## Curator
 
 Abilities
-- CAN edit collection
-- CAN modify collection permissions
-- CANNOT change the admin policy governing the collection
-- CAN manage the Submitter role
+- CAN manage the Contributor role
 
 ## Contributor
 
 Abilities
-- CAN create new items in collection
+- CAN create new items in the collection
 - On items created:
   - CAN edit metadata
   - CANNOT edit permissions 
+  - CAN create components
+  - On components created:
+    - CAN edit metadata
+    - CAN upload file
+    - CANNOT edit permissions
