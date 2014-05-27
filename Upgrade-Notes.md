@@ -12,6 +12,9 @@
 DulHydra::Services::Antivirus.load!
   ```
 
+* Contact Us Email Address
+  * Add `CONTACT_EMAIL:` with appropriate value to `config/local_env.yml`
+
 * Assets
   * Run `rake assets:clean assets:precompile`
 
