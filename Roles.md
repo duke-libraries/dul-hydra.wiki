@@ -13,10 +13,12 @@
 
 - **Curator**
   - Has Ingester, Cataloger and Contributor abilities
-  - Can grant Ingester, Cataloger and Contributor roles
-  - Can grant read and discover permissions (not edit) on object or policy
+  - Can grant/revoke Ingester, Cataloger and Contributor roles
+  - Can grant/revoke read and discover permissions (not edit) on object or policy
   - Can set or lift embargoes
   - Can modify license metadata
 
 - **Owner**
-  - Can EDIT -- i.e., manage object or policy
+  - Can EDIT
+  - Can grant/revoke Curator, Ingester, Cataloger and Contributor roles
+  - Only a repository administrator can grant or revoke the Owner role
