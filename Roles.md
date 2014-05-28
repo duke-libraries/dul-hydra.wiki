@@ -12,7 +12,7 @@
 ### Consumer
 
 - Acquires Reader role
-- Can READ, DOWNLOAD
+- Can DOWNLOAD
 
 ### Contributor
 
