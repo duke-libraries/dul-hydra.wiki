@@ -17,7 +17,7 @@
 - **Ingester**
   - Has Cataloger and Contributor abilities
   - Can also upload
-  - **This role is granted to an object's creator** (i.e., ingester)
+  - *This role is granted to an object's creator* (i.e., ingester)
 - **Cataloger**
   - Can read, download
   - Can edit descriptive metadata
