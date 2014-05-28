@@ -14,7 +14,7 @@
 - **Curator**
   - Has Ingester, Cataloger and Contributor abilities
   - Can grant/revoke Ingester, Cataloger and Contributor roles
-  - Can grant/revoke read and discover permissions (not edit) on object or policy
+  - Can grant/revoke read and discover permissions (not edit) 
   - Can set or lift embargoes
   - Can modify license metadata
 
