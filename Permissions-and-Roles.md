@@ -14,6 +14,8 @@
   - Has Ingester, Cataloger and Contributor abilities
   - Can grant Ingester, Cataloger and Contributor roles
   - Can grant read and discover permissions on object or policy
+  - Can set or lift embargoes
+  - Can modify license metadata
 - **Ingester**
   - Has Cataloger and Contributor abilities
   - Can also upload
