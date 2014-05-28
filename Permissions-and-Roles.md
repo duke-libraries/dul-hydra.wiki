@@ -1,6 +1,6 @@
 ## Summary
 
-### Perrmissions (Hydra)
+### Permissions (Hydra)
 
 - Edit
 - Read
