@@ -9,7 +9,7 @@
 ### Roles (DUL-specific)
 
 - **Owner**
-  - Can manage object or policy
+  - Can edit -- i.e., manage object or policy
 - **Curator**
   - Has Ingester, Cataloger and Contributor abilities
   - Can grant Ingester, Cataloger and Contributor roles
