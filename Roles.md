@@ -1,38 +1,48 @@
-- BROWSER
-  - Can DISCOVER
+## Role Definitions and Abilities
 
-- READER
-  - Acquires BROWSER role
-  - Can READ (but not download)
+### Browser
 
-- CONSUMER
-  - Acquires READER role
-  - Can READ, DOWNLOAD
+- Can DISCOVER
 
-- CONTRIBUTOR
-  - Acquires READER role
-  - Can ADD CHILDREN (to objects that have children)
+### Reader
 
-- CATALOGER
-  - Acquires CONSUMER role
-  - Can EDIT DESCRIPTIVE METADATA (but not content)
+- Acquires Browser role
+- Can READ (but not download)
 
-- INGESTER
-  - Acquires CATALOGER and CONTRIBUTOR roles
-  - Can UPLOAD
-  - *This role is automatically granted to an object's creator* and is perhaps not often explicitly granted.
+### Consumer
 
-- CURATOR
-  - Acquires INGESTER, CATALOGER and CONTRIBUTOR roles
-  - Can grant/revoke Ingester, Cataloger and Contributor roles
-  - Can set or lift embargoes
-  - Can modify license metadata
+- Acquires Reader role
+- Can READ, DOWNLOAD
 
-- OWNER
-  - Acquires CURATOR role
-  - Can EDIT
-  - Can grant/revoke Curator, Ingester, Cataloger and Contributor roles
-  - Only a repository administrator (superuser) can grant or revoke the Owner role
+### Contributor
+
+- Acquires Reader role
+- Can ADD CHILDREN (to objects that have children)
+
+### Cataloger
+
+- Acquires Consumer role
+- Can EDIT DESCRIPTIVE METADATA (but not content)
+
+### Ingester
+
+- Acquires Cataloger and Contributor roles
+- Can UPLOAD
+- *This role is automatically granted to an object's creator* and is perhaps not often explicitly granted.
+
+### Curator
+
+- Acquires Ingester role
+- Can grant/revoke Ingester, Cataloger and Contributor roles
+- Can set or lift embargoes
+- Can modify license metadata
+
+### Owner
+
+- Acquires Curator role
+- Can EDIT
+- Can grant/revoke Curator, Ingester, Cataloger and Contributor roles
+- Only a repository administrator (superuser) can grant or revoke the Owner role
 
 ## Roles and Policies
 
