@@ -12,6 +12,9 @@
 DulHydra::Services::Antivirus.load!
   ```
 
+* Help URL
+  * Add `HELP_URL:` with appropriate value to `config/local_env.yml`
+
 * Contact Us Email Address
   * Add `CONTACT_EMAIL:` with appropriate value to `config/local_env.yml`
 
