@@ -26,9 +26,10 @@
 
 ### Ingester
 
+*This role is automatically granted to an object's creator*
+
 - Acquires Cataloger and Contributor roles
 - Can UPLOAD
-- *This role is automatically granted to an object's creator* and is perhaps not often explicitly granted.
 
 ### Curator
 
