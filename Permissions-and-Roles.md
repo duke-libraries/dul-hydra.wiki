@@ -14,7 +14,7 @@
 
 - **Cataloger**
   - Can READ, download
-  - Can edit descriptive metadata
+  - Can edit descriptive metadata (cannot edit rights or upload)
 
 - **Ingester**
   - Has Cataloger and Contributor abilities
@@ -24,7 +24,7 @@
 - **Curator**
   - Has Ingester, Cataloger and Contributor abilities
   - Can grant Ingester, Cataloger and Contributor roles
-  - Can grant read and discover permissions on object or policy
+  - Can grant read and discover permissions (not edit) on object or policy
   - Can set or lift embargoes
   - Can modify license metadata
 
