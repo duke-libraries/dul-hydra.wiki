@@ -47,7 +47,3 @@
 ## Roles and Policies
 
 Roles should be inheritable via governing Admin Policy objects in a similar fashion as permissions, and is the preferred method of granting roles.
-
-## Roles and Child Objects
-
-Child objects -- e.g., Items of Collections, or Components of Items -- should "inherit" the roles of their parents, either by Admin Policy (preferred) or explicit assignment. 
