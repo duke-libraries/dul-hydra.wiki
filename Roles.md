@@ -46,7 +46,7 @@
 
 ## Roles and Policies
 
-Roles should be inheritable via governing Admin Policy objects in a similar fashion as permissions, as is the preferred method of granting roles.
+Roles should be inheritable via governing Admin Policy objects in a similar fashion as permissions, and is the preferred method of granting roles.
 
 ## Roles and Child Objects
 
