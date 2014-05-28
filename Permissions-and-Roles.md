@@ -15,7 +15,9 @@
   - Can grant Ingester, Cataloger and Contributor roles
   - Can grant read and discover permissions on object or policy
 - Ingester
-  - Can read, download, upload
+  - Has Cataloger and Contributor abilities
+  - Can also upload
+  - **This role is granted to an object's creator** (i.e., ingester)
 - Cataloger
   - Can read, download
   - Can edit descriptive metadata
