@@ -40,10 +40,11 @@
 
 ### Owner
 
+*Only a repository administrator can grant or revoke the Owner role*
+
 - Acquires Curator role
 - Can EDIT
 - Can grant/revoke Curator, Ingester, Cataloger and Contributor roles
-- Only a repository administrator (superuser) can grant or revoke the Owner role
 
 ## Roles and Policies
 
