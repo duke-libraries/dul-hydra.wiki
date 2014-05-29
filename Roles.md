@@ -2,54 +2,67 @@
 
 ### Searcher
 
-- Can DISCOVER (i.e., find through "gated discovery")
+- Can discover (i.e., find through "gated discovery")
 
 ### Reader
 
 - Acquires Searcher role
-- Can READ (metadata and object properties)
+- Can read metadata and object properties
 
 ### Downloader
 
 - Acquires Reader role
-- Can DOWNLOAD (i.e., access the object "content")
+- Can download content file
 
 ### Contributor
 
 - Acquires Reader role
-- Can ADD CHILDREN (e.g., Items to a Collection, Components to an Item)
+- Can add children (e.g., Items to a Collection, Components to an Item)
 
 ### Auditor
 
-- Acquires Reader, Downloader roles
-- Can READ event logs
+- Acquires roles:
+  - Reader
+  - Downloader
+- Can: 
+  - Read event logs
+  - Run fixity checks
+  - Run virus checks
 
 ### Cataloger
 
-- Acquires Reader, Downloader roles
-- Can EDIT DESCRIPTIVE METADATA (but not content)
+- Acquires roles:
+  - Reader
+  - Downloader
+- Can edit descriptive metadata
+- Cannot upload content file
 
 ### Ingester
 
 *This role is automatically granted to an object's creator*
 
-- Acquires Cataloger and Contributor roles
-- Can UPLOAD
+- Acquires roles:
+  - Cataloger
+  - Auditor
+  - Contributor
+- Can upload content file
 
 ### Curator
 
 - Acquires Ingester role
-- Can grant/revoke Ingester, Cataloger and Contributor roles
-- Can set or lift embargoes
-- Can modify license metadata
+- Can: 
+  - Grant/revoke lesser roles
+  - Set or lift embargoes
+  - Modify license metadata
+  - Deaccession (i.e., "delete")
+  - Restore previous version
 
 ### Owner
 
 *Only a repository administrator can grant or revoke the Owner role*
 
 - Acquires Curator role
-- Can EDIT
-- Can grant/revoke Curator, Ingester, Cataloger and Contributor roles
+- Can grant/revoke lesser roles
 
 ## Roles and Policies
 
