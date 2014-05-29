@@ -1,27 +1,32 @@
 ## Role Definitions and Abilities
 
-### Browser
+### Searcher
 
-- Can DISCOVER
+- Can DISCOVER (i.e., find through "gated discovery")
 
 ### Reader
 
-- Acquires Browser role
-- Can READ (but not download)
+- Acquires Searcher role
+- Can READ (metadata and object properties)
 
-### Consumer
+### Downloader
 
 - Acquires Reader role
-- Can DOWNLOAD
+- Can DOWNLOAD (i.e., access the object "content")
 
 ### Contributor
 
 - Acquires Reader role
-- Can ADD CHILDREN (to objects that have children)
+- Can ADD CHILDREN (e.g., Items to a Collection, Components to an Item)
+
+### Auditor
+
+- Acquires Reader, Downloader roles
+- Can READ event logs
 
 ### Cataloger
 
-- Acquires Consumer role
+- Acquires Reader, Downloader roles
 - Can EDIT DESCRIPTIVE METADATA (but not content)
 
 ### Ingester
