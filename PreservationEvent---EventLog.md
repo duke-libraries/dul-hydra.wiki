@@ -45,7 +45,7 @@ event_detail              -> detail            (new)
 event_type                -> action
 event_outcome             -> outcome           (new - default: "success")
 event_outcome_detail_note -> outcome_detail    (new)
-linking_object_id_value   -> object_identifier
+linking_object_id_value   -> pid               (renamed from 'object_identifier')
 ```
 
 Columns not migrated:
