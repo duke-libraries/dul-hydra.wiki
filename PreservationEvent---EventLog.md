@@ -40,7 +40,7 @@ Copy columns:
 Migrate columns:
 ```
 PreservationEvent         -> EventLog
-
+---------------------------------------------------------------------------------
 event_detail              -> detail            (new)
 event_type                -> action
 event_outcome             -> outcome           (new - default: "success")
