@@ -33,8 +33,14 @@
 ### Schema migration - EventLog
 
 ```
+# The rows represent events, not event logs
+rename table -> "events"
+
 # Clarifies that it is not related to an "identifier" metadata value
 rename "object_identifier" -> "pid"  
+
+# Implement single table inheritance
+rename "action" -> "type"
 
 # For PE event_detail
 string "detail"
@@ -51,23 +57,35 @@ drop "model"
 # Implicit: "person" if user_id present, otherwise "software"
 drop "agent_type"                    
 
-# Not used, probably covered by "application_version"
-drop "software_agent_value"          
+# Not used
+drop "software_agent_value"
+
+# Split into two fields - "software_name", "software_version", below
+drop "application_version"
+
+# Examples: "DulHydra", "ClamAV"
+string "software_name"
+
+# Examples: "1.4.6"
+string "software_version"
 ```
 
-Post-migration: Update null "outcome" values to "success".
+Post-migration: 
+- Update null "outcome" values to "success".
+- Update "type" values to subclass names (e.g., "fixity check" -> "FixityCheck")
+- Update "software_name" and "software_version"
 
 ### Data Migration - PreservationEvent to EventLog
 
 Migrate from/to columns:
 ```
-PreservationEvent         -> EventLog
+PreservationEvent         -> Event
 -------------------------------------------
 event_date_time           -> event_date_time
 event_id_type             -> (DROPPED, use "Duke Digital Repository Event ID" on export)
 event_id_value            -> (DROPPED, use EventLog id on export)
 event_detail              -> detail         
-event_type                -> action
+event_type                -> type (value not copied, use appropriate subclass name)
 event_outcome             -> outcome        
 event_outcome_detail_note -> outcome_detail 
 linking_object_id_type    -> (DROPPED -- always "object")
@@ -75,3 +93,10 @@ linking_object_id_value   -> pid
 created_at                -> created_at
 updated_at                -> updated_at
 ```
+
+#### Migration Process
+
+- Read PreservationEvent, create Event subclass instance
+- Copy values from PE to Event
+- Save Event
+- Don't delete PE, will drop table later
