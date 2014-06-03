@@ -30,14 +30,22 @@
   end
 ```
 
-## Data Migration
+## Schema migration - EventLog
 
-Copy columns:
+rename "object_identifier" -> "pid"
+string "detail"
+string "outcome"
+text "outcome_detail"
+drop "model"
+
+## Data Migration - PreservationEvent to EventLog
+
+Copy values from/to columns having same names:
 - event_date_time
 - created_at
 - updated_at
 
-Migrate columns:
+Migrate from/to columns:
 ```
 PreservationEvent         -> EventLog
 ---------------------------------------------------------------------------------
@@ -45,10 +53,10 @@ event_detail              -> detail            (new)
 event_type                -> action
 event_outcome             -> outcome           (new - default: "success")
 event_outcome_detail_note -> outcome_detail    (new)
-linking_object_id_value   -> pid               (renamed from 'object_identifier')
+linking_object_id_value   -> pid               
 ```
 
-Columns not migrated:
+Columns not migrated from PreservationEvent:
 - linking_object_id_type
 - event_id_type
 - event_id_value
