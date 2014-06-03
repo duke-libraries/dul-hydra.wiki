@@ -32,13 +32,17 @@
 
 ## Schema migration - EventLog
 
-- rename "object_identifier" -> "pid" (clarifies that it is not related to an "identifier" metadata value)
+- rename "object_identifier" -> "pid"
+  Clarifies that it is not related to an "identifier" metadata value
 - string "detail"
 - string "outcome"
 - text "outcome_detail"
-- drop "model" (redundant -- only possibly needs to be recorded on a purge, if ever)
-- drop "agent_type" (implicit -- "person" if user_id present, otherwise "software")
-- drop "software_agent_value" (not used, probably covered by "application_version")
+- drop "model"
+  Redundant -- only possibly needs to be recorded on a purge, if ever
+- drop "agent_type"
+  Implicit: "person" if user_id present, otherwise "software"
+- drop "software_agent_value"
+  Not used, probably covered by "application_version"
 
 Post-migration: Update "outcome" values to "success".
 
