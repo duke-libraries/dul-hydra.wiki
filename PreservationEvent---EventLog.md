@@ -32,11 +32,15 @@
 
 ## Schema migration - EventLog
 
-- rename "object_identifier" -> "pid"
+- rename "object_identifier" -> "pid" (clarifies that it is not related to an "identifier" metadata value)
 - string "detail"
 - string "outcome"
 - text "outcome_detail"
-- drop "model"
+- drop "model" (redundant -- only possibly needs to be recorded on a purge, if ever)
+- drop "agent_type" (implicit -- "person" if user_id present, otherwise "software")
+- drop "software_agent_value" (not used, probably covered by "application_version")
+
+Post-migration: Update "outcome" values to "success".
 
 ## Data Migration - PreservationEvent to EventLog
 
@@ -48,11 +52,11 @@ Copy values from/to columns having same names:
 Migrate from/to columns:
 ```
 PreservationEvent         -> EventLog
----------------------------------------------------------------------------------
-event_detail              -> detail            (new)
+-------------------------------------------
+event_detail              -> detail         
 event_type                -> action
-event_outcome             -> outcome           (new - default: "success")
-event_outcome_detail_note -> outcome_detail    (new)
+event_outcome             -> outcome        
+event_outcome_detail_note -> outcome_detail 
 linking_object_id_value   -> pid               
 ```
 
