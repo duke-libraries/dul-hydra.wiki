@@ -36,10 +36,13 @@
 # Clarifies that it is not related to an "identifier" metadata value
 rename "object_identifier" -> "pid"  
 
+# For PE event_detail
 string "detail"
 
+# For PE event_outcome
 string "outcome"
 
+# For PE event_outcome_detail_note
 text "outcome_detail"
 
 # Redundant -- only possibly needs to be recorded on a purge, if ever
@@ -52,7 +55,7 @@ drop "agent_type"
 drop "software_agent_value"          
 ```
 
-Post-migration: Update "outcome" values to "success".
+Post-migration: Update null "outcome" values to "success".
 
 ### Data Migration - PreservationEvent to EventLog
 
@@ -73,6 +76,6 @@ linking_object_id_value   -> pid
 ```
 
 Columns not migrated from PreservationEvent:
-- linking_object_id_type
-- event_id_type
-- event_id_value
+- linking_object_id_type (always "object")
+- event_id_type (always "UUID", use "Duke Digital Repository Event ID" on export)
+- event_id_value (Use EventLog id on export)
