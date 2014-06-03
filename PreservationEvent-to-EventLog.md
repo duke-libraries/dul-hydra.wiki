@@ -1,4 +1,4 @@
-### Schemas
+### Current Schemas
 
 ```ruby
   create_table "event_logs", force: true do |t|
