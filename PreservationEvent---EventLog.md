@@ -32,20 +32,23 @@
 
 ## Data Migration
 
+Copy columns:
+- event_date_time
+- created_at
+- updated_at
+
+Migrate columns:
 ```
 PreservationEvent         -> EventLog
 
-event_detail              -> detail
+event_detail              -> detail            (new)
 event_type                -> action
-event_outcome             -> outcome (new - default: "success")
-event_outcome_detail_note -> outcome_detail
+event_outcome             -> outcome           (new - default: "success")
+event_outcome_detail_note -> outcome_detail    (new)
 linking_object_id_value   -> object_identifier
-created_at                -> created_at
-updated_at                -> updated_at
 ```
 
 Columns not migrated:
-
 - linking_object_id_type
 - event_id_type
 - event_id_value
