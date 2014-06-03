@@ -1,4 +1,4 @@
-## Schemas
+### Schemas
 
 ```ruby
   create_table "event_logs", force: true do |t|
@@ -30,21 +30,31 @@
   end
 ```
 
-## Schema migration - EventLog
+### Schema migration - EventLog
 
 ```
-rename "object_identifier" -> "pid"  # Clarifies that it is not related to an "identifier" metadata value
+# Clarifies that it is not related to an "identifier" metadata value
+rename "object_identifier" -> "pid"  
+
 string "detail"
+
 string "outcome"
+
 text "outcome_detail"
-drop "model"                         # Redundant -- only possibly needs to be recorded on a purge, if ever
-drop "agent_type"                    # Implicit: "person" if user_id present, otherwise "software"
-drop "software_agent_value"          # Not used, probably covered by "application_version"
+
+# Redundant -- only possibly needs to be recorded on a purge, if ever
+drop "model"                         
+
+# Implicit: "person" if user_id present, otherwise "software"
+drop "agent_type"                    
+
+# Not used, probably covered by "application_version"
+drop "software_agent_value"          
 ```
 
 Post-migration: Update "outcome" values to "success".
 
-## Data Migration - PreservationEvent to EventLog
+### Data Migration - PreservationEvent to EventLog
 
 Copy values from/to columns having same names:
 - event_date_time
