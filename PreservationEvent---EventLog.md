@@ -32,11 +32,11 @@
 
 ## Schema migration - EventLog
 
-rename "object_identifier" -> "pid"
-string "detail"
-string "outcome"
-text "outcome_detail"
-drop "model"
+- rename "object_identifier" -> "pid"
+- string "detail"
+- string "outcome"
+- text "outcome_detail"
+- drop "model"
 
 ## Data Migration - PreservationEvent to EventLog
 
