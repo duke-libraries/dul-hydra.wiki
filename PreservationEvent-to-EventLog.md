@@ -59,23 +59,19 @@ Post-migration: Update null "outcome" values to "success".
 
 ### Data Migration - PreservationEvent to EventLog
 
-Copy values from/to columns having same names:
-- event_date_time
-- created_at
-- updated_at
-
 Migrate from/to columns:
 ```
 PreservationEvent         -> EventLog
 -------------------------------------------
+event_date_time           -> event_date_time
+event_id_type             -> (DROPPED, use "Duke Digital Repository Event ID" on export)
+event_id_value            -> (DROPPED, use EventLog id on export)
 event_detail              -> detail         
 event_type                -> action
 event_outcome             -> outcome        
 event_outcome_detail_note -> outcome_detail 
-linking_object_id_value   -> pid               
+linking_object_id_type    -> (DROPPED -- always "object")
+linking_object_id_value   -> pid            
+created_at                -> created_at
+updated_at                -> updated_at
 ```
-
-Columns not migrated from PreservationEvent:
-- linking_object_id_type (always "object")
-- event_id_type (always "UUID", use "Duke Digital Repository Event ID" on export)
-- event_id_value (Use EventLog id on export)
