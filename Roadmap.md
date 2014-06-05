@@ -1,14 +1,18 @@
+## v2.2
+* Target date for release: December 31, 2014
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=22)
+
 ## v2.1
 * Target date for release: September 30, 2014
 * File characterization
-* Implement [projecthydra/browse-everything](https://github.com/projecthydra/browse-everything) (integration with DropBox and other cloud storage services, etc.)
-* Implement [projecthydra/hydra-batch-edit](https://github.com/projecthydra/hydra-batch-edit)?
+* Composite object creation (item + component(s) in one step)
+* Roles
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=21)
 
 ## v2.0
 * Target date for release: June 30, 2014
 * Upgrade to hydra-head 7.0 **DONE**
 * Accommodate Duke Core in descriptive metadata  **DONE**
-* Composite object creation (item + component(s) in one step)?
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=15)
 
 ## v1.4
