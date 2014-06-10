@@ -9,3 +9,8 @@ Actions performed on object
 - Derivative generation
 - Fixity calculated
 - Fixity checked
+- object versioned
+- version restored
+- object withdrawn
+- object purged
+
