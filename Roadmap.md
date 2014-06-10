@@ -7,6 +7,8 @@
 * File characterization
 * Composite object creation (item + component(s) in one step)
 * Roles
+* Ruby 2.1
+* Rails 4.1
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=21)
 
 ## v2.0
