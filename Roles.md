@@ -1,4 +1,4 @@
-## Role Definitions and Abilities
+Proposed Role Definitions and Abilities
 
 ### Searcher
 
