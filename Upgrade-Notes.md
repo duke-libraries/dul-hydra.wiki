@@ -21,6 +21,9 @@ DulHydra::Services::Antivirus.load!
 * Assets
   * Run `rake assets:clean assets:precompile`
 
+* Events
+  * Run `rake db:migrate` if not already run
+
 ### 1.4
 
 * Rails has been upgraded to version 4 -- see [Upgrading-to-Rails-4](Upgrading-to-Rails-4).
