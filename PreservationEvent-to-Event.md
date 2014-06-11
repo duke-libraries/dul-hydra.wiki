@@ -43,13 +43,13 @@ rename "object_identifier" -> "pid"
 rename "action" -> "type"
 
 # For PE event_detail
-string "detail"
+string "summary"
 
 # For PE event_outcome
 string "outcome"
 
 # For PE event_outcome_detail_note
-text "outcome_detail"
+text "detail"
 
 # Redundant -- only possibly needs to be recorded on a purge, if ever
 drop "model"                         
@@ -60,20 +60,12 @@ drop "agent_type"
 # Not used
 drop "software_agent_value"
 
-# Split into two fields - "software_name", "software_version", below
-drop "application_version"
-
-# Examples: "DulHydra", "ClamAV"
-string "software_name"
-
-# Examples: "1.4.6"
-string "software_version"
+rename "application_version" -> "software"
 ```
 
 Post-migration: 
 - Update null "outcome" values to "success".
 - Update "type" values to subclass names (e.g., "fixity check" -> "FixityCheck")
-- Update "software_name" and "software_version"
 
 ### Data Migration - PreservationEvent to EventLog
 
@@ -83,11 +75,11 @@ PreservationEvent         -> Event
 -------------------------------------------
 event_date_time           -> event_date_time
 event_id_type             -> (DROPPED, use "Duke Digital Repository Event ID" on export)
-event_id_value            -> (DROPPED, use EventLog id on export)
-event_detail              -> detail         
+event_id_value            -> (DROPPED, use Event id on export)
+event_detail              -> summary         
 event_type                -> type (value not copied, use appropriate subclass name)
 event_outcome             -> outcome        
-event_outcome_detail_note -> outcome_detail 
+event_outcome_detail_note -> detail 
 linking_object_id_type    -> (DROPPED -- always "object")
 linking_object_id_value   -> pid            
 created_at                -> created_at
