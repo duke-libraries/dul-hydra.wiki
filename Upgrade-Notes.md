@@ -3,6 +3,7 @@
 * Redis
   * Install redis.  `sudo yum install redis` 
   * Configure redis service to start at server start-up. `sudo chkconfig --level 2345 redis on`
+  * Manually drop delayed_job table from the database.
 * Roles
   * Run `rake db:migrate`
   * Create roles based on the legacy ability group map at config/ability_group_map.yml.  The legacy config file may then be deleted.
