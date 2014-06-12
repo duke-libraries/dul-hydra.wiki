@@ -1,29 +1,30 @@
 ### 2.0
 
+Prerequisites (may be done before updating code)
+
 * Redis
   * Install redis.  `sudo yum install redis` 
   * Configure redis service to start at server start-up. `sudo chkconfig --level 2345 redis on`
-  * Manually drop delayed_job table from the database.
-* Roles
-  * Run `rake db:migrate`
-  * Create roles based on the legacy ability group map at config/ability_group_map.yml.  The legacy config file may then be deleted.
-* Antivirus
-  * Add to `config/environments/production.rb`:
+* Additions to `config/local_env.yml`:
+  * HELP_URL 
+  * CONTACT_EMAIL
+
+Upgrade Procedures (after code is updated)
+
+* Rake tasks 
+  * db:migrate
+  * assets:clean 
+  * assets:precompile
+* Roles: Create roles based on the legacy ability group map at config/ability_group_map.yml. The legacy config file may then be deleted.
+* Antivirus: Add to `config/environments/production.rb`:
   ```ruby
 DulHydra::Services::Antivirus.load!
   ```
+* Conversion of PreservationEvents to Events: Pipe `db/sql/PreservationEventsToEvents.sql` into MySQL using appropriate command
 
-* Help URL
-  * Add `HELP_URL:` with appropriate value to `config/local_env.yml`
+Cleanup
 
-* Contact Us Email Address
-  * Add `CONTACT_EMAIL:` with appropriate value to `config/local_env.yml`
-
-* Assets
-  * Run `rake assets:clean assets:precompile`
-
-* Events
-  * Run `rake db:migrate` if not already run
+* Manually drop delayed_job table from the database.
 
 ### 1.4
 
