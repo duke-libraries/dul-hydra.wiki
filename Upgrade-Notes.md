@@ -18,7 +18,19 @@ Upgrade Procedures (after code is updated)
   * assets:precompile
 * Roles: Create roles based on the legacy ability group map at config/ability_group_map.yml.
 * Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
-* Conversion of PreservationEvents to Events: Pipe `db/sql/PreservationEventsToEvents.sql` into MySQL using appropriate command
+* Conversion of PreservationEvents to Events: 
+  * Before - record counts
+    * `Event.count`
+    * `PreservationEvent.count`
+    * `PreservationEvent.where(event_type: "fixity check").count`
+    * `PreservationEvent.where(event_type: "validation").count`
+    * `PreservationEvent.where(event_type: "ingestion").count`
+  * Pipe `db/sql/PreservationEventsToEvents.sql` into MySQL using appropriate command
+  * After - compare record counts
+    * `Event.count` (should be sum of before `Event.count` + `PreservationEvent.count`)
+    * `IngestionEvent.count`
+    * `ValidationEvent.count`
+    * `FixityCheckEvent.count`
 
 Cleanup
 
