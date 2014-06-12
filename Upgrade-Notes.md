@@ -5,7 +5,7 @@
 * ClamAV
   * Install `clamav` and `clamav-devel` packages.
 * Redis/Resque
-  * Install redis. `sudo yum install redis` 
+  * Install `redis` package.
   * Copy config files:
 ```sh
 cp -p config/redis.yml.sample config/redis.yml
@@ -21,9 +21,15 @@ $ sudo /sbin/chkconfig --level 2345 redis on
 
 **Upgrade Procedures** (after code is updated)
 
-* Stop delayed_job: `script/delayed_job stop`
-* Run `bundle install`
-* Antivirus: Add to `config/environments/production.rb`:
+* Stop delayed_job
+```sh
+$ script/delayed_job stop
+```
+* Run 
+```sh
+$ bundle install
+```
+* Add to `config/environments/production.rb`:
 ```ruby
 DulHydra::Services::Antivirus.load!
 ```
@@ -39,7 +45,7 @@ $ resque-pool --daemon --environment production
 
 **Post-upgrade**
 
-* Roles: Create roles based on the legacy ability group map at `config/ability_group_map.yml`.
+* Create roles based on the legacy ability group map at `config/ability_group_map.yml`.
 * Fix converted EventLog records:
 ```
 mysql> update events set type = 'UpdateEvent' where type = 'update';
@@ -55,7 +61,10 @@ PreservationEvent.where(event_type: "validation").count
 PreservationEvent.where(event_type: "ingestion").count
 PreservationEvent.where.not(event_type: ["ingestion", "validation", "fixity check"]).count # should be 0
 ```
-  * Run at shell: `$ mysql < db/sql/PreservationEventsToEvents.sql`
+  * Run at shell
+```sh
+$ mysql < db/sql/PreservationEventsToEvents.sql
+```
   * After - compare record counts
 ```ruby
 Event.count # should = before Event.count + PreservationEvent.count
