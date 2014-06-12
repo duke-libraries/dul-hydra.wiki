@@ -4,7 +4,7 @@ Prerequisites (may be done before updating code)
 
 * Redis
   * Install redis.  `sudo yum install redis` 
-  * Configure redis service to start at server start-up. `sudo chkconfig --level 2345 redis on`
+  * Configure redis service to start at server start-up. `sudo /sbin/chkconfig --level 2345 redis on`
 * Additions to `config/local_env.yml`:
   * HELP_URL 
   * CONTACT_EMAIL
