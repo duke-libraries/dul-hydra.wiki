@@ -11,7 +11,10 @@ Prerequisites (may be done before updating code)
 cp -p config/redis.yml.sample config/redis.yml
 cp -p config/resque-pool.yml.sample config/resque-pool.yml
 ```
-  * Configure redis service to start at server start-up. `sudo /sbin/chkconfig --level 2345 redis on`
+  * Configure redis service to start at server start-up.
+```
+$ sudo /sbin/chkconfig --level 2345 redis on
+```
 * Additions to `config/local_env.yml`:
   * HELP_URL 
   * CONTACT_EMAIL
@@ -19,8 +22,14 @@ cp -p config/resque-pool.yml.sample config/resque-pool.yml
 Upgrade Procedures (after code is updated)
 
 * `bundle install`
-* Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
-* Start resque pool: `resque-pool --daemon --environment production`
+* Antivirus: Add to `config/environments/production.rb`
+```ruby
+DulHydra::Services::Antivirus.load!
+```
+* Start resque pool:
+```sh
+$ resque-pool --daemon --environment production
+```
 * Rake tasks 
   * `db:migrate`
   * `assets:clean`
