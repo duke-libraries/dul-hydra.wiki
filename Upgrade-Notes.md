@@ -16,10 +16,7 @@ Upgrade Procedures (after code is updated)
   * assets:clean 
   * assets:precompile
 * Roles: Create roles based on the legacy ability group map at config/ability_group_map.yml. The legacy config file may then be deleted.
-* Antivirus: Add to `config/environments/production.rb`:
-  ```ruby
-DulHydra::Services::Antivirus.load!
-  ```
+* Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
 * Conversion of PreservationEvents to Events: Pipe `db/sql/PreservationEventsToEvents.sql` into MySQL using appropriate command
 
 Cleanup
