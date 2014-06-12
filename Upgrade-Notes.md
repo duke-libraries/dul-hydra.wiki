@@ -6,6 +6,8 @@ Prerequisites (may be done before updating code)
   * Install `clamav` and `clamav-devel` packages.
 * Redis
   * Install redis.  `sudo yum install redis` 
+  * Copy `config/redis.yml.sample -> config/redis.yml`
+  * Copy `config/resque-pool.yml.sample -> config/resque-pool.yml`
   * Configure redis service to start at server start-up. `sudo /sbin/chkconfig --level 2345 redis on`
 * Additions to `config/local_env.yml`:
   * HELP_URL 
@@ -15,6 +17,7 @@ Upgrade Procedures (after code is updated)
 
 * `bundle install`
 * Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
+* Start resque pool: `resque-pool —daemon —environment production`
 * Rake tasks 
   * `db:migrate`
   * `assets:clean`
