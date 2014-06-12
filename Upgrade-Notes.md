@@ -17,7 +17,7 @@ Upgrade Procedures (after code is updated)
 
 * `bundle install`
 * Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
-* Start resque pool: `resque-pool —daemon —environment production`
+* Start resque pool: `resque-pool --daemon --environment production`
 * Rake tasks 
   * `db:migrate`
   * `assets:clean`
