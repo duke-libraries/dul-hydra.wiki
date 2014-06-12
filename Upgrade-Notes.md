@@ -53,6 +53,7 @@ mysql> update events set type = 'CreationEvent' where type = 'create';
 ```
 * PreservationEvents to Events - 1 - Pre-conversion info: 
 ```ruby
+# Rails console
 Event.count
 PreservationEvent.count
 PreservationEvent.where(event_type: "fixity check").count
@@ -66,6 +67,7 @@ $ mysql < db/sql/PreservationEventsToEvents.sql
 ```
 * PreservationEvents to Events - 3 - Check conversion:
 ```ruby
+# Rails console
 Event.count # should = before Event.count + PreservationEvent.count
 IngestionEvent.count
 ValidationEvent.count
