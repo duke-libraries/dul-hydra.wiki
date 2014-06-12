@@ -11,6 +11,7 @@ Prerequisites (may be done before updating code)
 
 Upgrade Procedures (after code is updated)
 
+* `bundle install`
 * Rake tasks 
   * db:migrate
   * assets:clean 
