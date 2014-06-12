@@ -28,22 +28,28 @@ Post-upgrade
 
 * Roles: Create roles based on the legacy ability group map at `config/ability_group_map.yml`.
 * Fix converted EventLog records:
-  * `mysql> update events set type = 'UpdateEvent' where type = 'update';`
-  * `mysql> update events set type = 'CreationEvent' where type = 'create';`
+```
+mysql> update events set type = 'UpdateEvent' where type = 'update';
+mysql> update events set type = 'CreationEvent' where type = 'create';
+```
 * Conversion of PreservationEvents to Events: 
   * Before - record counts
-    * `Event.count`
-    * `PreservationEvent.count`
-    * `PreservationEvent.where(event_type: "fixity check").count`
-    * `PreservationEvent.where(event_type: "validation").count`
-    * `PreservationEvent.where(event_type: "ingestion").count`
-    * `PreservationEvent.where.not(event_type: ["ingestion", "validation", "fixity check"]).count` -> should be 0
+```ruby
+Event.count
+PreservationEvent.count
+PreservationEvent.where(event_type: "fixity check").count
+PreservationEvent.where(event_type: "validation").count
+PreservationEvent.where(event_type: "ingestion").count
+PreservationEvent.where.not(event_type: ["ingestion", "validation", "fixity check"]).count # should be 0
+```
   * Run at shell: `$ mysql < db/sql/PreservationEventsToEvents.sql`
   * After - compare record counts
-    * `Event.count` (should be sum of before `Event.count` + `PreservationEvent.count`)
-    * `IngestionEvent.count`
-    * `ValidationEvent.count`
-    * `FixityCheckEvent.count`
+```ruby
+Event.count # should = before Event.count + PreservationEvent.count
+IngestionEvent.count
+ValidationEvent.count
+FixityCheckEvent.count
+```
 
 Cleanup
 
