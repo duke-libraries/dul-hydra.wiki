@@ -2,6 +2,8 @@
 
 Prerequisites (may be done before updating code)
 
+* ClamAV
+  * Install `clamav` and `clamav-devel` packages.
 * Redis
   * Install redis.  `sudo yum install redis` 
   * Configure redis service to start at server start-up. `sudo /sbin/chkconfig --level 2345 redis on`
@@ -12,11 +14,11 @@ Prerequisites (may be done before updating code)
 Upgrade Procedures (after code is updated)
 
 * `bundle install`
+* Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
 * Rake tasks 
   * `db:migrate`
   * `assets:clean`
   * `assets:precompile`
-* Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
 * Restart httpd
 
 Post-upgrade
