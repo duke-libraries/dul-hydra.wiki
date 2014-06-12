@@ -4,10 +4,13 @@ Prerequisites (may be done before updating code)
 
 * ClamAV
   * Install `clamav` and `clamav-devel` packages.
-* Redis
-  * Install redis.  `sudo yum install redis` 
-  * Copy `config/redis.yml.sample -> config/redis.yml`
-  * Copy `config/resque-pool.yml.sample -> config/resque-pool.yml`
+* Redis/Resque
+  * Install redis. `sudo yum install redis` 
+  * Copy config files:
+```sh
+cp -p config/redis.yml.sample config/redis.yml
+cp -p config/resque-pool.yml.sample config/resque-pool.yml
+```
   * Configure redis service to start at server start-up. `sudo /sbin/chkconfig --level 2345 redis on`
 * Additions to `config/local_env.yml`:
   * HELP_URL 
@@ -49,6 +52,19 @@ Event.count # should = before Event.count + PreservationEvent.count
 IngestionEvent.count
 ValidationEvent.count
 FixityCheckEvent.count
+```
+  * Sanity check
+```
+mysql> select distinct type from events order by type;
++------------------+
+| type             |
++------------------+
+| CreationEvent    |
+| FixityCheckEvent |
+| IngestionEvent   |
+| UpdateEvent      |
+| ValidationEvent  |
++------------------+
 ```
 
 Cleanup
