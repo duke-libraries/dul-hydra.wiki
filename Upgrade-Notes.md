@@ -78,7 +78,7 @@ mysql> select distinct type from events order by type;
 
 **Cleanup**
 
-* Manually drop `delayed_job` table from the database.
+* Manually drop `delayed_jobs` table from the database.
 * Delete `config/ability_group_map.yml`.
 
 ### 1.4
