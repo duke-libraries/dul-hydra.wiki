@@ -34,7 +34,7 @@ Post-upgrade
     * `PreservationEvent.where(event_type: "fixity check").count`
     * `PreservationEvent.where(event_type: "validation").count`
     * `PreservationEvent.where(event_type: "ingestion").count`
-  * Pipe `db/sql/PreservationEventsToEvents.sql` into MySQL using appropriate command
+  * Run `mysql < db/sql/PreservationEventsToEvents.sql`
   * After - compare record counts
     * `Event.count` (should be sum of before `Event.count` + `PreservationEvent.count`)
     * `IngestionEvent.count`
