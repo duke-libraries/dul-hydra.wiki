@@ -16,13 +16,14 @@ Upgrade Procedures (after code is updated)
   * db:migrate
   * assets:clean 
   * assets:precompile
-* Roles: Create roles based on the legacy ability group map at config/ability_group_map.yml. The legacy config file may then be deleted.
+* Roles: Create roles based on the legacy ability group map at config/ability_group_map.yml.
 * Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
 * Conversion of PreservationEvents to Events: Pipe `db/sql/PreservationEventsToEvents.sql` into MySQL using appropriate command
 
 Cleanup
 
 * Manually drop delayed_job table from the database.
+* Delete config/ability_group_map.yml.
 
 ### 1.4
 
