@@ -51,8 +51,7 @@ $ resque-pool --daemon --environment production
 mysql> update events set type = 'UpdateEvent' where type = 'update';
 mysql> update events set type = 'CreationEvent' where type = 'create';
 ```
-* Conversion of PreservationEvents to Events: 
-  * Before - record counts
+* PreservationEvents to Events - 1 - Pre-conversion info: 
 ```ruby
 Event.count
 PreservationEvent.count
@@ -61,11 +60,11 @@ PreservationEvent.where(event_type: "validation").count
 PreservationEvent.where(event_type: "ingestion").count
 PreservationEvent.where.not(event_type: ["ingestion", "validation", "fixity check"]).count # should be 0
 ```
-  * Run at shell
+* PreservationEvents to Events - 2 - Run SQL script:
 ```sh
 $ mysql < db/sql/PreservationEventsToEvents.sql
 ```
-  * After - compare record counts
+* PreservationEvents to Events - 3 - Check conversion:
 ```ruby
 Event.count # should = before Event.count + PreservationEvent.count
 IngestionEvent.count
