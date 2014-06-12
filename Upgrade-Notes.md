@@ -27,6 +27,9 @@ Upgrade Procedures (after code is updated)
 Post-upgrade
 
 * Roles: Create roles based on the legacy ability group map at `config/ability_group_map.yml`.
+* Fix converted EventLog records:
+  * `mysql> update events set type = 'UpdateEvent' where type = 'update';`
+  * `mysql> update events set type = 'CreationEvent' where type = 'create';`
 * Conversion of PreservationEvents to Events: 
   * Before - record counts
     * `Event.count`
