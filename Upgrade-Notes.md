@@ -1,6 +1,6 @@
 ### 2.0
 
-Prerequisites (may be done before updating code)
+**Prerequisites** (may be done before updating code)
 
 * ClamAV
   * Install `clamav` and `clamav-devel` packages.
@@ -19,7 +19,7 @@ $ sudo /sbin/chkconfig --level 2345 redis on
   * HELP_URL 
   * CONTACT_EMAIL
 
-Upgrade Procedures (after code is updated)
+**Upgrade Procedures** (after code is updated)
 
 * `bundle install`
 * Antivirus: Add to `config/environments/production.rb`
@@ -36,7 +36,7 @@ $ resque-pool --daemon --environment production
   * `assets:precompile`
 * Restart httpd
 
-Post-upgrade
+**Post-upgrade**
 
 * Roles: Create roles based on the legacy ability group map at `config/ability_group_map.yml`.
 * Fix converted EventLog records:
@@ -76,7 +76,7 @@ mysql> select distinct type from events order by type;
 +------------------+
 ```
 
-Cleanup
+**Cleanup**
 
 * Manually drop `delayed_job` table from the database.
 * Delete `config/ability_group_map.yml`.
