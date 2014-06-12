@@ -21,8 +21,8 @@ $ sudo /sbin/chkconfig --level 2345 redis on
 
 **Upgrade Procedures** (after code is updated)
 
+* Stop delayed_job: `script/delayed_job stop`
 * Run `bundle install`
-* Stop delayed_job
 * Antivirus: Add to `config/environments/production.rb`:
 ```ruby
 DulHydra::Services::Antivirus.load!
@@ -31,7 +31,7 @@ DulHydra::Services::Antivirus.load!
 ```sh
 $ resque-pool --daemon --environment production
 ```
-* Rake tasks 
+* Run rake tasks 
   * `db:migrate`
   * `assets:clean`
   * `assets:precompile`
