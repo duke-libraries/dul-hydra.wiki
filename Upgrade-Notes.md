@@ -16,8 +16,12 @@ Upgrade Procedures (after code is updated)
   * `db:migrate`
   * `assets:clean`
   * `assets:precompile`
-* Roles: Create roles based on the legacy ability group map at config/ability_group_map.yml.
 * Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
+* Restart httpd
+
+Post-upgrade
+
+* Roles: Create roles based on the legacy ability group map at `config/ability_group_map.yml`.
 * Conversion of PreservationEvents to Events: 
   * Before - record counts
     * `Event.count`
