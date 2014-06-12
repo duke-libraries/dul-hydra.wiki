@@ -13,9 +13,9 @@ Upgrade Procedures (after code is updated)
 
 * `bundle install`
 * Rake tasks 
-  * db:migrate
-  * assets:clean 
-  * assets:precompile
+  * `db:migrate`
+  * `assets:clean`
+  * `assets:precompile`
 * Roles: Create roles based on the legacy ability group map at config/ability_group_map.yml.
 * Antivirus: Add to `config/environments/production.rb`: `DulHydra::Services::Antivirus.load!`
 * Conversion of PreservationEvents to Events: 
@@ -34,8 +34,8 @@ Upgrade Procedures (after code is updated)
 
 Cleanup
 
-* Manually drop delayed_job table from the database.
-* Delete config/ability_group_map.yml.
+* Manually drop `delayed_job` table from the database.
+* Delete `config/ability_group_map.yml`.
 
 ### 1.4
 
