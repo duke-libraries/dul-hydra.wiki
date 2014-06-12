@@ -21,8 +21,9 @@ $ sudo /sbin/chkconfig --level 2345 redis on
 
 **Upgrade Procedures** (after code is updated)
 
-* `bundle install`
-* Antivirus: Add to `config/environments/production.rb`
+* Run `bundle install`
+* Stop delayed_job
+* Antivirus: Add to `config/environments/production.rb`:
 ```ruby
 DulHydra::Services::Antivirus.load!
 ```
@@ -78,6 +79,8 @@ mysql> select distinct type from events order by type;
 
 **Cleanup**
 
+* Uninstall `delayed_job` gem.
+* Deleted from `script` directory `monitor.sh`, `delayed_job` and `run_delayed_job` if present.
 * Manually drop `delayed_jobs` table from the database.
 * Delete `config/ability_group_map.yml`.
 
