@@ -79,9 +79,10 @@ mysql> select distinct type from events order by type;
 
 **Cleanup**
 
-* Uninstall `delayed_job` gem.
-* Deleted from `script` directory `monitor.sh`, `delayed_job` and `run_delayed_job` if present.
-* Manually drop `delayed_jobs` table from the database.
+* Delayed Job
+  * Uninstall `delayed_job` gem.
+  * Delete `monitor.sh`, `delayed_job` and `run_delayed_job` from `script` directory if present.
+  * Drop `delayed_jobs` table from the database.
 * Delete `config/ability_group_map.yml`.
 
 ### 1.4
