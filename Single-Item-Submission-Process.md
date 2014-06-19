@@ -2,9 +2,9 @@ https://github.com/duke-libraries/dul-hydra/issues/290
 
 ### New Form
 
-Select Collection (required - preset if launched from "Add Item" link on collection page)
-Enter descriptive metadata (for the item, title required)
-Select one or more files to upload (components, required)
+- Select Collection (required - preset if launched from "Add Item" link on collection page)
+- Enter descriptive metadata (for the item, title required)
+- Select one or more files to upload (components, required)
 
 SUBMIT
 
