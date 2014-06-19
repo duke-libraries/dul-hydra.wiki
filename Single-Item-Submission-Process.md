@@ -3,14 +3,16 @@ https://github.com/duke-libraries/dul-hydra/issues/290
 ### New Form
 
 Select Collection (required - preset if launched from "Add Item" link on collection page)
-
-Select one or more files to upload (required)
-
-Enter descriptive metadata (title required)
+Enter descriptive metadata (for the item, title required)
+Select one or more files to upload (components, required)
 
 SUBMIT
 
-### Controller Action
+### Controller Action - 1
+
+Create a new batch ...
+
+### Controller Action - 2
 
 - Create a new Item
 - Set the descriptive metadata
