@@ -47,7 +47,7 @@ $ resque-pool --daemon --environment production
 
 * Run script to convert inline descMetadata datastreams to managed and add the Duke terms XML namespace:
 ```sh
-[HYDRA_HOME] hydra$ RAILS_ENV=production rails runner ~/bin/add_duke_terms_to_desc_metadata.rb
+[HYDRA_HOME] hydra$ RAILS_ENV=production rails runner ~/bin/add_duke_terms_to_desc_metadata.rb > log/add_duke_terms_to_desc_metadata.log
 ```
 * Create roles based on the legacy ability group map at `config/ability_group_map.yml`.
 * Fix converted EventLog records:
