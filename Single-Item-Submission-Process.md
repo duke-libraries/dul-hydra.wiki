@@ -10,7 +10,19 @@ SUBMIT
 
 ### Controller Action - 1
 
-Create a new batch ...
+- Create a new DulHydra::Batch::Models::Batch, setting `user` to `current_user`
+- Associated with that batch, create a new DulHydra::Batch::Models::IngestBatchObject for the Item
+  - `model`: `Item`
+  - `pid` : Mint a PID for the Item
+  - Create a DulHydra::Batch::Models::BatchObjectDatastream for desc_Metadata
+    - `payload` : desc_Metadata.content based on form attributes
+    - `payload_type` : DulHydra::Batch::Models::BatchObjectDatastream::PAYLOAD_TYPE_BYTES
+  - Create a DulHydra::Batch::Models::BatchObjectRelationship for parent (i.e., Collection)
+  - Create a DulHydra::Batch::Models::BatchObjectRelationship for admin policy
+- Associated with that batch, create a new DulHydra::Batch::Models::IngestBatchObject for each Component
+  - `model` : `Component`
+  - Create a DulHydra::Batch::Models::BatchObjectRelationship for parent (i.e., Item)
+  - Create a DulHydra::Batch::Models::BatchObjectRelationship for admin policy
 
 ### Controller Action - 2
 
