@@ -42,6 +42,7 @@ $ resque-pool --daemon --environment production
   * `assets:clean`
   * `assets:precompile`
 * Restart httpd
+* IMPORTANT! Fixity checks should not run until the post-upgrade procedures are complete. Due to internal changes in how fixity checks generate event records, the Solr index could become out of sync with the data (i.e., not reflecting the latest fixity check).
 
 **Post-upgrade**
 
@@ -90,6 +91,7 @@ mysql> select distinct type from events order by type;
 | ValidationEvent  |
 +------------------+
 ```
+* Re-enable fixity checking if it was temporarily disabled.
 
 **Cleanup**
 
