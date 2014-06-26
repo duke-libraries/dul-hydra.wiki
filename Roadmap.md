@@ -12,7 +12,7 @@
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=21)
 
 ## v2.0
-* Target date for release: June 30, 2014
+* Released: June 26, 2014
 * Upgrade to hydra-head 7.0 **DONE**
 * Accommodate Duke Core in descriptive metadata  **DONE**
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=15)
