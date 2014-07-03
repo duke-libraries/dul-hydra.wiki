@@ -1,7 +1,4 @@
 ```sh
-Here's a script I wrote to match a PID and datastream to an Akubra 
-storage location.
-
 #=======================================================================#
 #  getDatastreamPath.sh <fedora object pid> 
 
