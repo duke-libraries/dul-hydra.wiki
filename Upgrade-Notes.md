@@ -91,6 +91,10 @@ mysql> select distinct type from events order by type;
 | ValidationEvent  |
 +------------------+
 ```
+* Reindex all records:
+```sh
+$ RAILS_ENV=production rake dul_hydra:solr:index_all
+```
 * Re-enable fixity checking if it was temporarily disabled.
 
 **Cleanup**
