@@ -1,3 +1,7 @@
+### 2.1
+
+* Required for testing only: PhantomJS
+
 ### 2.0
 
 **Prerequisites** (may be done before updating code)
