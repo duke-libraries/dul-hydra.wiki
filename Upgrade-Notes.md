@@ -1,6 +1,5 @@
 ### 2.1
 
-* Required for testing only: PhantomJS
 
 ### 2.0
 
