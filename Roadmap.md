@@ -1,6 +1,6 @@
 ## v2.2
 * Target date for release: December 31, 2014
-* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=22)
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=17)
 
 ## v2.1
 * Target date for release: September 30, 2014
@@ -9,7 +9,7 @@
 * Roles
 * Ruby 2.1
 * Rails 4.1
-* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=21)
+* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=16)
 
 ## v2.0
 * Released: June 26, 2014
