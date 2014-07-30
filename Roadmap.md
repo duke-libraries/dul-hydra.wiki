@@ -6,6 +6,7 @@
 * Target date for release: September 30, 2014
 * File characterization
 * Composite object creation (item + component(s) in one step)
+* RDF Support
 * Roles
 * Ruby 2.1
 * Rails 4.1
