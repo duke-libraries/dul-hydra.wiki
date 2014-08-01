@@ -1,5 +1,7 @@
 ### 2.1
 
+** Prerequisites**
+
 * External file storage
   * Set `EXTERNAL_FILE_STORE` in `local_env.yml`, pointing to base directory for external file store.
 
