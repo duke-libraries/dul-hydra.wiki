@@ -72,10 +72,10 @@ http://stackoverflow.com/a/1895095
 
 I want to squash last three commits on feature-branch into one commit:
 
-    git checkout master
+    git checkout develop
     git pull --rebase origin
     git checkout feature-branch
-    git rebase master
+    git rebase develop
     git rebase --interactive HEAD~3
     # After rebasing
     get push -f origin feature-branch
