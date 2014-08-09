@@ -110,6 +110,6 @@ Simpler
 Roles
 
 * Contributor
-* Cataloger
-* Ingester
+* Metadata Editor
+* Asset Manager
 * Curator
