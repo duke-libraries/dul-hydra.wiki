@@ -107,6 +107,7 @@ Simpler
 * grant_role
 * manage
 
+Roles
 
 * Contributor
 * Cataloger
