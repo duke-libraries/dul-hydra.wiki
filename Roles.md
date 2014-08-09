@@ -82,19 +82,18 @@ Roles should be inheritable via governing Admin Policy objects in a similar fash
 
 Abilities
 
-* discover, download_thumbnail
-* limited_read
+* discover (search index)
+* download_thumbnail
 * read_metadata
 * download_content
-* virus_scan
-* fixity_check
-* read_rights
-* read_policy
-* edit_metadata (descMetadata)
+* audit (virus_scan, fixity_check)
+* read_policy_and_permissions (rightsMetadata, AdminPolicy)
+* edit_metadata
 * add_children
 * add_attachment
 * upload_content
-* edit_rights (rightsMetadata)
+* **curate**
+* edit_permissions (rightsMetadata)
 * edit_policy (defaultRights)
 * grant_role
 * manage
