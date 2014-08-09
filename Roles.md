@@ -71,28 +71,30 @@ Roles should be inheritable via governing Admin Policy objects in a similar fash
 
 ## Simple Mapping of Roles to Abilities
 
-Searcher - discover, download_thumbnail 
-Reader - read_metadata, download_thumbnail
-Downloader - read_metadata, download
-Contributor - read, download, add_children
-Auditor - read, download, virus_scan, fixity_check
-Cataloger - read, download, edit_metadata
-Ingester - read, download, add_children, add_attachment, edit_metadata, upload
-Curator - read, download, add_children, add_attachment, edit, upload, grant_role
+* Searcher - discover, download_thumbnail 
+* Reader - read_metadata, download_thumbnail
+* Downloader - read_metadata, download
+* Contributor - read, download, add_children
+* Auditor - read, download, virus_scan, fixity_check
+* Cataloger - read, download, edit_metadata
+* Ingester - read, download, add_children, add_attachment, edit_metadata, upload
+* Curator - read, download, add_children, add_attachment, edit, upload, grant_role
 
-discover, download_thumbnail
-limited_read
-read_metadata
-download_content
-virus_scan
-fixity_check
-read_rights
-read_policy
-edit_metadata (descMetadata)
-add_children
-add_attachment
-upload_content
-edit_rights (rightsMetadata)
-edit_policy (defaultRights)
-grant_role
-manage
+Abilities
+
+* discover, download_thumbnail
+* limited_read
+* read_metadata
+* download_content
+* virus_scan
+* fixity_check
+* read_rights
+* read_policy
+* edit_metadata (descMetadata)
+* add_children
+* add_attachment
+* upload_content
+* edit_rights (rightsMetadata)
+* edit_policy (defaultRights)
+* grant_role
+* manage
