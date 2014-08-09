@@ -71,14 +71,14 @@ Roles should be inheritable via governing Admin Policy objects in a similar fash
 
 ## Simple Mapping of Roles to Abilities
 
-* Searcher - discover, download_thumbnail 
-* Reader - read_metadata, download_thumbnail
-* Downloader - read_metadata, download
-* Contributor - read, download, add_children
-* Auditor - read, download, virus_scan, fixity_check
-* Cataloger - read, download, edit_metadata
-* Ingester - read, download, add_children, add_attachment, edit_metadata, upload
-* Curator - read, download, add_children, add_attachment, edit, upload, grant_role
+* Searcher - discover
+* Reader - read
+* Downloader - download
+* Contributor - read, add_associated_objects
+* Cataloger - read, download, edit (not permissions)
+* Ingester - read, download, edit (not permissions), upload
+* Curator - manage, grant lesser roles
+* Owner - manage, grant roles
 
 Abilities
 
@@ -86,14 +86,29 @@ Abilities
 * download_thumbnail
 * read_metadata
 * download_content
-* audit (virus_scan, fixity_check)
-* read_policy_and_permissions (rightsMetadata, AdminPolicy)
+* read_permissions (rightsMetadata, AdminPolicy)
 * edit_metadata
-* add_children
-* add_attachment
+* add_children (add_associated)
+* add_attachments (add_associated)
+* add_targets (add_associated)
 * upload_content
-* **curate**
-* edit_permissions (rightsMetadata)
-* edit_policy (defaultRights)
+* edit_permissions
+* grant_roles
+* manage
+
+Simpler
+
+* discover (=> can download thumbnail)
+* read (=> except permissions, cannot download content)
+* download (content)
+* add_associated_objects (only on "many" side of has_many)
+* upload (content)
+* edit (=> can read, but not edit permissions)
 * grant_role
 * manage
+
+
+* Contributor
+* Cataloger
+* Ingester
+* Curator
