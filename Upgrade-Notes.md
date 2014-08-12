@@ -30,6 +30,11 @@ $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
   * Create 0-9a-f symlinks on server pointing to subdirs on mounted volume
   * Set `EXTERNAL_FILE_STORE` in `local_env.yml`, pointing to base directory for external file store on server.
 
+* Create dummy delayed_jobs table so that migration dropping it will work.
+```sh
+mysql> create table delayed_jobs (name varchar(100));
+```
+
 ### 2.0
 
 **Prerequisites** (may be done before updating code)
