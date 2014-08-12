@@ -2,8 +2,16 @@
 
 **Prerequisites**
 
+* Upgrade to ruby 2.1
 * External file storage
-  * Set `EXTERNAL_FILE_STORE` in `local_env.yml`, pointing to base directory for external file store.
+  * Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user.
+  * Create base directory for external files on mounted volume. Chown to effective user.
+  * Create 0-9a-f subdirs on the mounted volume
+```sh
+$ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
+```
+  * Create 0-9a-f symlinks on server pointing to subdirs on mounted volume
+  * Set `EXTERNAL_FILE_STORE` in `local_env.yml`, pointing to base directory for external file store on server.
 
 ### 2.0
 
