@@ -1,34 +1,36 @@
 ### 2.1
 
-**Prerequisites**
+#### Prerequisites ####
 
-* Upgrade to ruby 2.1
+**Upgrade to ruby 2.1**
 
-  * Update RVM
+* Update RVM
 ```sh
 $ rvm get stable
 $ rvm install 2.1
 $ rvm use 2.1
 ```
-  * In project root create or update .ruby-version (content: "ruby-2.1.2" or whatever version gets installed) and .ruby-gemset ("develop").  These files should also be added to ~/.gitignore_global.
-  * If you're in the project root, CD out and back.  This will tell RVM to create a new gemset. Then ...
+* In project root create or update .ruby-version (content: "ruby-2.1.2" or whatever version gets installed) and .ruby-gemset ("develop").  These files should also be added to ~/.gitignore_global.
+* If you're in the project root, CD out and back.  This will tell RVM to create a new gemset. Then ...
 ```sh
 $ bundle install
 $ gem install passenger
 $ passenger-install-apache2-module
 ```
-  * Update the Apache config with the new passenger directives
+* Update the Apache config with the new passenger directives
 
-* External file storage
+**External file storage**
 
-  * Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user.
-  * Create base directory for external files on mounted volume. Chown to effective user.
-  * Create 0-9a-f subdirs on the mounted volume
+* Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user.
+* Create base directory for external files on mounted volume. Chown to effective user.
+* Create 0-9a-f subdirs on the mounted volume
 ```sh
 $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 ```
-  * Create 0-9a-f symlinks on server pointing to subdirs on mounted volume
-  * Set `EXTERNAL_FILE_STORE` in `local_env.yml`, pointing to base directory for external file store on server.
+* Create 0-9a-f symlinks on server pointing to subdirs on mounted volume
+* Set `EXTERNAL_FILE_STORE` in `local_env.yml`, pointing to base directory for external file store on server.
+
+**Database**
 
 * Create dummy delayed_jobs table so that migration dropping it will work.
 ```sh
