@@ -3,6 +3,7 @@
 **Prerequisites**
 
 * Upgrade to ruby 2.1
+
   * Update RVM
 ```sh
 $ rvm get stable
@@ -19,6 +20,7 @@ $ passenger-install-apache2-module
   * Update the Apache config with the new passenger directives
 
 * External file storage
+
   * Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user.
   * Create base directory for external files on mounted volume. Chown to effective user.
   * Create 0-9a-f subdirs on the mounted volume
