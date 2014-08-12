@@ -3,6 +3,7 @@
 **Prerequisites**
 
 * Upgrade to ruby 2.1
+  * Update RVM
 ```sh
 $ rvm get stable
 $ rvm install 2.1
