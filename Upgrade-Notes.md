@@ -3,6 +3,19 @@
 **Prerequisites**
 
 * Upgrade to ruby 2.1
+```sh
+$ rvm get stable
+$ rvm install 2.1
+$ rvm use 2.1
+```
+  * In project root create or update .ruby-version (content: "ruby-2.1.2" or whatever version gets installed) and .ruby-gemset ("develop").  These files should also be added to ~/.gitignore_global.
+  * If you're in the project root, CD out and back.  This will tell RVM to create a new gemset. Then ...
+```sh
+$ bundle install
+$ gem install passenger
+$ passenger-install-apache2-module
+```
+  * Update the Apache config with the new passenger directives
 * External file storage
   * Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user.
   * Create base directory for external files on mounted volume. Chown to effective user.
