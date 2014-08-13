@@ -37,6 +37,13 @@ $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 mysql> create table delayed_jobs (name varchar(100));
 ```
 
+**Upgrade Procedures** (after code is updated)
+
+* Run script to convert OM descMetadata datastreams to RDF.
+```sh
+$ ~/bin/convert_om_desc_metadata_to_rdf.rb
+```
+
 ### 2.0
 
 **Prerequisites** (may be done before updating code)
