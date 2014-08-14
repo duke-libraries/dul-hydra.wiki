@@ -5,11 +5,12 @@
 ## v2.1
 * Target date for release: September 30, 2014
 * File characterization
-* Composite object creation (item + component(s) in one step)
-* Migration of descriptive metadata from XML to RDF implementation
+* Composite object creation (item + component(s) in one step) **DONE**
+* Migration of descriptive metadata from XML to RDF implementation **DONE**
 * Migration of content to external files (i.e., not "managed" by Fedora)
 * Roles
-* Ruby 2.1, Rails 4.1, hydra-head 7.2, active-fedora 7.1, Blacklight 5.5
+* Ruby 2.1, Rails 4.1, hydra-head 7.2, active-fedora 7.1, Blacklight 5.5 **DONE**
+* Merge AdminPolicy functionality into Collections
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=16)
 
 ## v2.0
