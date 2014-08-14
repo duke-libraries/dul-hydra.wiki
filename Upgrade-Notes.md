@@ -65,7 +65,7 @@ $ sudo /sbin/chkconfig --level 2345 redis on
   * HELP_URL 
   * CONTACT_EMAIL
 
-**Upgrade Procedures** (after code is updated)
+####Upgrade Procedures#### (after code is updated)
 
 * Stop delayed_job
 ```sh
