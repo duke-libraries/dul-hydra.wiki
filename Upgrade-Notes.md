@@ -42,11 +42,29 @@ mysql> create table delayed_jobs (name varchar(100));
 $ bundle update mysql2
 ```
 
-#### Upgrade Procedures (after code is updated) ####
+#### Upgrade Procedures ####
+
+##### After application stopped but before code is updated #####
+
+* Run script to dump Admin Policy objects
+```sh
+$ rails runner ~/bin/dump_admin_policies.rb
+```
+##### After code is updated ######
 
 * Run script to convert OM descMetadata datastreams to RDF.
 ```sh
-$ ~/bin/convert_om_desc_metadata_to_rdf.rb
+$ rails runner ~/bin/convert_om_desc_metadata_to_rdf.rb
+```
+
+* Run script to replace Admin Policy objects with Collection objects.
+```sh
+$ rails runner ~/bin/admin_policy_to_collection.rb
+```
+
+* (Can be delayed) Run script to delete Admin Policy objects
+```sh
+$ rails runner ~/bin/delete_admin_policies.rb
 ```
 
 ### 2.0
