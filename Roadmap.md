@@ -7,6 +7,7 @@
 * File characterization
 * Composite object creation (item + component(s) in one step) **DONE**
 * Migration of descriptive metadata from XML to RDF implementation **DONE**
+* Change default storage type for content to external **DONE**
 * Migration of content to external files (i.e., not "managed" by Fedora)
 * Roles
 * Ruby 2.1, Rails 4.1, hydra-head 7.2, active-fedora 7.1, Blacklight 5.5 **DONE**
