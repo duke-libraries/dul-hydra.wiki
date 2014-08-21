@@ -1,10 +1,10 @@
 ## v2.2
 * Target date for release: December 31, 2014
+* File characterization
 * [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=17)
 
 ## v2.1
 * Target date for release: September 30, 2014
-* File characterization
 * Composite object creation (item + component(s) in one step) **DONE**
 * Migration of descriptive metadata from XML to RDF implementation **DONE**
 * Change default storage type for content to external **DONE**
