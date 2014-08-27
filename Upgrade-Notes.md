@@ -42,15 +42,15 @@ mysql> create table delayed_jobs (name varchar(100));
 $ bundle update mysql2
 ```
 
-#### Upgrade Procedures ####
+#### Upgrade Procedures
 
-##### After application stopped but before code is updated #####
+##### After application stopped but before code is updated
 
 * Run script to dump Admin Policy objects
 ```sh
 $ rails runner ~/bin/dump_admin_policies.rb
 ```
-##### After code is updated ######
+##### After code is updated
 
 * Run script to convert OM descMetadata datastreams to RDF.
 ```sh
