@@ -22,6 +22,7 @@ $ passenger-install-apache2-module
 
 **External file storage**
 
+* Update Fedora policy enforcement!!!
 * Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user.
 * Create base directory for external files on mounted volume. Chown to effective user.
 * Create 0-9a-f subdirs on the mounted volume
@@ -52,6 +53,8 @@ $ bundle update mysql2
 $ rails runner ~/bin/dump_admin_policies.rb
 ```
 ##### After code is updated
+
+* `rake db:migrate`
 
 * Run script to convert OM descMetadata datastreams to RDF.
 ```sh
