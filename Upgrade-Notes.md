@@ -9,8 +9,9 @@
 $ rvm get stable
 $ rvm install 2.1
 $ rvm use 2.1
+$ rvm gemset use dul-hydra --create
 ```
-* In project root create or update .ruby-version (content: "ruby-2.1.2" or whatever version gets installed) and .ruby-gemset ("develop").  These files should also be added to ~/.gitignore_global.
+* In project root create or update .ruby-version (content: "ruby-2.1.2" or whatever version gets installed) and .ruby-gemset ("dul-hydra").  These files should also be added to ~/.gitignore_global.
 * If you're in the project root, CD out and back.  This will tell RVM to create a new gemset. Then ...
 ```sh
 $ bundle install
