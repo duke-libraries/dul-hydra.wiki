@@ -44,6 +44,10 @@ mysql> create table delayed_jobs (name varchar(100));
 $ bundle update mysql2
 ```
 
+**NOID**
+
+Set env var `MINTER_STATEFILE`.
+
 #### Upgrade Procedures
 
 ##### After application stopped but before code is updated
