@@ -1,4 +1,4 @@
-### 2.1
+### 3.0
 
 #### Prerequisites ####
 
@@ -30,7 +30,9 @@ $ passenger-install-apache2-module
 $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 ```
 * Create 0-9a-f symlinks on server pointing to subdirs on mounted volume
-* Set `EXTERNAL_FILE_STORE` in `local_env.yml`, pointing to base directory for external file store on server.
+* Environment variables:
+  * `EXTERNAL_FILE_STORE` - base directory for external file store on server.
+  * `EXTERNAL_FILE_SUBPATH_PATTERN` - Pattern for external file subpath generation (e.g., `-/-/--/--`)
 
 **Database**
 
