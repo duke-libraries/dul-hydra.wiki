@@ -82,6 +82,11 @@ $ rails runner -e production ~/bin/assign_permanent_ids.rb
 $ rails runner -e production ~/bin/delete_admin_policies.rb
 ```
 
+* (Optional; can be delayed) Run script to double-check admin policy to collection migration
+```sh
+$ rails runner -e production ~/bin/double-check-admin-policy-to-collection-migration.rb
+```
+
 ### 2.0
 
 **Prerequisites** (may be done before updating code)
