@@ -56,25 +56,25 @@ Set env var `MINTER_STATEFILE`.
 
 * Run script to dump Admin Policy objects
 ```sh
-$ rails runner ~/bin/dump_admin_policies.rb
+$ rails runner -e production ~/bin/dump_admin_policies.rb
 ```
 ##### After code is updated
 
-* `rake db:migrate`
+* `RAILS_ENV=production rake db:migrate`
 
 * Run script to convert OM descMetadata datastreams to RDF.
 ```sh
-$ rails runner ~/bin/convert_om_desc_metadata_to_rdf.rb
+$ rails runner -e production ~/bin/convert_om_desc_metadata_to_rdf.rb
 ```
 
 * Run script to replace Admin Policy objects with Collection objects.
 ```sh
-$ rails runner ~/bin/admin_policy_to_collection.rb
+$ rails runner -e production ~/bin/admin_policy_to_collection.rb
 ```
 
 * (Can be delayed) Run script to delete Admin Policy objects
 ```sh
-$ rails runner ~/bin/delete_admin_policies.rb
+$ rails runner -e production ~/bin/delete_admin_policies.rb
 ```
 
 ### 2.0
