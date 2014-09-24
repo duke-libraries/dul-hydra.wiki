@@ -10,7 +10,7 @@
 * [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.1)
 
 ## v3.0
-* Target date for release: September 30, 2014
+* Released: September 24, 2014
 * Composite object creation (item + component(s) in one step) **DONE**
 * Migration of descriptive metadata from XML to RDF implementation **DONE**
 * Change default storage type for content to external **DONE**
