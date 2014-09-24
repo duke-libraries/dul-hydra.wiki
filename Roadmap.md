@@ -1,8 +1,13 @@
-## v3.1
+## v3.2
 * Target date for release: December 31, 2014
 * File characterization
 * Roles
-* [Issues](https://github.com/duke-libraries/dul-hydra/issues?milestone=17)
+* [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.2)
+
+## v3.1
+* Target date for release: October 31, 2014
+* Initial public access interface
+* [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.1)
 
 ## v3.0
 * Target date for release: September 30, 2014
