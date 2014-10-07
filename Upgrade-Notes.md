@@ -23,13 +23,13 @@ $ passenger-install-apache2-module
 **External file storage**
 
 * Update Fedora policy enforcement!!!
-* Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user.
-* Create base directory for external files on mounted volume. Chown to effective user.
-* Create 0-9a-f subdirs on the mounted volume
+* Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user. **[DONE]**
+* Create base directory for external files on mounted volume. Chown to effective user. **[DONE]**
+* Create 0-9a-f subdirs on the mounted volume **[DONE]**
 ```sh
 $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 ```
-* Create 0-9a-f symlinks on server pointing to subdirs on mounted volume
+* Create 0-9a-f symlinks on server pointing to subdirs on mounted volume **[DONE]**
 * Environment variables (set in config/local_env.yml via puppet):
   * `EXTERNAL_FILE_STORE` - base directory for external file store on server.
   * `EXTERNAL_FILE_SUBPATH_PATTERN` - Pattern for external file subpath generation (e.g., `-/-/--/--`)
