@@ -18,7 +18,7 @@ $ bundle install
 $ gem install passenger
 $ passenger-install-apache2-module
 ```
-* Update the Apache config with the new passenger directives
+* Update the puppet Apache config in SVN with the new passenger directives
 
 **External file storage**
 
@@ -30,7 +30,7 @@ $ passenger-install-apache2-module
 $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 ```
 * Create 0-9a-f symlinks on server pointing to subdirs on mounted volume
-* Environment variables:
+* Environment variables (set in config/local_env.yml via puppet):
   * `EXTERNAL_FILE_STORE` - base directory for external file store on server.
   * `EXTERNAL_FILE_SUBPATH_PATTERN` - Pattern for external file subpath generation (e.g., `-/-/--/--`)
 
