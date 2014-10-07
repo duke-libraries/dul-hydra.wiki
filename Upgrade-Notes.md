@@ -30,7 +30,7 @@ $ passenger-install-apache2-module
 $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 ```
 * Create 0-9a-f symlinks on server pointing to subdirs on mounted volume **[DONE]**
-* Environment variables (set in config/local_env.yml via puppet):
+* Environment variables (set in config/local_env.yml via puppet): **[DONE]**
   * `EXTERNAL_FILE_STORE` - base directory for external file store on server.
   * `EXTERNAL_FILE_SUBPATH_PATTERN` - Pattern for external file subpath generation (e.g., `-/-/--/--`)
 
@@ -48,7 +48,7 @@ $ bundle update mysql2
 
 **NOID**
 
-Set env var `MINTER_STATEFILE`.
+Set env var `MINTER_STATEFILE`. **[DONE]**
 
 #### Upgrade Procedures
 
