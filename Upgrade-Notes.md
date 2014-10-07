@@ -36,7 +36,7 @@ $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 
 **Database**
 
-* Create dummy delayed_jobs table so that migration dropping it will work.
+* Create dummy delayed_jobs table so that migration dropping it will work. **[DONE]**
 ```sh
 mysql> create table delayed_jobs (name varchar(100));
 ```
