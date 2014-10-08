@@ -69,7 +69,7 @@ $ kill -9 [pid of pool manager]
 
 * `RAILS_ENV=production rake db:migrate`
 
-* Run script to convert OM descMetadata datastreams to RDF.
+* Run script to convert OM descMetadata datastreams to RDF. **[RUNNING]**
 ```sh
 $ rails runner -e production ~/bin/convert_om_desc_metadata_to_rdf.rb
 ```
