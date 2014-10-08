@@ -41,9 +41,9 @@ $ mkdir a b c d e f 0 1 2 3 4 5 6 7 8 9
 mysql> create table delayed_jobs (name varchar(100));
 ```
 
-**MySQL2 gem upgrade**
+**MySQL2 gem upgrade** **[DONE]**
 ```sh
-$ bundle update mysql2 **[DONE]**
+$ bundle update mysql2
 ```
 
 **NOID**
