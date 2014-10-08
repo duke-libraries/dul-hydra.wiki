@@ -43,7 +43,7 @@ mysql> create table delayed_jobs (name varchar(100));
 
 **MySQL2 gem upgrade**
 ```sh
-$ bundle update mysql2
+$ bundle update mysql2 **[DONE]**
 ```
 
 **NOID**
