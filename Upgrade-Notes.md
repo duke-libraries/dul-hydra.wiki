@@ -67,7 +67,7 @@ $ kill -9 [pid of pool manager]
 
 * `bundle install` **[DONE]**
 
-* `RAILS_ENV=production rake db:migrate`
+* `RAILS_ENV=production rake db:migrate` **[DONE]**
 
 * Run script to convert OM descMetadata datastreams to RDF. **[RUNNING]**
 ```sh
