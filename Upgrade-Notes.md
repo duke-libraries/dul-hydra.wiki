@@ -79,7 +79,9 @@ $ rails runner -e production ~/bin/convert_om_desc_metadata_to_rdf.rb
 $ rails runner -e production ~/bin/admin_policy_to_collection.rb
 ```
 
-* -> CAN REMOVE MAINTENANCE REDIRECT FROM APACHE
+* CAN REMOVE MAINTENANCE REDIRECT FROM APACHE
+
+* RE-ENABLE FIXITY CHECK CRON JOB
 
 * (Can be delayed) Run script to assign permanent ID's to all objects without them.
 ```sh
