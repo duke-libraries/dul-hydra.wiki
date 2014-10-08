@@ -58,7 +58,14 @@ Set env var `MINTER_STATEFILE`. **[DONE]**
 ```sh
 $ rails runner -e production ~/bin/dump_admin_policies.rb
 ```
+
+* Stop Resque pool manager and workers **[DONE]**
+```sh
+$ kill -9 [pid of pool manager]
+
 ##### After code is updated
+
+* `bundle install`
 
 * `RAILS_ENV=production rake db:migrate`
 
