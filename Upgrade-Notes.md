@@ -22,7 +22,7 @@ $ passenger-install-apache2-module
 
 **External file storage**
 
-* Update Fedora policy enforcement!!!
+* Update Fedora policy enforcement!!! **[DONE - and Tomcat restarted]**
 * Create base directory for external files on server (not mounted volume) -- this is what we will point to in the config. Chown to effective user. **[DONE]**
 * Create base directory for external files on mounted volume. Chown to effective user. **[DONE]**
 * Create 0-9a-f subdirs on the mounted volume **[DONE]**
