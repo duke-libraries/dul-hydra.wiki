@@ -65,7 +65,7 @@ $ kill -9 [pid of pool manager]
 
 ##### After code is updated
 
-* `bundle install`
+* `bundle install` **[DONE]**
 
 * `RAILS_ENV=production rake db:migrate`
 
