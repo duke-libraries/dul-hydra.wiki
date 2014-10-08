@@ -12,13 +12,13 @@ $ rvm use 2.1
 $ rvm gemset use dul-hydra --create
 ```
 * In project root create or update .ruby-version (content: "ruby-2.1.2" or whatever version gets installed) and .ruby-gemset ("dul-hydra").  These files should also be added to ~/.gitignore_global.  **[DONE]**
-* If you're in the project root, CD out and back.  This will tell RVM to create a new gemset. Then ...
+* If you're in the project root, CD out and back.  This will tell RVM to create a new gemset. Then ... **[DONE]**
 ```sh
 $ bundle install
 $ gem install passenger
 $ passenger-install-apache2-module
 ```
-* Update the puppet Apache config in SVN with the new passenger directives
+* Update the puppet Apache config in SVN with the new passenger directives **[DONE]**
 
 **External file storage**
 
