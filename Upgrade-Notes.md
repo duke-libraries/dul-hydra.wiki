@@ -54,7 +54,7 @@ Set env var `MINTER_STATEFILE`. **[DONE]**
 
 ##### After application stopped but before code is updated
 
-* Run script to dump Admin Policy objects
+* Run script to dump Admin Policy objects **[DONE]**
 ```sh
 $ rails runner -e production ~/bin/dump_admin_policies.rb
 ```
