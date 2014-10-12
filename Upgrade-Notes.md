@@ -75,7 +75,7 @@ $ kill -9 [pid of pool manager]
 $ rails runner -e production ~/bin/convert_om_desc_metadata_to_rdf.rb
 ```
 
-* Run script to replace Admin Policy objects with Collection objects. **[RUNNING]**
+* Run script to replace Admin Policy objects with Collection objects. **[DONE]**
 ```sh
 $ rails runner -e production ~/bin/admin_policy_to_collection.rb
 ```
