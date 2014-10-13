@@ -82,7 +82,7 @@ $ rails runner -e production ~/bin/admin_policy_to_collection.rb
 
 * CAN REMOVE MAINTENANCE REDIRECT FROM APACHE **[DONE]**
 
-* RE-ENABLE FIXITY CHECK CRON JOB
+* RE-ENABLE FIXITY CHECK CRON JOB **[DONE]**
 
 * (Can be delayed) Run script to assign permanent ID's to all objects without them.
 ```sh
