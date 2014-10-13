@@ -89,12 +89,12 @@ $ rails runner -e production ~/bin/admin_policy_to_collection.rb
 resque-pool --daemon --environment production
 ```
 
-* (Can be delayed) Run script to assign permanent ID's to all objects without them.
+* (Can be delayed) Run script to assign permanent ID's to all objects without them. **[RUNNING]**
 ```sh
 $ rails runner -e production ~/bin/assign_permanent_ids.rb
 ```
 
-* (Can be delayed) Run script to delete Admin Policy objects
+* (Can be delayed) Run script to delete Admin Policy objects **[DONE]**
 ```sh
 $ rails runner -e production ~/bin/delete_admin_policies.rb
 ```
