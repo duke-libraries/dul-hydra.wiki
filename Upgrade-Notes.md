@@ -84,6 +84,11 @@ $ rails runner -e production ~/bin/admin_policy_to_collection.rb
 
 * RE-ENABLE FIXITY CHECK CRON JOB **[DONE]**
 
+* Re-start Resque Pool **[DONE]**
+```sh
+resque-pool --daemon --environment production
+```
+
 * (Can be delayed) Run script to assign permanent ID's to all objects without them.
 ```sh
 $ rails runner -e production ~/bin/assign_permanent_ids.rb
