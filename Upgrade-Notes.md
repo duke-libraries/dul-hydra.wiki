@@ -89,7 +89,7 @@ $ rails runner -e production ~/bin/admin_policy_to_collection.rb
 resque-pool --daemon --environment production
 ```
 
-* (Can be delayed) Run script to assign permanent ID's to all objects without them. **[RUNNING]**
+* (Can be delayed) Run script to assign permanent ID's to all objects without them. **[DONE]**
 ```sh
 $ rails runner -e production ~/bin/assign_permanent_ids.rb
 ```
