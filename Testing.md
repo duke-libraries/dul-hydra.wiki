@@ -8,6 +8,7 @@ Consider removing:
 
 Avoid persisting objects where possible 
 ```ruby
+# E.g.
 allow(obj).to receive(:persisted?) { true}
 ```
 
