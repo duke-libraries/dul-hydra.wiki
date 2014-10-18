@@ -1,14 +1,10 @@
-Fixity checks will be implemented only on "content" datastreams, and only for the latest version of each datastream (i.e., not on all versions of the datastream).
+Fixity checks are executed daily on a limited number of repository objects. For each object a "fixity check event" is recorded in the database (not the repository) with the results of checksum validations of all its current datastreams (latest versions only).
 
-Each fixity check will be recorded in a new [PreservationEvent](Preservation-Events) object (eventType = 'fixity check') and associated with the object having the content datastream validated via an isPreservationEventFor relationship.
+Fixity should be checked on each object at 60-day intervals.
 
-## Routine and Reporting
+### Rake Task
 
-Each content datastream will be validated every 60 days.  Report of successful completion of fixity check or error report will be delivered to repository manager and collection owner.  Both success and error reports should include date of task, and comma-separated list for import into Excel of PID, other id, title, stored checksum, and generated checksum for each content datastream tested, and results of the test (PASS, FAIL). 
-
-### Task
-
-Example:
-
-    dul_hydra:fixity:check period=60DAYS limit=1000 dryrun=true
+```sh
+$ rake dul_hydra:fixity:check period=60DAYS limit=10000
+```
 
