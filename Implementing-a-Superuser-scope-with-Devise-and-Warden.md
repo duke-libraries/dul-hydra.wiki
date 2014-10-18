@@ -25,7 +25,19 @@ config.warden do |manager|
 end
 ```
 
-## Route, Controllers, and Helpers
+## User Model
+
+You have to implement some mean of determining whether the user logged into default scope (`current_user`) is authorized to act as superuser.  In my case, the user has be a member of a certain group.  Another way is to add a boolean column to your User model to authorize superuser ability.
+
+```ruby
+# app/models/user.rb
+
+def authorized_to_act_as_superuser?
+  # Your business logic here
+end
+```
+
+## Route and Controller
 
 I decided to have a special `SuperuserController`, but you could implement the functionality in `ApplicationController`.
 
@@ -33,31 +45,32 @@ I decided to have a special `SuperuserController`, but you could implement the f
 
 ```ruby
 # config/routes.rb
+
 get 'superuser' => 'superuser#toggle'
 ```
 
-**Controllers**
+**Controller**
 
 ```ruby
 class SuperuserController < ApplicationController
 
   def toggle
-    if acting_as_superuser?
-      sign_out(:superuser)
+    if acting_as_superuser? # We'll get to this in a moment ...
+      sign_out(:superuser)  # Devise method for signing out of a scope
       flash[:success] = "You are no longer acting as Superuser."
     else 
-      authorize_to_act_as_superuser!
-      sign_in(:superuser, current_user)
+      authorize_to_act_as_superuser!    # See protected method below
+      sign_in(:superuser, current_user) # Devise signs current_user into :superuser scope
       flash[:alert] = "<strong>Caution!</strong> You are now acting as Superuser.".html_safe
     end
-    redirect_to root_path
+    redirect_to root_path # Example: redirect to root path after toggling
   end
 
   protected 
 
   def authorize_to_act_as_superuser!
     unless current_user.authorized_to_act_as_superuser?
-      render nothing: true, status: 403
+      render nothing: true, status: 403 # Substitute your preferred "unauthorized" handling
     end
   end
 
