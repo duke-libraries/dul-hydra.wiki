@@ -55,7 +55,10 @@ get 'superuser' => 'superuser#toggle'
 class SuperuserController < ApplicationController
 
   def toggle
-    if acting_as_superuser? # We'll get to this in a moment ...
+    if acting_as_superuser? 
+      # `acting_as_superuser?` will be defined in ApplicationController.
+      # As you'll see, we could have simply used `signed_in?(:superuser)`
+      # but this method isolat
       sign_out(:superuser)  # Devise method for signing out of a scope
       flash[:success] = "You are no longer acting as Superuser."
     else 
