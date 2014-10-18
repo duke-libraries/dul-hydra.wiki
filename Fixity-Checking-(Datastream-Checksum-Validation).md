@@ -5,6 +5,5 @@ Fixity should be checked on each object at 60-day intervals.
 ### Rake Task
 
 ```sh
-$ rake dul_hydra:fixity:check period=60DAYS limit=10000
+$ rake dul_hydra:batch:fixity_check period=60DAYS limit=10000
 ```
-
