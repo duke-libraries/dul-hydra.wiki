@@ -1,7 +1,7 @@
 ### ddr-models 1.0
 
 ```sql
-update events set type = concat("Ddr::Models::", type);
+update events set type = concat("Ddr::Events::", type);
 ```
 
 ### 3.0
