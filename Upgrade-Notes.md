@@ -1,3 +1,9 @@
+### ddr-models 1.0
+
+```sql
+update events set type = concat("Ddr::Models::", type);
+```
+
 ### 3.0
 
 #### Prerequisites ####
