@@ -1,5 +1,7 @@
 ### ddr-models 1.0
 
+Run SQL update:
+
 ```sql
 update events set type = concat("Ddr::Events::", type);
 ```
