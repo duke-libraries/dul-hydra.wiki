@@ -1,3 +1,7 @@
+### ddr-models 1.1
+
+Reindex all repository objects due to change in how permalinks are indexed
+
 ### ddr-models 1.0
 
 Run SQL update:
