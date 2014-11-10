@@ -1,3 +1,7 @@
+### ddr-models 1.2.1.post
+
+Ensure that clamd is running.
+
 ### ddr-models 1.1
 
 Reindex all repository objects due to change in how permalinks are indexed
