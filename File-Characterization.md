@@ -11,7 +11,7 @@ I'd like to see the following:
 **Matthew**
 I second everything on Jim's list. Also:
 * Filetype/MIMEtype for collection profiling)
-* MACtimes  Dates prior to and independent of repository.
+* MACtimes  Dates prior to and independent of repository.--not get-able from FITS.
 * Filesize 
 
 If we're running a tools such as FITS on ingest, how feasible is it to save that output as an additional datastream? I don't necessarily want everything FITS spits out to be indexed, but would like the ability to access that information at some later date.
