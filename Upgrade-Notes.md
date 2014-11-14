@@ -1,3 +1,7 @@
+### ddr-models 1.3.0
+
+In local_env.yml, add appropriate setting for COLLECTION_CREATORS_GROUP.
+
 ### ddr-models 1.2.1.post
 
 Ensure that clamd is running.
