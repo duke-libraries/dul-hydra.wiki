@@ -2,6 +2,7 @@
 
 - In local_env.yml, add appropriate setting for COLLECTION_CREATORS_GROUP.
 - Ensure that clamd is running.
+- Configure Ddr::Antivirus to use `:clamd` adapter.
 
 ### ddr-models 1.1
 
