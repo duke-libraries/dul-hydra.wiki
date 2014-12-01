@@ -1,3 +1,7 @@
+### ddr-models 1.4.0
+
+- Add /apps/models/solr_document.rb and include Ddr::Models::SolrDocument.
+
 ### ddr-models 1.3.0
 
 - In local_env.yml, add appropriate setting for COLLECTION_CREATORS_GROUP.
