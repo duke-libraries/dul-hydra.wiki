@@ -1,13 +1,11 @@
-## v3.2
-* Target date for release: December 31, 2014
-* File characterization
-* Roles
-* [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.2)
-
-## v3.1
-* Target date for release: October 31, 2014
-* Initial public access interface
+## dul-hydra (staff UI), v3.1 
+* January 21, 2015
 * [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.1)
+
+## ddr-public 1.0
+* February 4th, 2015
+* Initial public access interface
+* [Issues] FIXME
 
 ## v3.0
 * Released: September 24, 2014
