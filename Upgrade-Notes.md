@@ -1,5 +1,6 @@
 ### 3.1
 
+- In config/environments/production.rb, remove line `DulHydra::Services::Antivirus.load!`
 - In local_env.yml, add appropriate setting for METADATA_FILE_CREATORS_GROUP.
 
 ### ddr-models 1.3.0
