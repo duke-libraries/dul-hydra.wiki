@@ -1,15 +1,4 @@
-### 3.1
-
-- In config/environments/production.rb:
-  - Remove line `DulHydra::Services::Antivirus.load!`
-  - Add `Ddr::Models.auto_assign_permanent_ids = true`
-- In local_env.yml, add appropriate settings
-  - METADATA_FILE_CREATORS_GROUP
-  - COLLECTION_CREATORS_GROUP
-- Reindex all repository objects due to change in how permalinks are indexed
-- Uninstall `clamav` from gemset
-- Configure Ddr::Antivirus to use `:clamd` adapter.
-- Run SQL update: `update events set type = concat("Ddr::Events::", type);`
+**NO LONGER UPDATED** -- See https://github.com/duke-libraries/dul-hydra/releases for upgrade notes on versions > 3.0.0.
 
 ### 3.0
 
