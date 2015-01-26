@@ -1,25 +1,15 @@
 ### 3.1
 
-- In config/environments/production.rb, remove line `DulHydra::Services::Antivirus.load!`
-- In local_env.yml, add appropriate setting for METADATA_FILE_CREATORS_GROUP.
-
-### ddr-models 1.3.0
-
-- In local_env.yml, add appropriate setting for COLLECTION_CREATORS_GROUP.
-- Ensure that clamd is running.
+- In config/environments/production.rb:
+  - Remove line `DulHydra::Services::Antivirus.load!`
+  - Add `Ddr::Models.auto_assign_permanent_ids = true`
+- In local_env.yml, add appropriate settings
+  - METADATA_FILE_CREATORS_GROUP
+  - COLLECTION_CREATORS_GROUP
+- Reindex all repository objects due to change in how permalinks are indexed
+- Uninstall `clamav` from gemset
 - Configure Ddr::Antivirus to use `:clamd` adapter.
-
-### ddr-models 1.1
-
-Reindex all repository objects due to change in how permalinks are indexed
-
-### ddr-models 1.0
-
-Run SQL update:
-
-```sql
-update events set type = concat("Ddr::Events::", type);
-```
+- Run SQL update: `update events set type = concat("Ddr::Events::", type);`
 
 ### 3.0
 
