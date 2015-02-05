@@ -1,11 +1,12 @@
-
-
 **DVS**
 
+**DPPS**
+
+**Preservation**
 
 **RL** (I have more detailed lists of filetypes present for each of these stories. In the interest of keeping these short and sweet, I have not copied them here)
 
-_I. Collections of Mixed Materials with Varying Levels of complexity_
+_I. Collections of Mixed Materials with Varying Levels of Complexity_
 
 Narrative: Before being made available to researchers, archival collections are arranged and described. Depending on the collection, arrangements can range from flat to highly structured, with some collections’ complexity varying from component to component. For digital materials in archival collections archivists would like to be able to group digital objects in the repository in ways that could support nesting and/or more complex structures.
 
@@ -39,6 +40,7 @@ _IV. ETDs - Self Submission (current DDR model can support this)_
 
 Narrative: Each semester, graduating students in several professional schools, as well as undergraduates receiving degrees with distinction, submit their theses to the repository. Students enter metadata individually after being granted access by the digital archivist.
 
-**DPPS**
-
-**Preservation**
+Story:
+As a student, 
+I want to submit my thesis to the repository, entering any descriptive metadata by hand.
+I want to submit any supporting files along with my thesis.
