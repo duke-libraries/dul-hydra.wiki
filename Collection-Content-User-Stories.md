@@ -4,6 +4,46 @@
 
 **Preservation**
 
+_I.   Vendor-Created TIFFs of published material_
+
+Narrative: The Preservation Officer receives twenty DVDs created by a commercial vendor for a project that digitized special collections material to create a commercial (i.e., artificial) collection. Each disc contains multiple folders, each folder represents one bibliographic object or one volume of a bibliographic object (called a Work, here). The DVDs are arranged somewhat similarly; however, the contents of the files may vary: 
+* Some folders contain only the TIFF master files for a page (or a two-page opening?) of a Work; an additional file that may give page order (file order) for its volume. 
+* Some folders contain not only a Work's TIFF masters and page-order file as above, but also a PDF derivative for the Work. In those instances, a single PDF represents an entire volume or bibliographic object.
+* An additional set of discs contains PDF derivatives. These PDFs may be for Works whose derivatives are not on discs with the TIFF masters.
+* A disc containing the XML and HTML database structure, plus additional text, enabling us to recreate the searchable digital project locally. 
+
+Story: As the Preservation Officer,   
+I want to ingest the contents into the digital repository;
+I want to be able to reconstitute the original works from the individual page files;   
+I want to associate the PDF derivatives with the digital object comprising their TIFF master files;   
+I want to associate the appropriate metadata from (1)  the physical item's online record, (2) vendor-created metadata, and (3) our own metadata with the digital works.   
+I want to be able to search using (or rather, I want one of my successors to be able to search using) the front end and database files provided.   
+So that we can manage the content over time. 
+
+_II. Publisher's abandoned content_
+
+Narrative: The Preservation Officer receives a notice from a publisher that it will cease publishing an online resource and that we should harvest the content if we want to continue making it available to our users. Content will not be available from LOCKSS, CLOCKSS, or Portico. Files may represent complete bibliographic units (e.g., monographs), a serial volume, a single issue, an article, or a page.
+
+Story: As the Preservation Officer,   
+I want to ingest a set of files into the digital repository to serve as the preservation masters;   
+I want to be able to group the constituent files into the object representing the next highest level (i.e., pages into articles or chapters; articles into issues, or chapters into volumes; etc.)   
+I want to associate the appropriate metadata with the master files in a way that unambiguously reflects this hierarchy and matches it to its original intellectual structure;   
+I want to create access files and make them available for our library users;   
+So that we can preserve the content and make it accessible in a way that is familiar to our users, and   
+So that our users can cite articles or locate cited articles per the intellectual organization established by the publisher. 
+
+_III. Publisher Pushes Archiving Responsibility to Libraries_
+
+Narrative: The Preservation Officer receives an email stating that X publisher will allow us to harvest digital files of reference material to which the Libraries has purchased access. These will be our archival files; the publisher makes no other pledge to provide preservation for the content. Going to the designated website reveals that the titles are downloadable as a single folder containing each title as zipped file. The Preservation Officer downloads the zipped file twice to extract files and examine contents. All appear to be XML files. 
+
+Story: As the Preservation Officer,   
+I want to consult our Procedures manual regarding archiving/compression formats to process them according to established protocol;   
+I want to ingest the files as preservation masters into the digital repository;   
+I want to group individual files hierarchically to reconstitute the original item;   
+I want to associate the appropriate metadata with each file, object, and title in a manner that enables discovery using the publisher's intended intellectual structure;   
+So that we will be able to provide access should the original resources become unavailable.
+
+
 **RL** (I have more detailed lists of filetypes present for each of these stories. In the interest of keeping these short and sweet, I have not copied them here)
 
 _I. Collections of Mixed Materials with Varying Levels of Complexity_
