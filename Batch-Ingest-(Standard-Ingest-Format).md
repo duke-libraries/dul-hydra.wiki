@@ -28,6 +28,6 @@ An item sub-folder may optionally contain a structural metadata text file.  If p
 
 #Additional Variants to Consider#
 
-##Simplified Structure for Collections with Compound Items##
+##Simplified Structure for Collections without Compound Items##
 
 Consider providing a simplified version of the above structure for the case where each item contains a single file.  In this simplified version, the top-level collection folder would contain the content files directly.  Processing would create an Item with a single child Component for each file.
