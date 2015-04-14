@@ -8,11 +8,11 @@ When the top-level collection folder is processed for ingest, an Item object wil
 
 ##Descriptive Metadata##
 
-Descriptive metadata is contained in one or more delimited text files with the folder structure.  
+Descriptive metadata is contained in one or more delimited text files with the folder structure.  (Define "with the folder structure")
 
-The first column in each row is reserved and is used to designate the object to which the metadata in the rest of the row applies.
+The first column in each row is reserved and is used to designate the object to which the metadata in the rest of the row applies.  (Does this refer to provided identifier, filename, or other?)
 
-If the first column is blank, then the metadata in the row applies to the object represented by the folder containing the metadata file -- e.g., if the metadata file is in the top-level collection folder, then a blank first column means that the row contains metadata for the Collection object; if the file is in an item sub-folder, a blank first column means that the row contains metadata for the corresponding Item object.
+If the first column is blank, then the metadata in the row applies to the object represented by the folder containing the metadata file -- e.g., if the metadata file is in the top-level collection folder, then a blank first column means that the row contains metadata for the Collection object; if the file is in an item sub-folder, a blank first column means that the row contains metadata for the corresponding Item object.  (I like this.)
 
 If the first column is not blank, it designates the object in the folder containing the metadata file to which the metadata applies.  If the metadata file is in the top-level collection folder, a non-blank first column must contain the name of an item sub-folder (meaning the metadata applies to that Item object).  If the metadata file is in an item sub-folder, a non-blank first column must contain the name of a file in that folder (meaning the metadata applies to that Component object).
 
