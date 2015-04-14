@@ -2,7 +2,7 @@
 
 A top-level folder is created to contain directly or indirectly the files and metadata to be ingested into a particular collection.  This top-level collection folder contains a sub-folder for each item to be ingested for that collection.  Each item sub-folder contains the content files to be ingested for that item.
 
-When the top-level collection folder is processed for ingest, an Item object will be created in the repository for each item sub-folder and a child Component object will be created for each file in the item sub-folder.
+When the top-level collection folder is processed for ingest, an Item object will be created in the repository for each item sub-folder and a child Component object will be created for each file in the item sub-folder.  We could either require that the Collection object already exist or provide an option to have it created as part of the process.
 
 #Metadata#
 
@@ -25,3 +25,9 @@ An item sub-folder may optionally contain a structural metadata text file.  If p
 ##Administrative Metadata##
 
 [Should we make a provision for administrative metadata in the standard ingest format?]
+
+#Additional Variants to Consider#
+
+##Simplified Structure for Collections with Compound Items##
+
+Consider providing a simplified version of the above structure for the case where each item contains a single file.  In this simplified version, the top-level collection folder would contain the content files directly.  Processing would create an Item with a single child Component for each file.
