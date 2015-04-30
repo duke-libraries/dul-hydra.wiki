@@ -5,7 +5,6 @@
 
 ### Process
 
-1. Create an AdminPolicy, unless using an existing APO
 1. Create a Collection, unless adding items to an existing Collection
 1. Go to Welcome -> Batches
 1. Click "New Ingest Folder"
