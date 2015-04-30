@@ -1,1 +1,0 @@
-Add :alias => [symbol] param to relationships which would create aliases for all the magic methods
