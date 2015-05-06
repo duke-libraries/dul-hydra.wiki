@@ -1,5 +1,4 @@
-#DVS
-## Signature Collections
+## Data & Visualization Services
 **Narrative:** The DVS Department collects and maintains data collections on behalf of the University.  These collections are occasionally accessible to the world without authentication.  Often these collections are accessible only to Duke University and Affiliates.  For duke-only data, distribution restrictions and embedded Licensing information are often contingent requirements for access to the end-user.  The data are sometimes zipped components which must be distributed together; sometimes individual data files are found in various formats including but not limited to CSV, TSV, eXcel, Stata, R, SAS, Tablea, Shapefiles, KML, Database files, TXT.
 
 **Story:**  As a DVS Staff member,  I want to...
@@ -27,9 +26,9 @@
 * be able to download collections, items, and files for which I have permissions
 * be able to browse and search the metadata and descriptions for items for which I do not have download permissions (and be properly notified of my privileges.)
 
-#DPPS
+##DPPS
 
-#Preservation
+##Preservation
 
 _I.   Vendor-Created TIFFs of published material_
 
@@ -71,7 +70,7 @@ I want to associate the appropriate metadata with each file, object, and title i
 So that we will be able to provide access should the original resources become unavailable.
 
 
-#Rubenstein Library 
+##Rubenstein Library 
 (I have more detailed lists of filetypes present for each of these stories. In the interest of keeping these short and sweet, I have not copied them here)
 
 _I. Collections of Mixed Materials with Varying Levels of Complexity_
