@@ -20,7 +20,7 @@
 
 **Story:**  As an end user, I want to…
 * access a search page that returns faceted results of the collections, items, and files
-  * facet limited by subject, tags, keywords, and format (for example [this page](http://library.duke.edu/data/collections))
+  * facet will limit by subject, tags, keywords, and format (for example [this page](http://library.duke.edu/data/collections))
 * browse the collections, items, and files
 * be prompted for Duke-Single Sign On (i.e. NetID) permissions at the point of need
 * download collections, items, and files for which I have permissions
