@@ -4,7 +4,7 @@
 ***DVS Signature Collections***
 
 
-B<Narrative:> [b]The DVS[/b] Department collects and maintains data collections on behalf of the University.  These collections are occasionally accessible to the world without authentication.  Often these collections are accessible only to Duke University and Affiliates.  For duke-only data, distribution restrictions and embedded Licensing information are often contingent requirements for access to the end-user.  The data are sometimes zipped components which must be distributed together; sometimes individual data files are found in various formats including but not limited to CSV, TSV, eXcel, Stata, R, SAS, Tablea, Shapefiles, KML, Database files, TXT.
+{text style=bold: bold text} Narrative: The DVS Department collects and maintains data collections on behalf of the University.  These collections are occasionally accessible to the world without authentication.  Often these collections are accessible only to Duke University and Affiliates.  For duke-only data, distribution restrictions and embedded Licensing information are often contingent requirements for access to the end-user.  The data are sometimes zipped components which must be distributed together; sometimes individual data files are found in various formats including but not limited to CSV, TSV, eXcel, Stata, R, SAS, Tablea, Shapefiles, KML, Database files, TXT.
 
 * Story:  As a DVS Staff member,  I want to...
   * bulk upload data and metadata stored in a CSV format
