@@ -19,12 +19,12 @@
 * have library data & metadata processors (i.e. modern data catalogers and catalog assistants) process our collections for use by end-users (e.g. “the catalog”)
 
 **Story:**  As an end user, I want to…
-* access a search page similar to this
-* have a search engine that returns faceted results of the collections, items, and files
-* browse the collections, items and results
-* have user Duke-SSO permissions prompted & presented at the point of need
+* access a search page that returns faceted results of the collections, items, and files
+  * facet limited by subject, tags, keywords, and format (for example [http://library.duke.edu/data/collections this page])
+* browse the collections, items, and files
+* be prompted for Duke-Single Sign On (i.e. NetID) permissions at the point of need
 * download collections, items, and files for which I have permissions
-* browse and search the metadata and descriptions for items for which I do not have download permissions (and be properly notified of my privileges.)
+* browse and search the metadata and descriptions for items for which I do not have download permissions (and be properly notified of my privileges before attempting to download files.)
 
 ##DPPS
 
