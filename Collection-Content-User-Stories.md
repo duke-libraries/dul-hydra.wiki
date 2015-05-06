@@ -6,15 +6,14 @@
   * bulk upload data and metadata stored in a CSV format
   * bulk upload data and metadata stored in JSON
   * edit permissions on Collections, items and files (components)
-
-* * edit metadata on Collections, items, and files
-* * search for collections, items, and files
-* * limit searching by tags
-* * attached tags to collections, items, and files
-* * limit searches by DVS collections, items, and files
-* * publish and unpublish collections, items, and files individually
-* * publish and unpublish collections in bulk
-* * embed links to collections, items and files inside of other web publishing interfaces (e.g. blogs, and Drupal CMS pages)
+  * edit metadata on Collections, items, and files
+  * search for collections, items, and files
+  * limit searching by tags
+  * attached tags to collections, items, and files
+  * limit searches by DVS collections, items, and files
+  * publish and unpublish collections, items, and files individually
+  * publish and unpublish collections in bulk
+  * embed links to collections, items and files inside of other web publishing interfaces (e.g. blogs, and Drupal CMS pages)
 * * leverage a professional looking end-user search interface to my DVS collections, items and files; including  embedding search tools and results pages into other web publishing interfaces.  (e.g. replace our existing collections pages.)
 * * delete collections, items, and files for which we no longer have subscription or retention rights
 * * mask (hide from view based on permissions) collections, items, and files as necessary
