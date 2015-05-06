@@ -18,6 +18,7 @@
 * delete collections, items, and files for which we no longer have subscription or retention rights
 * mask (hide from view based on permissions) collections, items, and files as necessary
 * have library data & metadata processors (i.e. modern data catalogers and catalog assistants) process our collections for use by end-users (e.g. “the catalog”)
+
 **Story:**  As an end user, I want to…
 * access a search page similar to this
 * have a search engine that returns faceted results of the collections, items, and files
