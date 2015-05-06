@@ -23,8 +23,8 @@
 * have a search engine that returns faceted results of the collections, items, and files
 * browse the collections, items and results
 * have user Duke-SSO permissions prompted & presented at the point of need
-* be able to download collections, items, and files for which I have permissions
-* be able to browse and search the metadata and descriptions for items for which I do not have download permissions (and be properly notified of my privileges.)
+* download collections, items, and files for which I have permissions
+* browse and search the metadata and descriptions for items for which I do not have download permissions (and be properly notified of my privileges.)
 
 ##DPPS
 
