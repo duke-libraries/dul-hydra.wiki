@@ -7,10 +7,10 @@
 * Narrative:  The DVS Department collects and maintains data collections on behalf of the University.  These collections are occasionally accessible to the world without authentication.  Often these collections are accessible only to Duke University and Affiliates.  For duke-only data, distribution restrictions and embedded Licensing information are often contingent requirements for access to the end-user.  The data are sometimes zipped components which must be distributed together; sometimes individual data files are found in various formats including but not limited to CSV, TSV, eXcel, Stata, R, SAS, Tablea, Shapefiles, KML, Database files, TXT.
 
 * Story:  As a DVS Staff member,  I want to...
+  * bulk upload data and metadata stored in a CSV format
+  * bulk upload data and metadata stored in JSON
+  * edit permissions on Collections, items and files (components)
 
-* * bulk upload data and metadata stored in a CSV format
-* * bulk upload data and metadata stored in JSON
-* * edit permissions on Collections, items and files (components)
 * * edit metadata on Collections, items, and files
 * * search for collections, items, and files
 * * limit searching by tags
