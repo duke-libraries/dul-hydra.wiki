@@ -1,4 +1,4 @@
-=DVS*=
+=DVS=
 
 
 ==DVS Signature Collections==
