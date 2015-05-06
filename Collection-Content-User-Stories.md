@@ -16,15 +16,15 @@
 * embed links to collections, items and files inside of other web publishing interfaces (e.g. blogs, and Drupal CMS pages)
 * leverage a professional looking end-user search interface to my DVS collections, items and files; including  embedding search tools and results pages into other web publishing interfaces.  (e.g. replace our existing collections pages.)
 * delete collections, items, and files for which we no longer have subscription or retention rights
-* * mask (hide from view based on permissions) collections, items, and files as necessary
-* * have library data & metadata processors (i.e. modern data catalogers and catalog assistants) process our collections for use by end-users (e.g. “the catalog”)
-* Story:  As an end user, I want t…
-* * access a search page similar to this
-* * have a search engine that returns faceted results of the collections, items, and files
-* * browse the collections, items and results
-* * have user Duke-SSO permissions prompted & presented at the point of need
-* * be able to download collections, items, and files for which I have permissions
-be able to browse and search the metada and descriptions for items for which I do not have download permissions (and be properly notified of my privileges.)
+* mask (hide from view based on permissions) collections, items, and files as necessary
+* have library data & metadata processors (i.e. modern data catalogers and catalog assistants) process our collections for use by end-users (e.g. “the catalog”)
+**Story:**  As an end user, I want to…
+* access a search page similar to this
+* have a search engine that returns faceted results of the collections, items, and files
+* browse the collections, items and results
+* have user Duke-SSO permissions prompted & presented at the point of need
+* be able to download collections, items, and files for which I have permissions
+* be able to browse and search the metadata and descriptions for items for which I do not have download permissions (and be properly notified of my privileges.)
 
 **DPPS**
 
