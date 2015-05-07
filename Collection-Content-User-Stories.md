@@ -16,7 +16,7 @@
 * leverage a professional looking end-user search interface to my DVS collections, items and files; including  embedding search tools and results pages into other web publishing interfaces.  (e.g. replace our existing collections pages.)
 * delete collections, items, and files for which we no longer have subscription or retention rights
 * mask (hide from view based on permissions) collections, items, and files as necessary
-* have library data & metadata processors (i.e. modern data catalogers and catalog assistants) process our collections for use by end-users (e.g. “the catalog”)
+* have library data & metadata processors (i.e. modern data catalogers and catalog assistants) process our collections for use by end-users (this level of support is analogous to how metadata [catalog records] & data [books, etc.] are processed for the end user in “the catalog” -- o.k. technically books [and etc. i.e. "data"] are not stored in "the catalog." But then again, if we were to use an enlightened cataloging tool -- something like, say, [Kuali OLE](http://www.kuali.org/ole) --then there would be no reason why we couldn't store and manage metadata and data in the same data-store.)
 
 **Story:**  As an end user, I want to…
 * access a search page that returns faceted results of the collections, items, and files
