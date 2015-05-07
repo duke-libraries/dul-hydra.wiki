@@ -4,8 +4,8 @@
 **Story:**  As a DVS Staff member,  I want to...
 * bulk upload data and metadata stored in a CSV format
 * bulk upload data and metadata stored in JSON
-* edit permissions on Collections, items and files (components)
-* edit metadata on Collections, items, and files
+* edit permissions on collections, items and files (components)
+* edit metadata on collections, items, and files
 * search for collections, items, and files
 * limit searching by tags
 * attached tags to collections, items, and files
