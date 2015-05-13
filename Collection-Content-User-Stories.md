@@ -116,12 +116,14 @@ I want to submit any supporting files along with my thesis.
 ##Digital Production Center
 
 **Technical Metadata**
+
 Narrative: The Digital Production Center’s main focus is to produce digital collections of Library holdings.  During the process of digitizing a collection a digitization guide is produced.  The digitization guide contains technical information related to the production of each item in a collection, which includes but is not limited to the workstation, date of capture, scanner operator, scanner type, quality control date and quality control operator associated with a component.
 
 Story : As a DPC member I would like: 
 * Upload the contents of a digitization guide and associate the technical metadata with the corresponding digital components.
 
 **Parts** (DPP)
+
 Narrative: The Digital Production Center creates reproductions of over-sized material that are captured in multiple shots.  These shots are stitched together to recreate the original.  Both the resulting image and its parts need to be saved in the repository.  Reproductions of over-sized items can have from 2-6 parts.  These files are stored in a separate ‘Parts’ within the collection folder on the dark storage server (similar to the targets folder).  File names for Parts contain identical root file names appended with a location: 
 
 a. top/bottom
