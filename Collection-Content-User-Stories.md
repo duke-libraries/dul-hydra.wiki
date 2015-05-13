@@ -115,13 +115,13 @@ I want to submit any supporting files along with my thesis.
 
 ##Digital Production Center
 
-##Technical Metadata
+_Technical Metadata
 Narrative: The Digital Production Center’s main focus is to produce digital collections of Library holdings.  During the process of digitizing a collection a digitization guide is produced.  The digitization guide contains technical information related to the production of each item in a collection, which includes but is not limited to the workstation, date of capture, scanner operator, scanner type, quality control date and quality control operator associated with a component.
 
 Story : As a DPC member I would like: 
 * Upload the contents of a digitization guide and associate the technical metadata with the corresponding digital components.
 
-##Parts (DPP)
+_Parts (DPP)
 Narrative: The Digital Production Center creates reproductions of oversized material that are captured in multiple shots.  These shots are stitched together to recreate the original.  Both the resulting image and its parts need to be saved in the repository.  Reproductions of oversized items can have from 2-6 parts.  These files are stored in a separate ‘Parts’ within the collection folder on the dark storage server (similar to the targets folder).  File names for Parts contain identical root file names appended with a location: 
 
 a. top/bottom
@@ -134,7 +134,8 @@ Story : As a DPC member I would like:
 * I want to associate the composite image  to its parts
 * I want the DDR to report the number of parts separate from the number of original components/items under the Collection Info tab
 
-##Patron Request
+_Patron Requests
+
 Narrative: The DPC produces digital images of Rubenstein Library holdings as requested by patrons. These requests come from a variety of analogue formats (books, newspapers, photographs, audio tapes, video).  The content of these requests range from a full volume, multiple full volumes, an image from a page in a volume, one or multiple pages in a volume but not the entire volume.  An individual request can also span multiple items.  Currently, these files are stored on the Image Transfer server in folders organized by the last name of the patron.  The file names can have a variety of naming schemes but often use the last name of the patron followed by a sequential number.   
 
 Story: As a DPC member I would like to:
@@ -142,7 +143,7 @@ Story: As a DPC member I would like to:
 * I want to have the patron retrieve the requested images from the repository.
 * I want to have metadata associated with these images so that it can be discovered in the repository where appropriate.
 
-##Disc Drive full of images (HFG, KPC)
+_Disc Drive full of images (HFG, KPC)
 
 Narrative: The DPC receives images produced by an entity outside of the department that are delivered on a hard drive. These items are digitized versions of library material or a purchased collection of digitized material. There are times the structure of the data is unknown and other times the structure can be discerned but is inconsistent with data models currently supported by the DDR.There are times an item is the content of a folder whose file names may or may not follow a logical pattern. Other times the naming convention follows logical pattern within a folder but not across folders. There are times when the files received by the DPC follow archival imaging standards and other times not. It is difficult to know how many items are on a disk drive to compare with how many items the repository reports it will ingest.  
 
