@@ -3,5 +3,3 @@
 [[Upgrade Notes]]
 
 [[Roles]]
-
-[[Git Cheatsheet]]
