@@ -17,6 +17,7 @@
 * leverage a professional looking end-user search interface to my DVS collections, items and files; including  embedding search tools and results pages into other web publishing interfaces.  (e.g. replace our existing collections pages.)
 * delete collections, items, and files for which we no longer have subscription or retention rights
 * mask (hide from view based on permissions) collections, items, and files as necessary
+* store and represent different versions of files which can change as a result of corrections or additional data
 * have library data & metadata processors (i.e. modern data catalogers and catalog assistants) process our collections for use by end-users (this level of support is analogous to how metadata [catalog records] & data [books, etc.] are processed for the end user in “the catalog” -- o.k. technically books [and etc., i.e. "data"] are not stored in "the catalog." But then again, if we were to use an enlightened cataloging tool -- something like, say, [Kuali OLE](http://www.kuali.org/ole) --then there would be no reason why we couldn't store and manage metadata and data in the same data-store, i.e. the catalog.  And by extension, wouldn't it be nice if we could do that in the repository as well.  Maybe we could have a workflow engine that manages data flow between various systems, exchanging data with open standards.  But, wait, this is all sounding very SF and getting a bit beyond this particular user story.  The real point of this bullet is having library support services for processing and ingesting our collections would be muy bueno.)
 
 **Story:**  As an end user, I want to…
@@ -26,6 +27,7 @@
 * be prompted for Duke-Single Sign On (i.e. NetID) permissions at the point of need
 * download collections, items, and files for which I have permissions
 * browse and search the metadata and descriptions for items for which I do not have download permissions (and be properly notified of my privileges before attempting to download files.)
+* Review versions of files which may have changes and been uploaded by the DVS Staff
 
 ##DPPS
 
