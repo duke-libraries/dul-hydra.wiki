@@ -1,8 +1,8 @@
 ## Data & Visualization Services
-**Narrative:** The DVS Department collects and maintains data collections on behalf of the University.  These collections are occasionally accessible to the world without authentication.  Often these collections are accessible only to Duke University and affiliates.  For duke-only data, distribution restrictions and embedded licensing information are often contingent requirements for access by the end-user.  The data are sometimes zipped components which must be distributed together; sometimes individual data files are found in various formats including but not limited to CSV, TSV, eXcel, Stata, R, SAS, Tablea, Shapefiles, KML, Database files, TXT.
+**Narrative:** The DVS Department collects and maintains data collections on behalf of the University.  These collections are occasionally accessible to the world without authentication.  Often these collections are accessible only to Duke University and affiliates.  For duke-only data, distribution restrictions and embedded licensing information are often contingent requirements for access by the end-user.  The data are sometimes zipped components which must be distributed together; sometimes individual data files are found in various formats including but not limited to CSV, TSV, eXcel, Stata, R, SAS, Tableau, Shapefiles, KML, Database files, TXT.
 
 **Story:**  As a DVS Staff member,  I want to...
-* bulk upload data and metadata stored in a CSV format
+* bulk upload data and metadata stored in a various data formats (see above)
 * bulk upload data and metadata stored in JSON
 * edit permissions on collections, items and files (components)
 * edit metadata on collections, items, and files
