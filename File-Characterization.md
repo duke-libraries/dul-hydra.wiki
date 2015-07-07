@@ -19,5 +19,7 @@ If we're running a tools such as FITS on ingest, how feasible is it to save that
 
 How feasible is it to submit other technical metadata as additional datastreams? For disk images, I often have DFXML reports that give granular metadata about the filesystem(s) and contents present on a particular disk image.
 
+**DCS replies:** Our current plan is to persist the FITS XML output in a tool-specific datastream (probably called `fitsOutput` or something), precisely to address the concerns you mention: access to the full report, and not simply calling it `technicalMetadata`, which would imply a single source.  Although we haven't worked out an implementation, it's certainly possible and reasonable to include logic in our models that would consider multiple potential sources of technical metadata. Creating a separate service for MediaInfo might be reasonable, if the FITS integration is unduly delayed and the issue is properly prioritized.
+
 **Winston**
 * If Format (above) doesn't include Operating System, I think that could be useful.   (May have only the name of the application used to create the file)
