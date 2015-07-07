@@ -11,10 +11,12 @@ I'd like to see the following:
 **Matthew**
 I second everything on Jim's list. Also:
 * Filetype/MIMEtype for collection profiling)
-* MACtimes  Dates prior to and independent of repository.--not get-able from FITS unless that's been built-in more recently
+* MACtimes  Dates prior to and independent of repository.--still want these, but would have to submit them as metadata along with the files for ingest. When this metadata exists, it exists in DFXML as well as an Excel Spreadsheet (which could be converted to CSV).
 * Filesize 
 
 If we're running a tools such as FITS on ingest, how feasible is it to save that output as an additional datastream? I don't necessarily want everything FITS spits out to be indexed, but would like the ability to access that information at some later date.
+
+How feasible is it to submit other technical metadata as additional datastreams? For disk images, I often have DFXML reports that give granular metadata about the filesystem(s) and contents present on a particular disk image.
 
 **Winston**
 * If Format (above) doesn't include Operating System, I think that could be useful.   (May have only the name of the application used to create the file)
