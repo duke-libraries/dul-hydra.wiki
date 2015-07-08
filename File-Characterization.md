@@ -25,6 +25,7 @@ How feasible is it to submit other technical metadata as additional datastreams?
 * If Format (above) doesn't include Operating System, I think that could be useful.   (May have only the name of the application used to create the file)
 
 **Mike**
+
 **Basic Digital Object Information** 
 ObjectIdentifier	(Container)
 objectIdentifierType	Local Photograph Accession Number
@@ -46,6 +47,7 @@ messageDigest
 messageDigestOriginator	Duke University Libraries
 
 **Basic Image Information** 
+
 BasicImageCharacteristics	(Container)
 ImageWidth	
 ImageHeight	 
@@ -68,6 +70,7 @@ Djvu	(Container)
 djvuFormat	
 
 **Image Capture Metadata** 
+
 SourceInformation	(Container)
 sourceType	
 SourceID	(Container)
