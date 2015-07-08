@@ -26,85 +26,86 @@ How feasible is it to submit other technical metadata as additional datastreams?
 
 **Mike**
 
-**Basic Digital Object Information** 
-ObjectIdentifier	(Container)
-objectIdentifierType	Local Photograph Accession Number
-objectIdentifierValue	
-fileSize	
-FormatDesignation	(Container)
-formatName	TIFF
-formatVersion	6.0
-FormatRegistry	(Container)
-byteOrder	little_endian
-Compression	(Container)
-compressionScheme	
-compressionSchemeLocalList	
-compressionSchemeLocalValue	
-compressionRatio	
-Fixity	(Container)
-messageDigestAlgorithm	SHA256
-messageDigest
-messageDigestOriginator	Duke University Libraries
+**Basic Digital Object Information**  
 
-**Basic Image Information** 
-
-BasicImageCharacteristics	(Container)
-ImageWidth	
-ImageHeight	 
-PhotometricInterpretation	(Container)
-colorSpace	
-ColorProfile	(Container)
-iccProfileName	
-iccProfileVersion	
-iccProfileURL	
-localProfileName	
-localProfileURL	
-embeddedProfile	
-EncodingOptions	(Container)
-tiles	
-qualityLayers	
-resolutionLevels	
-MrSID	(Container)
-zoomLevels	
-Djvu	(Container)
-djvuFormat	
-
-**Image Capture Metadata** 
-
-SourceInformation	(Container)
-sourceType	
-SourceID	(Container)
-sourceIDType	Duke University accession system
-sourceIDValue	Local system control number
-SourceSize	(Container)
-sourceXDimension	
-sourceXDimensionUnit	inch
-sourceYDimension	 
-sourceYDimensionUnit	inch
-sourceZDimension	
-sourceZDimensionUnit	
-GeneralCptureInformation	(Container)
-dateTimeCreated	"ImageSpecific" 
-imageProducer	Digital Production Center
-captureDevice	Zeutschel 14000 A0
-ScannerCapture	(Container)
-scannerManufacturer	Zeutschel
-ScannerModel	(Container)
-scannerModelName	14000
-scannerModelNumber	
-scannerModelSerialNo	
-maximumOpticalResolution	400 dpi
-sensor	ccd
-ScanningSystemSoftware	(Container)
-scanningSoftwareName	Omni Scan
-scanningSoftwareVersionNo	12.0.2
-DigitalCameraCapture	(Container)
-digitalCameraManufacturer	
-DigitalCameraModel	(Container)
-digitalCameraModelName	
-digitalCameraModelNumber	
-digitalCameraModelSerialNo	
-sensor	
-ProcessingSoftware	(Container)
-processingSoftwareName	Adobe Photoshop
-processingSoftwareVersion	CS2
+ObjectIdentifier(Container)  
+objectIdentifierType Local Photograph Accession Number  
+objectIdentifierValue  
+fileSize  
+FormatDesignation(Container)  
+formatName TIFF  
+formatVersion 6.0  
+FormatRegistry(Container)  
+byteOrder little_endian  
+Compression(Container)  
+compressionScheme  
+compressionSchemeLocalList  
+compressionSchemeLocalValue  
+compressionRatio  
+Fixity(Container)  
+messageDigestAlgorithm	SHA256  
+messageDigest  
+messageDigestOriginator	Duke University Libraries  
+  
+**Basic Image Information**  
+  
+BasicImageCharacteristics(Container)  
+ImageWidth  
+ImageHeight  
+PhotometricInterpretation(Container)  
+colorSpace  
+ColorProfile(Container)   
+iccProfileName  
+iccProfileVersion  
+iccProfileURL  
+localProfileName  
+localProfileURL  
+embeddedProfile  
+EncodingOptions(Container)  
+tiles  
+qualityLayers  
+resolutionLevels  
+MrSID(Container)  
+zoomLevels  
+Djvu(Container)  
+djvuFormat  
+  
+**Image Capture Metadata**  
+  
+SourceInformation(Container)  
+sourceType  
+SourceID(Container)  
+sourceIDType Duke University accession system  
+sourceIDValue Local system control number  
+SourceSize(Container)  
+sourceXDimension  
+sourceXDimensionUnit px  
+sourceYDimension  
+sourceYDimensionUnit px 
+sourceZDimension  
+sourceZDimensionUnit  
+GeneralCptureInformation(Container)  
+dateTimeCreated  
+imageProducer Digital Production Center  
+captureDevice Zeutschel 14000 A0  
+ScannerCapture(Container)  
+scannerManufacturer Zeutschel  
+ScannerModel(Container)  
+scannerModelName 14000  
+scannerModelNumber  
+scannerModelSerialNo  
+maximumOpticalResolution 400 dpi  
+sensor ccd  
+ScanningSystemSoftware(Container)  
+scanningSoftwareName Omni Scan  
+scanningSoftwareVersionNo 12.0.2  
+DigitalCameraCapture (Container)  
+digitalCameraManufacturer  
+DigitalCameraModel(Container)  
+digitalCameraModelName  
+digitalCameraModelNumber  
+digitalCameraModelSerialNo  
+sensor  
+ProcessingSoftware(Container)  
+processingSoftwareName Adobe Photoshop  
+processingSoftwareVersion CS2  
