@@ -1,19 +1,23 @@
 Please discuss the technical characteristics you would like to see collected for ingested files.
 
+Default ordering of tools: Jhove, Droid, Tika, NLNZ
+
 **Jim**
 I'd like to see the following:
-* Format
-* Version
-* Validity (whether files conforms to the format specification. Tools only do this for some formats)
-* Well-formedness (also only available for some formats)
-* File locked (permissions set in format restricting access)
-* Pronom format identifier
+* Format  -  Indexed. Jhove preferred in conflict.
+* Version  -  Indexed. Jhove preferred in conflict.
+* Validity (whether files conforms to the format specification. Tools only do this for some formats)  -  Indexed. Jhove single source.  (value does not indicate validity result.)
+* Well-formedness (also only available for some formats)  Indexed. Jhove single source.  (value does not indicate validity result.)
+* File locked (permissions set in format restricting access)  -  Tika possible source.  Exiff isProtected may refer to this.  
+* Pronom format identifier  -  Indexed. Droid single source.
+* Creating application name - JHove
+* creatingos
 
 **Matthew**
 I second everything on Jim's list. Also:
-* Filetype/MIMEtype for collection profiling)
-* MACtimes  Dates prior to and independent of repository.--still want these, but would have to submit them as metadata along with the files for ingest. When this metadata exists, it exists in DFXML as well as an Excel Spreadsheet (which could be converted to CSV).
-* Filesize 
+* Filetype/MIMEtype for collection profiling)  -  Jhove.
+* MACtimes  Dates prior to and independent of repository.--still want these, but would have to submit them as metadata along with the files for ingest. When this metadata exists, it exists in DFXML as well as an Excel Spreadsheet (which could be converted to CSV).  -  Tika seems to do that. lastmodified rather than fslastmodified probably. created element in file info section.
+* Filesize - Comes from 
 * Audio-Visual metadata - FITS has on their roadmap wrapping in MediaInfo for a/v characterization. I'm not sure we would want to index any metadata specific to A/V, but would want to store it. If FITS doesn't wrap this tool into the set in a timely fashion, how feasible would it be to work MediaInfo, or a similar tool (ffmpeg comes to mind) into ingest as a separate service?
 
 If we're running a tools such as FITS on ingest, how feasible is it to save that output as an additional datastream? I don't necessarily want everything FITS spits out to be indexed, but would like the ability to access that information at some later date.
