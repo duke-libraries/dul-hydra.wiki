@@ -1,1 +1,1 @@
-Migrate user information in events to the user_key column so that the table can be disassociated from the users table.
+- Migrate user information in events to the user_key column so that the table can be disassociated from the users table.
