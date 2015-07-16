@@ -114,3 +114,7 @@ sensor
 ProcessingSoftware(Container)  
 processingSoftwareName Adobe Photoshop  
 processingSoftwareVersion CS2  
+
+**David**
+
+For "documents", identify and index the encoding (a.k.a. character set) -- e.g., ISO-8859-1, UTF-8, or the dreaded Windows-1252.
