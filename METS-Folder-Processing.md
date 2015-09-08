@@ -25,3 +25,13 @@ An example use of the task would be `rake dul_hydra:batch_mets_folder FOLDER=/na
 The task scans the indicated METS folder, inspecting the files it contains.  Warning and/or error messages are displayed if certain conditions occurs.
 
 When the scan is complete, the task displays a count of the number of files it found and the number of warnings and errors displayed.  The task then prompts the user to decide whether to continue and create the update batch or to cancel the operation.
+```
+Inspected /nas/mets/folder/path/vica/
+Found 4 files
+Inspection generated 0 WARNINGS and 0 ERRORS
+p - Create pending batch
+x - Cancel operation
+Enter p, x : 
+```
+
+If you enter `x`, no batch is created is created and the task simply exits.  If you enter `p`, the task creates an update batch based on the contents of the METS folder and places it on the list of batches for the user identified by the `BATCH_USER` environment variable (typically, yourself).  To apply the updates to the repository, you will need to log into the staff application, go to the `Batches` page, and process the batch.
