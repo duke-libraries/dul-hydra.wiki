@@ -11,4 +11,4 @@ Acknowledging that we cannot replicate protected data in the cloud as-is, we pro
 
 ## Implementation Planning
 
-Might we use something like [ruby-gpme] (https://github.com/ueno/ruby-gpgme) to encrypt with [AES 256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard), which would give us a long-trusted implementation, [GPG] (https://en.wikipedia.org/wiki/GNU_Privacy_Guard), of a trusted algorithm?
+Might we use something like [ruby-gpme] (https://github.com/ueno/ruby-gpgme) to encrypt with [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard), which would give us a long-trusted implementation, [GPG] (https://en.wikipedia.org/wiki/GNU_Privacy_Guard), of a trusted algorithm?  Assuming ruby-gpme is just a wrapper for GnuPG, this seems like a safe bet.
