@@ -1,4 +1,4 @@
-```sh
+```
 $ git clone https://github.com/duke-libraries/dul-hydra.git
 $ cd dul-hydra
 $ bundle install --without production
