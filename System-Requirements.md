@@ -1,6 +1,7 @@
 OS Packages
 
 - gcc
+- git
 - mysql
 - mysql-devel
 - ImageMagick
