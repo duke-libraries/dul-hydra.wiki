@@ -10,3 +10,5 @@ OS Packages
 - libxml2-devel
 - libxslt
 - libxslt-devel
+- sqlite
+- sqlite-devel
