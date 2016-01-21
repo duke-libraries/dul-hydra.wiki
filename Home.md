@@ -2,7 +2,7 @@
 
 [[System Requirements]]
 
-[[Setting Up a Development Environment]]
+[[Setting Up A Development Environment]]
 
 [[Upgrade Notes]]
 
