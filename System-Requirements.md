@@ -4,3 +4,9 @@ OS Packages
 - mysql
 - mysql-devel
 - ImageMagick
+- apr
+- apr-devel
+- libxml2
+- libxml2-devel
+- libxslt
+- libxslt-devel
