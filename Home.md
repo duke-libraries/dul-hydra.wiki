@@ -2,6 +2,8 @@
 
 [[System Requirements]]
 
+[[Setting Up a Development Environment]]
+
 [[Upgrade Notes]]
 
 [[Post 4.0.0 upgrade tasks]]
