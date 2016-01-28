@@ -1,12 +1,12 @@
 OS Packages
 
-- gcc
-- git
-- mysql
-- mysql-devel
-- ImageMagick
 - apr
 - apr-devel
+- gcc
+- git
+- ImageMagick
+- mysql
+- mysql-devel
 - libxml2
 - libxml2-devel
 - libxslt
