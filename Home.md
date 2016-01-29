@@ -4,6 +4,8 @@
 
 [[Setting Up A Development Environment]]
 
+[[Production Environment]]
+
 [[Upgrade Notes]]
 
 [[Post 4.0.0 upgrade tasks]]
