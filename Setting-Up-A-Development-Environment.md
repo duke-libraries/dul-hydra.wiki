@@ -7,7 +7,7 @@
 - [RVM](http://rvm.io/) recommended for installing Ruby
 - Ruby 2.1.5
 - ImageMagick
-- Redis
+- Redis (might be optional)
 - SQLite
 - gcc
 
