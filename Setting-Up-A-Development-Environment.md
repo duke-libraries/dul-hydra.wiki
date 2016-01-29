@@ -1,6 +1,6 @@
 ### System Requirements
 
-- Java
+- Java (Oracle Java SE recommended)
   - DulHydra 4.x - Java 7
   - DulHydra 5.x - Java 8
 - [Homebrew](http://brew.sh/) recommended for Mac OSX
