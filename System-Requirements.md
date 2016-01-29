@@ -7,9 +7,13 @@ OS Packages
 - ImageMagick
 - mysql
 - mysql-devel
+- libffi-devel
 - libxml2
 - libxml2-devel
 - libxslt
 - libxslt-devel
+- libyaml-devel 
+- readline-devel 
 - sqlite
 - sqlite-devel
+- vips
