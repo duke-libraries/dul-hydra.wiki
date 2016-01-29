@@ -1,3 +1,18 @@
+### System Requirements
+
+- Java
+  - DulHydra 4.x - Java 7
+  - DulHydra 5.x - Java 8
+- [Homebrew](http://brew.sh/) recommended for Mac OSX
+- [RVM](http://rvm.io/) recommended for installing Ruby
+- Ruby 2.1.5
+- ImageMagick
+- Redis
+- SQLite
+- gcc
+
+### Git Repository Initialization
+
 ```
 $ git clone https://github.com/duke-libraries/dul-hydra.git
 $ cd dul-hydra
