@@ -1,4 +1,4 @@
-OS Packages
+OS Packages (or from source)
 
 - apr
 - apr-devel
@@ -14,6 +14,7 @@ OS Packages
 - libxslt-devel
 - libyaml-devel 
 - readline-devel 
+- redis
 - sqlite
 - sqlite-devel
 - vips
