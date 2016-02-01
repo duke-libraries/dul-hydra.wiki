@@ -20,9 +20,8 @@ $ echo -n 'dul-hydra' > dul-hydra/.ruby-gemset
 $ cd dul-hydra
 $ bundle install --without production
 $ cp config/log4r.yml.sample config/log4r.yml
+$ echo -n 'HELP_URL: http://library.duke.edu/' > config/local_env.yml
 $ rake dul_hydra:config:samples
 $ rake jetty:clean
 $ rake db:migrate
 ```
-
-- Create `config/local_env.yml`
