@@ -11,7 +11,7 @@
 - SQLite
 - gcc
 
-### Git Repository Initialization
+### Project Initialization
 
 ```
 $ git clone https://github.com/duke-libraries/dul-hydra.git
