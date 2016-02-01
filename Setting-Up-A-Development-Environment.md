@@ -6,10 +6,11 @@
 - [Homebrew](http://brew.sh/) recommended for Mac OSX
 - [RVM](http://rvm.io/) recommended for installing Ruby
 - Ruby 2.1.5 - `rvm install 2.1.5`
-- ImageMagick
-- Redis (might be optional)
+- ImageMagick - `brew install ImageMagick`
+- Redis - `brew install redis`
 - SQLite
-- gcc
+- gcc 
+- git
 
 ### Project Initialization
 
