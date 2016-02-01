@@ -5,7 +5,7 @@
   - DulHydra 5.x - Java 8
 - [Homebrew](http://brew.sh/) recommended for Mac OSX
 - [RVM](http://rvm.io/) recommended for installing Ruby
-- Ruby 2.1.5
+- Ruby 2.1.5 - `rvm install 2.1.5`
 - ImageMagick
 - Redis (might be optional)
 - SQLite
