@@ -15,6 +15,8 @@
 
 ```
 $ git clone https://github.com/duke-libraries/dul-hydra.git
+$ echo -n '2.1.5' > dul-hydra/.ruby-version
+$ echo -n 'dul-hydra' > dul-hydra/.ruby-gemset
 $ cd dul-hydra
 $ bundle install --without production
 $ cp config/log4r.yml.sample config/log4r.yml
