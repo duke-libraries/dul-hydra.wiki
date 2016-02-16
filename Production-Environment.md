@@ -7,8 +7,8 @@
 - gcc
 - git
 - ImageMagick
-- mysql
-- mysql-devel
+- mysql / mariadb
+- mysql-devel / mariadb-devel
 - libffi-devel
 - libxml2
 - libxml2-devel
