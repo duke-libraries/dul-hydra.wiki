@@ -2,8 +2,6 @@
 
 ### OS Packages (or from source)
 
-- apr
-- apr-devel
 - clamav-scanner
 - gcc
 - git
@@ -20,7 +18,6 @@
 - redis
 - sqlite
 - sqlite-devel
-- vips
 
 ### Other requirements
 
