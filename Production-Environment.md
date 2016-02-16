@@ -2,8 +2,6 @@
 
 ### OS Packages (or from source)
 
-- clamav-scanner
-- clamav-scanner-systemd
 - gcc
 - git
 - ImageMagick
@@ -26,3 +24,4 @@
 - [RVM](http://rvm.io)
   - Install Ruby 2.1.5
 - VIPS
+- ClamAV daemon
