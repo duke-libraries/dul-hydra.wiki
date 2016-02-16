@@ -4,6 +4,7 @@
 
 - apr
 - apr-devel
+- clamav-scanner
 - gcc
 - git
 - ImageMagick
