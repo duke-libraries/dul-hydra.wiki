@@ -3,6 +3,7 @@
 ### OS Packages (or from source)
 
 - clamav-scanner
+- clamav-scanner-systemd
 - gcc
 - git
 - ImageMagick
