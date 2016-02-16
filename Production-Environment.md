@@ -21,8 +21,7 @@
 
 ### Other requirements
 
-- Java (Oracle Java SE recommended)
-  - DulHydra 4.x - Java 7
-  - DulHydra 5.x - Java 8
+- Java 8 (Oracle Java SE recommended)
 - [RVM](http://rvm.io)
   - Install Ruby 2.1.5
+- VIPS
