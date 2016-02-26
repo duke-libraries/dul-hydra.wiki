@@ -10,7 +10,7 @@
 - Running Fedora 4 / Solr instances (`target`).  E.g., run `hydra-jetty` (`rake jetty:start`) in the checkout of dul-hydra version 5.
 - **NOTE:** These two instances of `hydra-jetty` must be running on different ports.  On my workstation, I set `jetty_port` in `config/jetty.yml` in the Fedora 3 dul-hydra version 4 project to `8984` in place of the default `8983`.
 - `Resque` workers running under **dul-hydra version 5 (Fedora 4)**.  The migration steps will put jobs on the `migration` queue.  Thus, you will want at least one worker assigned to that queue (or a wildcard worker).  You can try running more than one worker.  We have migrated repository-dev using one worker and it went fine.  We tried it earlier using five workers and encountered a Tomcat memory error.  If you try more than one worker, we'd be interested in how many and whether you encountered any problems.
-- One or more text files containing the PID's of the Fedora 3 objects that you want to migrate.
+- One or more text files containing the PID's of the Fedora 3 objects that you want to migrate.  **Note:** Each batch of PID's must contain all the objects that refer to each other (e.g., all the objects in a collection) or, more precisely, a batch cannot contain an object that refers to an object that is not also in the batch or has been previously migrated.
 
 # Migration Steps for Each Batch
 - In the instructions below, `/path/to/pid/file.txt` refers to the location of the file containing the list of PID's in this particular batch.
@@ -32,4 +32,3 @@
 
 # Starting Over
 - If, at any time, you want to wipe out your `target` Fedora 4 repository and start the migration over from the beginning, run the following command in dul-hydra version 5 (Fedora 4): `rake duke:migrate:reset`.  Be sure you mean it, though, since this command doesn't ask for confirmation!
-
