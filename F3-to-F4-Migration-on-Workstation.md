@@ -6,6 +6,7 @@
 # Pre-Requisites
 - Directory containing checked out version of dul-hydra version 4 (`source` Fedora 3).
 - Directory containing checked out version of dul-hydra version 5 (`target` Fedora 4).
+- A `fedora3.yml` config file in the `config` directory of the dul-hydra version 5 (Fedora 4) application.  This can be a copy of the `config/fedora.yml` file in the dul-hydra version 4 (Fedora 3) application.
 - Running Fedora 3 / Solr instances (`source`) containing content to be migrated.  E.g., run `hydra-jetty` (`rake jetty:start`) in the checkout of dul-hydra version 4.
 - Running Fedora 4 / Solr instances (`target`).  E.g., run `hydra-jetty` (`rake jetty:start`) in the checkout of dul-hydra version 5.
 - **NOTE:** These two instances of `hydra-jetty` must be running on different ports.  On my workstation, I set `jetty_port` in `config/jetty.yml` in the Fedora 3 dul-hydra version 4 project to `8984` in place of the default `8983`.
