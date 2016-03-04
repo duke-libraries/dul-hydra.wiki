@@ -28,7 +28,7 @@
 
 ## Step Three.  Update the structural metadata.
 - Note: You may skip this step if your batch contains no `Item` objects or if you know that none of the `Item` objects in your batch have structural metadata.  It doesn't hurt to run it though even if those things are true.
-- Run the following command in a **rails console** in dul-hydra version 5 (Fedora 4): `DulHydra::Migration::MigrateStructMetadata.migrate(limit: 999999)`
+- Run the following command in a **rails console** in dul-hydra version 5 (Fedora 4): `DulHydra::Migration::MigrateStructMetadata.migrate(999999)`
 - This will put a `DulHydra::Migration::MigrateSingleObjectStructMetadataJob` on the `migration` queue for each object that has migrated structural metadata that has not yet been updated.
 
 # Starting Over
