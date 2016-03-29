@@ -7,6 +7,10 @@ Acknowledging that we cannot replicate protected data in the cloud as-is, we pro
 
 ## User Stories
 
+DVS 1:DVS Collections Containing Human Subject/Sensitive Data- DVS is often asked to host/buy collection contain sensitive/restricted data for the research community at Duke.  We would like to place these in the PDN to provide authenticated access for the Duke community.
+
+DVS 2: Data Management Sensitive and Restricted Data - DVS is often asked to consult/facilitate data management of restricted and sensitive data collections that have reached the end of the project cycle, but are required by Duke or the funder to be maintained securely at Duke for a number of years.
+
 ## Functional Requirements
 
 ## Implementation Planning
