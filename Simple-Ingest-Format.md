@@ -8,7 +8,7 @@
   * In place of `<full path to bag directory>`, put the full path to the Simple Ingest Format directory.
   * In place of `<user key>`, put the user key (NetID@duke.edu) of the staff member who will process the batch.
 ```
-rake dul_hydra:batch:simple_ingest FOLDER=<full path to bag directory> BATCH_USER=<user key>
+From /srv/perkins/hydra/dul-hydra, rake dul_hydra:batch:simple_ingest FOLDER=<full path to bag directory> BATCH_USER=<user key>
 ```
 * When you run the command given above, you should see output like that shown below that specifies the path to the `data` directory, the number of files found to be ingested, any files in the `data` directory (such as `metadata.txt`) that will not be ingested, and a count of the various types of objects (Collection, Item, and Component) that will be created during the ingest.  Review this information carefully to insure that it is what you expect.
 ```
