@@ -1,5 +1,5 @@
 ### Prerequisite(s)
-* The Simple Ingest Format directory (bag) must be accessible on a drive mounted on the repository server.  On the production repository server, a conventional location would be a subdirectory within `/srv/hydra/repo-work/`.
+* The Simple Ingest Format directory (bag) must be accessible on a drive mounted on the repository server.  On the production repository server, a conventional location would be a subdirectory within `/srv/hydra/repo-work/` or on Fedora 4 servers, `/srv/perkins/repo-work`.
 * Since Collection objects currently require a title, be sure that the row for the collection (the row with the empty `path` column) in `metadata.txt` contains a value in the `title` column.
 * Be sure that the `data` subdirectory and its subdirectories contain only the files that you want to ingest (plus `metadata.txt`).  Be particularly alert for the undesired presence of "dot" files or other "hidden" files.
 
