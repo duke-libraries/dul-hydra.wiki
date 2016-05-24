@@ -12,7 +12,18 @@ DVS 1:DVS Collections Containing Human Subject/Sensitive Data- DVS is often aske
 DVS 2: Data Management Sensitive and Restricted Data - DVS is often asked to consult/facilitate data management of restricted and sensitive data collections that have reached the end of the project cycle, but are required by Duke or the funder to be maintained securely at Duke for a number of years.
 
 ## Functional Requirements
+* No unencrypted data must leave the PDR
+* The encryption key must never leave the PDR except for:
+* The encryption key must be securely stored in safe escrow somewhere outside of the PDR
+* The encryption standard and tools and their implementations must be widely-accepted and in common use
 
 ## Implementation Planning
 
 Might we use something like [ruby-gpme] (https://github.com/ueno/ruby-gpgme) to encrypt with [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard), which would give us a long-trusted implementation, [GPG] (https://en.wikipedia.org/wiki/GNU_Privacy_Guard), of a trusted algorithm?  Assuming ruby-gpme is just a wrapper for GnuPG, this seems like a safe bet.
+
+The workflow might look something like:
+1. On ingest/modification data is serialized to a bag in a staging directory
+2. Checksum of encrypted bag made and stored
+3. The bag is encrypted and moved to a replication directory (preventing replication of unencrypted content in event of a failure in the encryption process
+4. Replication process syncs encrypted bag to remote replica site
+5. Stored checksum compared to remote replica site checksum and status recorded
