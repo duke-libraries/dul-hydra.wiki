@@ -6,7 +6,7 @@ Try deleting the versions separately, starting with the oldest first.  List the 
 
 You should see the `hasVersion` triples.  Delete a version:
 
-    curl -u [user:pass] -X {resource_uri}/fcr:versions/{version_slug}
+    curl -u [user:pass] -X DELETE {resource_uri}/fcr:versions/{version_slug}
 
 If you try to delete the most recent recent, you may get the error:
 
