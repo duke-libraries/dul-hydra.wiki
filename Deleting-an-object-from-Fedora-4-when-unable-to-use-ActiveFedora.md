@@ -14,4 +14,4 @@ If you try to delete the most recent recent, you may get the error:
 
 After deleting all but the most recent version, try deleting the object:
 
-    curl -u [user:pass] -X {resource_uri}
+    curl -u [user:pass] -X DELETE {resource_uri}
