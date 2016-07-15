@@ -27,7 +27,7 @@ Enter `p` followed by `RETURN` to create a pending ingest batch.  Enter `x` foll
 
 ### Processing the Ingest Batch
 * If you responded with `p` to the prompt noted above, a pending ingest batch should have been created.  The ingest batch will be associated with the user whose user key you supplied as BATCH_USER when you ran the `simple_ingest` task.  Only that user (or a superuser) can process the batch.
-* To process the batch, follow the instructions on ... need to add page for this.
+* To process the batch, follow the instructions on ... need to add page for this.  This is https://ddr.lib.duke.edu/batches in Fedora 3.
 
 ### Setting Roles on Ingested Object(s)
 * When the ingest batch has successfully completed, the resulting objects will have no roles set on them.  A superuser will need to access the appropriate object(s) and set the appropriate role(s).  For example, the superuser may want to give someone the `Curator` role on collection object in the `policy` scope.
