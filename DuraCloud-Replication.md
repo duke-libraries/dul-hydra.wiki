@@ -5,6 +5,7 @@ info:fedora/duke:112223/adminMetadata/adminMetadata.1
 
 ```ruby
 URI.encode_www_form_component("info:fedora/duke:112223/adminMetadata/adminMetadata.1")
+# "info%3Afedora%2Fduke%3A112223%2FadminMetadata%2FadminMetadata.1" 
 ```
 
 0/0/00/info%3Afedora%2Fduke%3A112223%2FadminMetadata%2FadminMetadata.1
