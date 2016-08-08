@@ -1,5 +1,7 @@
 info:fedora/duke:112223/adminMetadata/adminMetadata.1
 
+    {Object internal URI}/{Datastream ID}/{Datastream Version ID}
+
     echo -n "info:fedora/duke:112223/adminMetadata/adminMetadata.1" | md5sum
     0000d8aba0226ded336332a8e5c4bc05
 
