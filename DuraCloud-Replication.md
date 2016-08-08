@@ -20,7 +20,7 @@ File (relative to FEDORA_HOME/data/objectStore)
 
 ## Datastream
 
-Object PID: `duke:112223`
+Object PID: `duke:112223`;
 Datastream: `adminMetadata`
 
 ```
